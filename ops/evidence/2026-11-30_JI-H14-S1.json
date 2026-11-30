@@ -1,0 +1,20 @@
+[
+  {
+    "outreach_id": "JI-H14-S1-01",
+    "kind": "gmail_sent",
+    "evidence_id": "1a22ccefa4af9c56",
+    "thread_id": "1a2144879e4f8025",
+    "sent_at": "2026-11-30T14:14:52+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "786dumpsters@gmail.com"
+  },
+  {
+    "outreach_id": "JI-H14-S1-02",
+    "kind": "gmail_sent",
+    "evidence_id": "1a22cd682238424d",
+    "thread_id": "1a214487c7c170ab",
+    "sent_at": "2026-11-30T14:23:05+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "teamhero@heroportables.com"
+  }
+]

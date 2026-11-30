@@ -1,0 +1,29 @@
+[
+  {
+    "outreach_id": "JI-H4-S5-12",
+    "kind": "gmail_sent",
+    "evidence_id": "1a22cf272692986e",
+    "thread_id": "1a178aae698a1519",
+    "sent_at": "2026-11-30T14:53:36+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "info@topwastesolutions.com"
+  },
+  {
+    "outreach_id": "JI-H4-S5-14",
+    "kind": "gmail_sent",
+    "evidence_id": "1a22cf413078fa8d",
+    "thread_id": "1a178aaeb5423dda",
+    "sent_at": "2026-11-30T14:55:23+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "info@houstonrollingrestrooms.com"
+  },
+  {
+    "outreach_id": "JI-H4-S5-15",
+    "kind": "gmail_sent",
+    "evidence_id": "1a22cfb848169ad9",
+    "thread_id": "1a178aaec8449c7f",
+    "sent_at": "2026-11-30T15:03:31+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "humptydumpsterstx@gmail.com"
+  }
+]

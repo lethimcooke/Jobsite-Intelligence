@@ -1,0 +1,352 @@
+{
+ "subject": "JSI-PREPARED v1 2026-12-01 5fea2cafe8d5075d5c09f7297f319828a533c67d2403ac02e5b16b328aa9773c",
+ "prepared": {
+  "version": 1,
+  "send_date": "2026-12-01",
+  "created_at": "2026-11-30T19:59:25+00:00",
+  "business": "Jobsite Intelligence",
+  "dry_run_only": false,
+  "max_total": 60,
+  "max_s1": 5,
+  "share": 15,
+  "aliases": {
+   "sites@asterfieldgroup.com": "Houston Jobsite Intelligence"
+  },
+  "dnc_emails": [
+   "admin@quickwaste.com",
+   "contact@missouricityportapotty.com",
+   "info@dollysdumpstershouston.com",
+   "info@dumpsterconroe.com",
+   "info@texasgulfrecycling.com",
+   "quickwasteservices@gmail.com",
+   "support@dumpsterintherough.com"
+  ],
+  "dnc_domains": [
+   "dollysdumpstershouston.com",
+   "dumpsterconroe.com",
+   "dumpsterintherough.com",
+   "missouricityportapotty.com",
+   "quickwaste.com",
+   "texasgulfrecycling.com"
+  ],
+  "entries": [
+   {
+    "outreach_id": "JI-H14-S1-03",
+    "stage": "S1",
+    "company": "Texas Lux Restroom Trailers",
+    "to": "contact@texasluxrestroomtrailers.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "City Center Retail, Friendswood",
+    "body_len": 822,
+    "body_sha256": "473f2272b93b95d3b59c296869dfa6b2a35a7f3136e05a64a46a40fb0742e0c1",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r-5771145278128122386",
+    "thread_id": "1a22e083ff1ab634",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR1511ZV",
+     "cited": "2026-11-09",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H15-S1-01",
+    "stage": "S1",
+    "company": "La Dompe LLC",
+    "to": "selvin.turcios@ladompellc.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Rankin 59, 17255 Eastex Fwy",
+    "body_len": 762,
+    "body_sha256": "5bcc8fd6f7aa5db0a541c67677441c9588c0eadd7fd68d218ee92a16d96ee6d1",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r-4302975449407719385",
+    "thread_id": "1a22e0840ebb05e6",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR1513ZX",
+     "cited": "2026-11-13",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H15-S1-02",
+    "stage": "S1",
+    "company": "Frontier Site Services",
+    "to": "sales@frontiersiteservices.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Jackson Shaw South Houston Crossing",
+    "body_len": 823,
+    "body_sha256": "8fb9423cb0e5ffd8c6a3297be07263f0ab36ee0545abd0835f843f935923d93a",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r-3816039521303021738",
+    "thread_id": "1a22e0843f6913e1",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR15AAM6",
+     "cited": "2026-11-24",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H15-S1-03",
+    "stage": "S1",
+    "company": "Texas Waste Services",
+    "to": "info@texaswasteservices.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Kiddie Academy of Jordan Ranch",
+    "body_len": 820,
+    "body_sha256": "f2350e930b01911f6fd606054ccf5f08719046fefc045a4838cc82b8052cbcaf",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r-5600518571419913329",
+    "thread_id": "1a22e0845cf8c93e",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR1514ZY",
+     "cited": "2026-11-17",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H15-S1-04",
+    "stage": "S1",
+    "company": "Blackwood Portable Restrooms",
+    "to": "byrd@blackwoodportablerestrooms.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Valvoline, Sugar Land",
+    "body_len": 818,
+    "body_sha256": "9c86a25deccb2f49b18b0a0b12d62aaea0f31e61e0f894749932a6249d6cbc9b",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r-1827800329316041557",
+    "thread_id": "1a22e08469daf647",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR1590ZV",
+     "cited": "2026-11-10",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H5-S5-09",
+    "stage": "S5",
+    "company": "TRS Dumpsters",
+    "to": "info@trsdumpsters.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Lake Pointe Plaza, Sugar Land",
+    "body_len": 355,
+    "body_sha256": "19c411f68e8258afadf8df07d0fd23d42bd438ca7b920eec5b13bf3544903888",
+    "is_reply": true,
+    "reply_to_message_id": "1a19d025278adba8",
+    "draft_id": "r-6960102376149953339",
+    "thread_id": "1a17eabebace60b1",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H5-S5-10",
+    "stage": "S5",
+    "company": "AJ Foyt Roll Offs LLC",
+    "to": "info@ajfoyt-rolloffs.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Hoelscher Weatherstrip Manufacturing",
+    "body_len": 359,
+    "body_sha256": "3db654349daa8616880cc69e711e4ae13699764f1788ab2fdd70e9e38e3c3b6c",
+    "is_reply": true,
+    "reply_to_message_id": "1a19d08fe2835ee9",
+    "draft_id": "r-2148498728645345393",
+    "thread_id": "1a17eabec0edc9b1",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H5-S5-11",
+    "stage": "S5",
+    "company": "PARADA WASTE LLC",
+    "to": "paradawaste@gmail.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: HLSR 288, 9950 South Fwy",
+    "body_len": 354,
+    "body_sha256": "eb8af6985f88934e3761f8baa89616d8a19099155ea49a324ee37a04101cb3b0",
+    "is_reply": true,
+    "reply_to_message_id": "1a19d09d9c475c1a",
+    "draft_id": "r-4184716392401154547",
+    "thread_id": "1a17eabefd8ba951",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H5-S5-13",
+    "stage": "S5",
+    "company": "Toss and Haul Dumpsters",
+    "to": "tossandhaul@gmail.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: IDV Red Bluff, 8006 Red Bluff Rd",
+    "body_len": 365,
+    "body_sha256": "469aae5ce3a8a995b7c200734b6def84ec26001598fb3c814859df78e26baaa9",
+    "is_reply": true,
+    "reply_to_message_id": "1a1ac579977aeaeb",
+    "draft_id": "r5301452576816627537",
+    "thread_id": "1a183d8adc408f50",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H5-S5-14",
+    "stage": "S5",
+    "company": "Instant Solutions",
+    "to": "instantsolutions16@gmail.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: TNMP Alvin Construction Center",
+    "body_len": 359,
+    "body_sha256": "07c4a77cefa5d53c928826050a2f82dda5548fda7a2701de54f164c9aa543982",
+    "is_reply": true,
+    "reply_to_message_id": "1a1ac5928a91fe90",
+    "draft_id": "r2181383693842083488",
+    "thread_id": "1a183d8af0f1b520",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H5-S5-15",
+    "stage": "S5",
+    "company": "TAKE1 DUMPSTER RENTAL LLC",
+    "to": "take1dumpsterrental@gmail.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Infrastructure Services, 711 Rankin Rd",
+    "body_len": 363,
+    "body_sha256": "e7e40349164504b456e82539b06328d313d6c04089f7a70bd49273e59fad53ab",
+    "is_reply": true,
+    "reply_to_message_id": "1a1ac609e1799b75",
+    "draft_id": "r6286170179119147479",
+    "thread_id": "1a183d8b194e8def",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H6-S5-01",
+    "stage": "S5",
+    "company": "Harvey's Disposal Service",
+    "to": "harveysds76@gmail.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Ridgelake Cove Clearing and Grubbing",
+    "body_len": 367,
+    "body_sha256": "123cae6079e119814c56b6f5d04ac2c32aee4953a373a003b2b7e4d84928fa58",
+    "is_reply": true,
+    "reply_to_message_id": "1a1ac62634229a15",
+    "draft_id": "r1203859103567102008",
+    "thread_id": "1a183d8b51c61519",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H6-S5-02",
+    "stage": "S5",
+    "company": "Union Dumpster & Rentals",
+    "to": "uniondumpsterrentals@gmail.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Fifth Third Bank Shops at Katy",
+    "body_len": 366,
+    "body_sha256": "6bd86d641ef7b179186cc2fad82f39d89f90324b4868c79e3d9fc0715fb8ea69",
+    "is_reply": true,
+    "reply_to_message_id": "1a1ac69cf59dee26",
+    "draft_id": "r-6833434200070355910",
+    "thread_id": "1a183d8b654c9856",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H6-S5-03",
+    "stage": "S5",
+    "company": "Clean Space Dumpsters",
+    "to": "cleanspacedumpsters@gmail.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: The Retreat, 3139 Grissom Rd",
+    "body_len": 363,
+    "body_sha256": "6b09e8e3be3830555088c43f3ae8d50ae9738b4bf48e4e2c39881e87329bc30d",
+    "is_reply": true,
+    "reply_to_message_id": "1a1b15a31a1d758e",
+    "draft_id": "r-3414302537730239512",
+    "thread_id": "1a19cb5a69c4e1f9",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H6-S5-04",
+    "stage": "S5",
+    "company": "Q-LINE SITE SERVICES, LLC",
+    "to": "manuel-info@qlinesiteservices.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Rooms To Go, Baytown",
+    "body_len": 362,
+    "body_sha256": "0fdf3f288c754cb98607b740cc86587f0443bde280b5afdbdbfaf206ec51a9b2",
+    "is_reply": true,
+    "reply_to_message_id": "1a1b15c138628ce3",
+    "draft_id": "r1612138206028585622",
+    "thread_id": "1a19cb5a94696673",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   }
+  ],
+  "kind": "prepared",
+  "prepared_at": "2026-11-30T19:59:25+00:00"
+ }
+}

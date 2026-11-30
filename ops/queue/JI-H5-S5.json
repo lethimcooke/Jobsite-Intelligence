@@ -23,7 +23,7 @@
       "reply_to_message_id": "1a18d1ef58dc07b5",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r-5345407483162269975",
         "message_id": "1a1d67e56fa61009",
@@ -48,7 +48,7 @@
       "reply_to_message_id": "1a19cf7abcdd9e67",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r6758978555468017589",
         "message_id": "1a1d67e5adfd45b1",
@@ -73,7 +73,7 @@
       "reply_to_message_id": "1a19cf89d24e027b",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r7777016892207402567",
         "message_id": "1a1d67e6043a337e",
@@ -98,7 +98,7 @@
       "reply_to_message_id": "1a19cf9522f29065",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r-30198074470645461",
         "message_id": "1a1d67e94b336bf9",
@@ -123,7 +123,7 @@
       "reply_to_message_id": "1a19cffe847eb9f5",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r8181726861986976902",
         "message_id": "1a1d67e9b52d689b",
@@ -148,7 +148,7 @@
       "reply_to_message_id": "1a19d00e0358a7af",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r3353824245315858129",
         "message_id": "1a1d67e9e33306fb",
@@ -173,7 +173,7 @@
       "reply_to_message_id": "1a19d019c8bc56f5",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r2000020180145284368",
         "message_id": "1a1d67ea2967bb28",
@@ -198,7 +198,7 @@
       "reply_to_message_id": "1a19d025278adba8",
       "attachments": [],
       "hook_type": "",
-      "status": "deferred",
+      "status": "drafted",
       "draft": {
         "draft_id": "r-6960102376149953339",
         "message_id": "1a1d67ea99086d9d",
@@ -207,7 +207,7 @@
         "created_at": "2026-11-13T20:00:56+00:00"
       },
       "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
-      "planned_for": "2026-11-16"
+      "planned_for": "2026-12-01"
     },
     {
       "id": "JI-H5-S5-10",
@@ -223,9 +223,16 @@
       "reply_to_message_id": "1a19d08fe2835ee9",
       "attachments": [],
       "hook_type": "",
-      "status": "deferred",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r-2148498728645345393",
+        "message_id": "1a22e08bc5a14c76",
+        "thread_id": "1a17eabec0edc9b1",
+        "payload_sha256": "f4b97727fbf48ecf87b9caa5ab811d12b1a80f9324a66b4238778dd201260bbb",
+        "created_at": "2026-11-30T19:58:42+00:00"
+      },
+      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
+      "planned_for": "2026-12-01"
     },
     {
       "id": "JI-H5-S5-11",
@@ -241,9 +248,16 @@
       "reply_to_message_id": "1a19d09d9c475c1a",
       "attachments": [],
       "hook_type": "",
-      "status": "deferred",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r-4184716392401154547",
+        "message_id": "1a22e08c0143814f",
+        "thread_id": "1a17eabefd8ba951",
+        "payload_sha256": "e7dee4522d4edb68890ba7b110e3e7c6152ffa2af356ccd3a75e0e32180d08bd",
+        "created_at": "2026-11-30T19:58:42+00:00"
+      },
+      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
+      "planned_for": "2026-12-01"
     },
     {
       "id": "JI-H5-S5-12",
@@ -278,11 +292,18 @@
       "reply_to_message_id": "1a1ac579977aeaeb",
       "attachments": [],
       "hook_type": "",
-      "status": "deferred",
-      "draft": null,
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r5301452576816627537",
+        "message_id": "1a22e08c5430c2bf",
+        "thread_id": "1a183d8adc408f50",
+        "payload_sha256": "d5ff3768dfbcc3e1c9a9ce19b26ae227d34d093736bdc3e20fc0f43e68362328",
+        "created_at": "2026-11-30T19:58:42+00:00"
+      },
       "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
       "hold_reason": "S5 due 2026-11-18 (S1 Oct 30); re-queue then",
-      "hold_note": "2026-11-25: released, due since 2026-11-18 (S2 sent 2026-11-05); buffer for 2026-12-01"
+      "hold_note": "2026-11-25: released, due since 2026-11-18 (S2 sent 2026-11-05); buffer for 2026-12-01",
+      "planned_for": "2026-12-01"
     },
     {
       "id": "JI-H5-S5-14",
@@ -298,11 +319,18 @@
       "reply_to_message_id": "1a1ac5928a91fe90",
       "attachments": [],
       "hook_type": "",
-      "status": "deferred",
-      "draft": null,
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r2181383693842083488",
+        "message_id": "1a22e08cac9d2232",
+        "thread_id": "1a183d8af0f1b520",
+        "payload_sha256": "9cc698e623cf128a5f8c37d3390191e4c49047f151cabfe616a5af2b72b55aab",
+        "created_at": "2026-11-30T19:58:42+00:00"
+      },
       "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
       "hold_reason": "S5 due 2026-11-18 (S1 Oct 30); re-queue then",
-      "hold_note": "2026-11-25: released, due since 2026-11-18 (S2 sent 2026-11-05); buffer for 2026-12-01"
+      "hold_note": "2026-11-25: released, due since 2026-11-18 (S2 sent 2026-11-05); buffer for 2026-12-01",
+      "planned_for": "2026-12-01"
     },
     {
       "id": "JI-H5-S5-15",
@@ -318,11 +346,18 @@
       "reply_to_message_id": "1a1ac609e1799b75",
       "attachments": [],
       "hook_type": "",
-      "status": "deferred",
-      "draft": null,
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r6286170179119147479",
+        "message_id": "1a22e08ce4e50ec0",
+        "thread_id": "1a183d8b194e8def",
+        "payload_sha256": "57bd95321eecf5cda2b1785178911051bbadd948cbd89fe355a587b05f8d9de9",
+        "created_at": "2026-11-30T19:58:42+00:00"
+      },
       "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
       "hold_reason": "S5 due 2026-11-18 (S1 Oct 30); re-queue then",
-      "hold_note": "2026-11-25: released, due since 2026-11-18 (S2 sent 2026-11-05); buffer for 2026-12-01"
+      "hold_note": "2026-11-25: released, due since 2026-11-18 (S2 sent 2026-11-05); buffer for 2026-12-01",
+      "planned_for": "2026-12-01"
     }
   ]
 }

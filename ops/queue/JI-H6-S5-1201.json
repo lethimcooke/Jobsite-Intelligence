@@ -23,9 +23,16 @@
       "reply_to_message_id": "1a1ac62634229a15",
       "attachments": [],
       "hook_type": "",
-      "status": "queued",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r1203859103567102008",
+        "message_id": "1a22e08d27ccfc0d",
+        "thread_id": "1a183d8b51c61519",
+        "payload_sha256": "5df85525301a3761b35a695b1308da9160dd9e8b33b4464960c07b5a82be25e1",
+        "created_at": "2026-11-30T19:58:43+00:00"
+      },
+      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
+      "planned_for": "2026-12-01"
     },
     {
       "id": "JI-H6-S5-02",
@@ -41,9 +48,16 @@
       "reply_to_message_id": "1a1ac69cf59dee26",
       "attachments": [],
       "hook_type": "",
-      "status": "queued",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r-6833434200070355910",
+        "message_id": "1a22e08d7f629b3f",
+        "thread_id": "1a183d8b654c9856",
+        "payload_sha256": "a0e0351501edffb4742e5ec3359e497df936fc77e93ecbe438c0b924f71e52bf",
+        "created_at": "2026-11-30T19:58:43+00:00"
+      },
+      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
+      "planned_for": "2026-12-01"
     },
     {
       "id": "JI-H6-S5-03",
@@ -59,9 +73,16 @@
       "reply_to_message_id": "1a1b15a31a1d758e",
       "attachments": [],
       "hook_type": "",
-      "status": "queued",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r-3414302537730239512",
+        "message_id": "1a22e08dcb59f3f5",
+        "thread_id": "1a19cb5a69c4e1f9",
+        "payload_sha256": "50268dc836a4720ba85cd4b22b0395dc248de8382f9c03980795813e1ab4201b",
+        "created_at": "2026-11-30T19:58:43+00:00"
+      },
+      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
+      "planned_for": "2026-12-01"
     },
     {
       "id": "JI-H6-S5-04",
@@ -77,9 +98,16 @@
       "reply_to_message_id": "1a1b15c138628ce3",
       "attachments": [],
       "hook_type": "",
-      "status": "queued",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r1612138206028585622",
+        "message_id": "1a22e08e07b31455",
+        "thread_id": "1a19cb5a94696673",
+        "payload_sha256": "8955ea90d19bb7d14333f52ef01c89660fa1e11e33a013832765ff67246a72cc",
+        "created_at": "2026-11-30T19:58:43+00:00"
+      },
+      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
+      "planned_for": "2026-12-01"
     },
     {
       "id": "JI-H6-S5-05",
@@ -95,7 +123,7 @@
       "reply_to_message_id": "1a1b1636faade9b9",
       "attachments": [],
       "hook_type": "",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
     },
@@ -113,7 +141,7 @@
       "reply_to_message_id": "1a1b165493903d9e",
       "attachments": [],
       "hook_type": "",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
     },
@@ -131,7 +159,7 @@
       "reply_to_message_id": "1a1b16cbe8fb5bee",
       "attachments": [],
       "hook_type": "",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
     },
@@ -168,7 +196,7 @@
       "reply_to_message_id": "1a1b16ee815d5c9f",
       "attachments": [],
       "hook_type": "",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
     },
@@ -186,7 +214,7 @@
       "reply_to_message_id": "1a1b175c31d9d52c",
       "attachments": [],
       "hook_type": "",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
     },
@@ -204,7 +232,7 @@
       "reply_to_message_id": "1a1b1779cc2cf22b",
       "attachments": [],
       "hook_type": "",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
     },
@@ -222,7 +250,7 @@
       "reply_to_message_id": "1a1b17ed61a7e72f",
       "attachments": [],
       "hook_type": "",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
     },
@@ -259,7 +287,7 @@
       "reply_to_message_id": "1a1b1809c8b2a641",
       "attachments": [],
       "hook_type": "",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
     }

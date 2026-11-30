@@ -23,9 +23,16 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "industrial",
-      "status": "queued",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r-4302975449407719385",
+        "message_id": "1a22e0840ebb05e6",
+        "thread_id": "1a22e0840ebb05e6",
+        "payload_sha256": "88b1f2ed9bafe0fa0dc79fcf4fc68f28804ba65dc49b7cd68de3b470b34c19c4",
+        "created_at": "2026-11-30T19:58:01+00:00"
+      },
+      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
+      "planned_for": "2026-12-01"
     },
     {
       "id": "JI-H15-S1-02",
@@ -41,9 +48,16 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "industrial",
-      "status": "queued",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r-3816039521303021738",
+        "message_id": "1a22e0843f6913e1",
+        "thread_id": "1a22e0843f6913e1",
+        "payload_sha256": "0103ed2be62e5869b2834e5abba0c3abddd947bf07abf925e4145c288e8a909c",
+        "created_at": "2026-11-30T19:58:01+00:00"
+      },
+      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
+      "planned_for": "2026-12-01"
     },
     {
       "id": "JI-H15-S1-03",
@@ -59,9 +73,16 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "commercial",
-      "status": "queued",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r-5600518571419913329",
+        "message_id": "1a22e0845cf8c93e",
+        "thread_id": "1a22e0845cf8c93e",
+        "payload_sha256": "87e481afd321d6e0027c5c1c2288111a16b8edf588a8ead44aa19679ce18879f",
+        "created_at": "2026-11-30T19:58:01+00:00"
+      },
+      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
+      "planned_for": "2026-12-01"
     },
     {
       "id": "JI-H15-S1-04",
@@ -77,9 +98,16 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "commercial",
-      "status": "queued",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r-1827800329316041557",
+        "message_id": "1a22e08469daf647",
+        "thread_id": "1a22e08469daf647",
+        "payload_sha256": "5f172b8b49bcd3176fe82d0bb8d24961be32fb66d020c82406981166c0d2cddf",
+        "created_at": "2026-11-30T19:58:02+00:00"
+      },
+      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
+      "planned_for": "2026-12-01"
     }
   ]
 }
