@@ -163,3 +163,7 @@ date,metro,service,area,searches,own_site_emails,send_ready_added
 2026-11-27,Houston,portable toilet,East (Pasadena/Baytown/La Porte/Crosby/Channelview/Cleveland),16,0,0
 2026-11-27,Houston,roll-off,South (Pearland/Friendswood/League City/Galveston/Texas City/Sugar Land/Alvin/Angleton/Lake Jackson),24,0,0
 2026-11-27,Houston,portable toilet,South (Pearland/Friendswood/League City/Galveston/Texas City/Sugar Land/Angleton/Brazoria septic),20,0,0
+2026-11-30,Houston,roll-off,Outer ring web search (Fulshear/Brookshire/Magnolia/Alvin/Angleton/Crosby/Huffman/Dickinson/Santa Fe/Baytown/Cleveland/Splendora/Sealy/Galveston/Wharton/Dayton/Fort Bend/Tomball/Pinehurst/Kingwood/Porter; Exa 429 after 1),19,0,0
+2026-11-30,Houston,portable toilet,Outer ring web search (Conroe/Willis/Rosenberg/Pearland/Manvel/Baytown/Pasadena/Katy/Cypress/Woodlands/Brazoria/Montgomery/Waller/Rosharon),10,0,0
+2026-11-30,Houston,roll-off,Name lookups + worklist no_email recheck + list fit recheck (Crawl4AI; Sugar Land operator list),18,3,1
+2026-11-30,Houston,portable toilet,Name lookups + worklist no_email recheck (Crawl4AI; BBB Houston category),12,0,1

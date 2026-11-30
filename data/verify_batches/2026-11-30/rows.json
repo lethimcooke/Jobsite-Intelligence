@@ -1,0 +1,26 @@
+[
+ {
+  "email": "service@nexwaste.com",
+  "company": "Nexwaste LLC (Recon Services)",
+  "metro": "Houston",
+  "site": "RN112559307",
+  "source": "to_verify_2026-11-30.csv",
+  "since": "2026-11-30"
+ },
+ {
+  "email": "service@controlwasteservices.com",
+  "company": "Control Waste Services LLC",
+  "metro": "Houston",
+  "site": "RN112564695",
+  "source": "to_verify_2026-11-30.csv",
+  "since": "2026-11-30"
+ },
+ {
+  "email": "latrece@kingmetalshouston.com",
+  "company": "LM Waste Solutions LLC",
+  "metro": "Houston",
+  "site": "RN112559042",
+  "source": "to_verify_2026-11-30.csv",
+  "since": "2026-11-30"
+ }
+]

@@ -1,0 +1,49 @@
+{
+  "batch": "JI-H16",
+  "city": "Houston",
+  "stage": "S1",
+  "source": "outreach\\H16_S1_Copy.md",
+  "section": null,
+  "title_prefix": "H16",
+  "source_sha256": "f6b19da78084424279795607a57f0febbf6e98f0f85f85b3f222bd53b7ebbc6c",
+  "packet": null,
+  "created_at": "2026-11-30T22:12:16+00:00",
+  "records": [
+    {
+      "id": "JI-H16-S1-01",
+      "seq": 1,
+      "batch": "JI-H16",
+      "company": "K&K Dumpster Rentals",
+      "city": "Houston",
+      "stage": "S1",
+      "from": "sites@asterfieldgroup.com",
+      "to": "002kevinrodriguez@gmail.com",
+      "subject": "Gen Park 1M",
+      "body": "Hi K&K Dumpster Rentals team,\n\nTCEQ's Central Registry lists a construction stormwater authorization (TXR1591ZZ) with a record date of November 20 for Gen Park 1M at 12515 Lockwood Rd, Houston in Harris County. The operator on file is David E Harvey Builders Inc.\n\nIt's in Houston, one of the areas you serve, and a construction job like this is the kind your roll-off dumpsters serve; that's our read, not the filing.\n\nWe're a research service with no tie to the project. The sample costs nothing; after it, our 30-day pilot is a one-time $500 for 15–20 verified projects, with no subscription.\n\nWant five sites like this in your service area, free?\n\nHouston Jobsite Intelligence\nAsterfield Group\nsites@asterfieldgroup.com",
+      "reply_to_message_id": null,
+      "attachments": [],
+      "hook_type": "construction",
+      "status": "queued",
+      "draft": null,
+      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+    },
+    {
+      "id": "JI-H16-S1-02",
+      "seq": 2,
+      "batch": "JI-H16",
+      "company": "Trailer Ready Rentals LLC",
+      "city": "Houston",
+      "stage": "S1",
+      "from": "sites@asterfieldgroup.com",
+      "to": "trailerreadyrentals@gmail.com",
+      "subject": "Project Goldeneye",
+      "body": "Hi Trailer Ready Rentals team,\n\nTCEQ's Central Registry lists a construction stormwater authorization (TXR1593ZV) with a record date of November 10 for Project Goldeneye at Common Dock Dr, Houston in Harris County. The operator on file is Rogers-O'Brien Construction Company LLC.\n\nIt's in Houston, one of the areas you serve, and an industrial job like this is the kind your restroom trailers serve; that's our read, not the filing.\n\nWe're a research service with no tie to the project. The sample costs nothing; after it, our 30-day pilot is a one-time $500 for 15–20 verified projects, with no subscription.\n\nWant five sites like this in your service area, free?\n\nHouston Jobsite Intelligence\nAsterfield Group\nsites@asterfieldgroup.com",
+      "reply_to_message_id": null,
+      "attachments": [],
+      "hook_type": "industrial",
+      "status": "queued",
+      "draft": null,
+      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+    }
+  ]
+}
