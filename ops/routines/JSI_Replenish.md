@@ -61,7 +61,7 @@ Call `get_usage` first (README, Logging).
    `data/to_verify_<today>.csv` (append if it exists) with no copy and no queue row; add the hauler to
    `data/hauler_list_houston.csv` as `Not contacted`.
 5a. **Owner names (user, Dec 1: mirror of ASI).** After queue rows exist, run
-   `D:\Workspaceustin-signage-repo\local	ools\sellbird-venv\Scripts\python.exe ops/routines/tools/owner_names.py --repo . find --lists "data/hauler_list_*.csv"`.
+   `D:\Workspace\austin-signage-repo\local\tools\sellbird-venv\Scripts\python.exe ops/routines/tools/owner_names.py --repo . find --lists "data/hauler_list_*.csv"`.
    It reads each open S1 hauler's own site for the owner (Sellbird's free people finder, no model calls) and writes
    `data/owner_names.csv`. Mark each `candidate` `ok` only for a real person named as owner, founder or president of that
    hauler; `reject` slogans, brands or a name other than the one the address belongs to. Then `... owner_names.py --repo . apply`
