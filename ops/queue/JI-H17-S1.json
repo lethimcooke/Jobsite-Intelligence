@@ -25,7 +25,7 @@
       "hook_type": "construction",
       "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-H17-S1-02",
@@ -43,7 +43,7 @@
       "hook_type": "construction",
       "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-H17-S1-03",
@@ -61,7 +61,7 @@
       "hook_type": "construction",
       "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-H17-S1-04",
@@ -79,7 +79,7 @@
       "hook_type": "commercial",
       "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-H17-S1-05",
@@ -97,7 +97,7 @@
       "hook_type": "construction",
       "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-H17-S1-06",
@@ -115,7 +115,7 @@
       "hook_type": "construction",
       "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-H17-S1-07",
@@ -133,7 +133,7 @@
       "hook_type": "construction",
       "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-H17-S1-08",
@@ -151,7 +151,7 @@
       "hook_type": "construction",
       "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-H17-S1-09",
@@ -169,7 +169,7 @@
       "hook_type": "construction",
       "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     }
   ]
 }

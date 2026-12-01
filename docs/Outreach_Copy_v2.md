@@ -138,7 +138,7 @@ sites@asterfieldgroup.com
 Every cold email (S1, S2, S5) ends with the opt-out line, then the mailing address once the user
 supplies it:
 ```
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 [MAILING ADDRESS]
 ```
 
@@ -163,7 +163,7 @@ Houston Jobsite Intelligence
 Asterfield Group
 sites@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 [MAILING ADDRESS]
 ```
 
@@ -199,7 +199,7 @@ Houston Jobsite Intelligence
 Asterfield Group
 sites@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 [MAILING ADDRESS]
 ```
 If the operator on file is the owner rather than a contractor (a bank, a manufacturer, a utility),
@@ -219,7 +219,7 @@ Houston Jobsite Intelligence
 Asterfield Group
 sites@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 [MAILING ADDRESS]
 ```
 

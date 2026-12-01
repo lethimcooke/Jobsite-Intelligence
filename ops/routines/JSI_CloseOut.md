@@ -36,7 +36,7 @@ prepared batch: it costs one labeled draft, proves the batch builds, and is what
 Replies, bounces and opt-outs since the last close-out on `sites@` threads only, per ops/README.md step 1:
 `to:sites@asterfieldgroup.com -from:asterfieldgroup.com newer_than:3d` (then `get_thread` on each hit) and
 `from:(mailer-daemon OR postmaster) newer_than:3d` (act only on addresses in our ledger or queues). Record each in the
-tracker and the list; a reply sets `Replied <date> (...)`; opt-outs go to `data/do_not_contact.csv` with no reply. A hot
+tracker and the list; a reply sets `Replied <date> (...)`; opt-outs go to `data/do_not_contact.csv` with no reply (a bare "no thanks" is an opt-out only under the old "no thanks" footer; under the STOP footer it is a decline and gets a win-back). A hot
 reply (asks for the sample or the pilot, says interested) leads the alert with "HOT: <business>". Business names only,
 never a person's name.
 

@@ -81,7 +81,7 @@
         "payload_sha256": "0f30e2340c82c7f6b23f186ee9f82aae604192d1df1965d0df12fac6f77fca47",
         "created_at": "2026-11-13T20:00:03+00:00"
       },
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again.",
       "held_from": "2026-11-30",
       "hold_note": "2026-11-25: stale hook (record date 2026-10-12 is 49 days before 2026-11-30 (over 45)); needs a re-hook"
     },
@@ -126,7 +126,7 @@
       "hook_type": "",
       "status": "held_stale",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again.",
       "hold_reason": "Nov 13 close-out: copy cites a Central Registry record date of Oct 8, but the live TCEQ record for TXR1567ZR shows 2019-06-03 / 2021-04-14 (Oct 8 is the EPA original issue date). Needs a re-hook or copy fix before sending."
     },
     {
@@ -151,7 +151,7 @@
         "payload_sha256": "8a6e8375edfa00449a8236f316b6a65041a0688bbaa4f8b8a753222f769dd9fe",
         "created_at": "2026-11-13T20:00:03+00:00"
       },
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again.",
       "held_from": "2026-11-30",
       "hold_note": "2026-11-25: stale hook (record date 2026-10-14 is 47 days before 2026-11-30 (over 45)); needs a re-hook"
     }

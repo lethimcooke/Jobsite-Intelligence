@@ -272,6 +272,14 @@ def footer_text(rules, stage):
     return "\n".join(x for x in (f.get("text", ""), f.get("address", "")) if x)
 
 
+def legacy_footers(rules, stage):
+    """Footer lines retired by a rules change; still valid on records already drafted or sent (user, Dec 1: STOP)."""
+    f = rules.get("footer") or {}
+    if stage not in f.get("stages", []):
+        return []
+    return ["\n".join(x for x in (t, f.get("address", "")) if x) for t in f.get("legacy_texts", [])]
+
+
 def check_record(rec, rules, lists, dnc, s1_dates=None, other=None):
     errs = []
     for k in ("id", "batch", "company", "city", "stage", "from", "to", "subject", "body"):
@@ -315,7 +323,9 @@ def check_record(rec, rules, lists, dnc, s1_dates=None, other=None):
             if p not in rec["body"]:
                 errs.append(f"price wording missing: {p}")
     want = footer_text(rules, stage)
-    if want and rec.get("footer") != want:
+    if want and rec.get("footer") != want and not (
+            rec.get("status") not in ("queued", "deferred", "held_stale")
+            and rec.get("footer") in legacy_footers(rules, stage)):
         errs.append("opt-out footer missing or out of date (re-convert the queue)")
     if "—" in (rec.get("footer") or ""):
         errs.append("em dash in footer")
@@ -556,8 +566,10 @@ def convert(source, batch, city, stage, rules, packet=None, section=None, title_
             raise OpsError("internal: body not verbatim")
         text_body = body.group(1)
         # A copy file that already ends the body with the opt-out line: keep it once, as the footer.
-        if footer and text_body.rstrip().endswith("\n\n" + footer):
-            text_body = text_body.rstrip()[:-len(footer)].rstrip()
+        for old in ([footer] if footer else []) + legacy_footers(rules, stage):
+            if text_body.rstrip().endswith("\n\n" + old):
+                text_body = text_body.rstrip()[:-len(old)].rstrip()
+                break
         records.append({
             "id": rid, "seq": num, "batch": batch, "company": title, "city": city, "stage": stage,
             "from": rules["senders"][city]["from"], "to": to.group(1), "subject": subj.group(1),

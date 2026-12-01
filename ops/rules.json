@@ -155,7 +155,11 @@
       "S2",
       "S5"
     ],
-    "text": "If this isn't useful, reply \"no thanks\" and I won't email again.",
+    "text": "If this isn't useful, reply \"STOP\" and I won't email again.",
+    "legacy_texts": [
+      "If this isn't useful, reply \"no thanks\" and I won't email again."
+    ],
+    "stop_note": "User, Dec 1: the opt-out word is STOP. Records already drafted keep the legacy line; a no-thanks reply to an email that carried the legacy line is still an opt-out.",
     "address": ""
   },
   "reviewed_on": "2026-10-14",

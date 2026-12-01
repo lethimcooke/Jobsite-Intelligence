@@ -50,7 +50,7 @@
       "hook_type": "commercial",
       "status": "held_stale",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again.",
       "hold_note": "2026-11-25: stale hook (record date 2026-10-13 is 48 days before 2026-11-30 (over 45)); needs a re-hook"
     },
     {
@@ -69,7 +69,7 @@
       "hook_type": "construction",
       "status": "held_stale",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again.",
       "hold_note": "2026-11-25: stale hook (record date 2026-10-14 is 47 days before 2026-11-30 (over 45)); needs a re-hook"
     }
   ]

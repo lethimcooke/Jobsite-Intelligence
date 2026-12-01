@@ -25,7 +25,7 @@
       "hook_type": "",
       "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-H12-S2-04",
@@ -43,7 +43,7 @@
       "hook_type": "",
       "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     }
   ]
 }
