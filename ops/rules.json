@@ -4,7 +4,8 @@
   "note": "Rules for Jobsite Intelligence, same schema as ASI's ops/rules.json, read by scripts/ji_ops.py. Sender (user, Oct 14): every metro sends from sites@asterfieldgroup.com with its own display name, \"[City] Jobsite Intelligence\"; Houston only for now because a manifest maps one display name per address. The tracker wins over this file.",
   "lists": {
     "files": [
-      "hauler_list_houston.csv"
+      "hauler_list_houston.csv",
+      "hauler_list_dfw.csv"
     ],
     "glob": "",
     "primary": "email",
