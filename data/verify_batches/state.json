@@ -31,7 +31,10 @@
    ],
    "rows": 24,
    "outbox": "D:\\Workspace\\austin-signage-repo\\verify\\outbox\\2026-11-24.csv",
-   "route": "web"
+   "route": "web",
+   "imported": "2026-12-01",
+   "results_file": "UPLOAD_2026-12-01_FULL_REPORT_PARTIALLY_VERIFIED_MILLIONVERIFIER.COM.csv",
+   "missing": 0
   },
   {
    "id": "2026-11-24-2",
@@ -48,7 +51,10 @@
    ],
    "rows": 8,
    "outbox": "D:\\Workspace\\austin-signage-repo\\verify\\outbox\\2026-11-24.csv",
-   "route": "web"
+   "route": "web",
+   "imported": "2026-12-01",
+   "results_file": "UPLOAD_2026-12-01_FULL_REPORT_PARTIALLY_VERIFIED_MILLIONVERIFIER.COM.csv",
+   "missing": 0
   },
   {
    "id": "2026-11-25",
@@ -98,7 +104,10 @@
    ],
    "rows": 41,
    "outbox": "D:\\Workspace\\austin-signage-repo\\verify\\outbox\\2026-11-25.csv",
-   "route": "web"
+   "route": "web",
+   "imported": "2026-12-01",
+   "results_file": "UPLOAD_2026-12-01_FULL_REPORT_PARTIALLY_VERIFIED_MILLIONVERIFIER.COM.csv",
+   "missing": 0
   },
   {
    "id": "2026-11-25-2",
@@ -113,7 +122,10 @@
    ],
    "rows": 6,
    "outbox": "D:\\Workspace\\austin-signage-repo\\verify\\outbox\\2026-11-25.csv",
-   "route": "web"
+   "route": "web",
+   "imported": "2026-12-01",
+   "results_file": "UPLOAD_2026-12-01_FULL_REPORT_PARTIALLY_VERIFIED_MILLIONVERIFIER.COM.csv",
+   "missing": 0
   },
   {
    "id": "2026-11-25-3",
@@ -132,7 +144,10 @@
    ],
    "rows": 10,
    "outbox": "D:\\Workspace\\austin-signage-repo\\verify\\outbox\\2026-11-25.csv",
-   "route": "web"
+   "route": "web",
+   "imported": "2026-12-01",
+   "results_file": "UPLOAD_2026-12-01_FULL_REPORT_PARTIALLY_VERIFIED_MILLIONVERIFIER.COM.csv",
+   "missing": 0
   },
   {
    "id": "2026-11-27",
@@ -161,5 +176,22 @@
    "route": "web"
   }
  ],
- "unknown_count": {}
+ "unknown_count": {
+  "info@baytownportapotty.com": 1,
+  "contact@cypressportapottyrental.com": 1,
+  "contact@portapottyrentalkingwood.com": 1,
+  "contact@portapottyrentalrosenberg.com": 1,
+  "contact@sugarlandportapotty.com": 1,
+  "service@texaspridedisposal.com": 1,
+  "contact@portapottyrentalmissouricity.com": 1,
+  "contact@portapottyguys.com": 1,
+  "contact@portapottyrentalkaty.com": 1,
+  "isaac@huntsrolloff.com": 1,
+  "info@portapottyrentalchannelview.com": 1,
+  "contact@quickpotty.com": 1,
+  "info@portapottyrentalfriendswood.com": 1,
+  "info@portapottyrentalatascocita.com": 1,
+  "info@portapottyrentalconroetx.com": 1,
+  "info@huntsvilleportapottyrentals.com": 1
+ }
 }
