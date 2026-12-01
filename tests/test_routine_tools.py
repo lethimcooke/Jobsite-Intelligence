@@ -343,12 +343,12 @@ class Verify(Repo):
 class Views(Repo):
     def test_status_and_calendar_run_on_a_small_repo(self):
         self.queue("JI-T1-S1", [s1(1, "info@aroll.com", "A Roll-Off"), s1(2, "sales@bwaste.com", "B Waste"),
-                                s1(3, "c@cport.com", "C Portables", city="DFW")])
+                                s1(3, "c@cport.com", "C Portables", city="Austin")])
         out = self.p("status.md")
         self.tool("daily_status.py", "--out", out, "--today", "2026-11-24", "--now", "18:30", "--stale-out", self.p("stale.json"))
         with open(out, encoding="utf-8") as fh: s = fh.read()
         self.assertIn("RESERVE LOW: 2 ready", s)
-        self.assertIn("waits for a sender alias (DFW) 1", s)
+        self.assertIn("waits for a sender alias (Austin) 1", s)
         self.assertIn("MISSING BATCH for 2026-11-25", s)
         cal = self.p("ops/routines/CALENDAR.md")
         self.tool("calendar_view.py", "--start", "2026-11-25", "--out", cal)

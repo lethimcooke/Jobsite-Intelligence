@@ -69,6 +69,14 @@ class Rules(Base):
     def test_signature_is_houston_jobsite(self):
         self.assertEqual(SIG, "Houston Jobsite Intelligence\nAsterfield Group\nsites@asterfieldgroup.com")
     def test_asi_alias_refused(self): self.has(self.errs(**{"from": "houston@asterfieldgroup.com"}), "wrong sender")
+    def test_dfw_signature_and_alias(self):
+        """User, Dec 1: dfwjobsite@ exists as Send mail as; not dfwsites@ (matches sites@) and never dfw@ (ASI)."""
+        self.assertEqual(ops.signature(RULES, "DFW"), "DFW Jobsite Intelligence\nAsterfield Group\ndfwjobsite@asterfieldgroup.com")
+        frm = RULES["senders"]["DFW"]["from"]
+        self.assertNotIn("sites@", frm)
+        self.assertNotIn("dfw@", frm)
+    def test_houston_alias_refused_for_dfw(self):
+        self.has(self.errs(city="DFW", **{"from": "sites@asterfieldgroup.com"}), "wrong sender")
     def test_never_claimcascade(self):
         self.has(self.errs(body=self.row["body"].replace("TCEQ lists", "team@claimcascade.com lists")), "banned address")
     def test_em_dash(self): self.has(self.errs(body=self.row["body"].replace("a filing", "a filing — new")), "em dash")
@@ -115,7 +123,8 @@ class SharedMailbox(Base):
         m = ops.build_manifest([("q", {"records": [r]})], RULES, self.d, "2026-10-15")
         e = m["entries"][0]
         self.assertEqual((m["business"], m["max_total"], m["share"]), ("Jobsite Intelligence", 60, 15))
-        self.assertEqual(m["aliases"], {"sites@asterfieldgroup.com": "Houston Jobsite Intelligence"})
+        self.assertEqual(m["aliases"], {"sites@asterfieldgroup.com": "Houston Jobsite Intelligence",
+                                        "dfwjobsite@asterfieldgroup.com": "DFW Jobsite Intelligence"})
         self.assertEqual((e["from_alias"], e["display_name"]), ("sites@asterfieldgroup.com", "Houston Jobsite Intelligence"))
         self.assertIn("blocked.com", m["dnc_domains"])
         subject, _ = ops.manifest_draft(m)
