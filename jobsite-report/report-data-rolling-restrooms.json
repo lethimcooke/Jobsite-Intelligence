@@ -1,0 +1,131 @@
+{
+  "meta": {
+    "documentTitle": "Houston Jobsite Intelligence, sample report for Houston Rolling Restrooms, Asterfield Group",
+    "pdfAuthor": "Asterfield Group",
+    "pdfSubject": "Five new construction sites in the Houston area, from TCEQ stormwater records.",
+    "pdfKeywords": "Houston, Kingwood, TCEQ, construction stormwater, restroom trailers, portable toilets, Asterfield Group"
+  },
+  "brand": {
+    "wordmark": "Asterfield",
+    "companyLine": "ASTERFIELD GROUP"
+  },
+  "report": {
+    "eyebrow": "HOUSTON JOBSITE INTELLIGENCE",
+    "city": "Houston",
+    "reportShortLabel": "ROLLING RESTROOMS SAMPLE",
+    "headline": "Five new construction sites in the Houston area you serve.",
+    "supportingCopy": "Each site comes from a TCEQ construction stormwater record, picked for your construction and commercial restroom trailers and read for site needs, with every operator on file.",
+    "reportIdentifier": "SAMPLE REPORT FOR HOUSTON ROLLING RESTROOMS",
+    "preparedFor": "Prepared for Houston Rolling Restrooms",
+    "territory": "Houston service area",
+    "projectCountLabel": "5 Sites",
+    "preparedDate": "Prepared December 1, 2026",
+    "footerLine": "Public-record intelligence / Verify before outreach",
+    "contactEmail": "sites@asterfieldgroup.com",
+    "scopeLabel": "Likely restroom need (our read)"
+  },
+  "projects": [
+    {
+      "number": "01",
+      "name": "AutoZone, Kingwood",
+      "tag": "Portable toilets",
+      "address": "1330 Northpark Dr, Kingwood, TX",
+      "area": "Kingwood, Harris County",
+      "dateLabel": "Authorized",
+      "filedStart": "Oct 9, 2026",
+      "valueLabel": "From your service city",
+      "value": "About 22 mi from Houston (our read)",
+      "recordLabel": "TCEQ TXR1579ZR",
+      "recordUrl": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112545470&program_code=STORM",
+      "whatsFiled": "Construction stormwater authorization for the AutoZone at the Kingwood address above, operator on file HJB Construction Inc.",
+      "likelyScope": "Portable toilets or a restroom trailer for the crew on a commercial build; our read from the site name, not the filing.",
+      "whoDecides": "Operator on file is HJB Construction Inc, a routing contact, not confirmed as the decision-maker for site services. No vendor is named in the record, which is not the same as no vendor chosen.",
+      "contactLine": "Operator on file: HJB Construction Inc (business name from the TCEQ record)",
+      "firstStep": "Call the operator's main office and ask who books site services for this job."
+    },
+    {
+      "number": "02",
+      "name": "Baylor College of Medicine Clinic",
+      "tag": "Portable toilets",
+      "address": "6620 Main St, Houston, TX",
+      "area": "Houston, Harris County",
+      "dateLabel": "Authorized",
+      "filedStart": "Nov 18, 2026",
+      "valueLabel": "From your service city",
+      "value": "In Houston (our read)",
+      "recordLabel": "TCEQ TXR1556ZY",
+      "recordUrl": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN109138370&program_code=STORM",
+      "whatsFiled": "Three active construction stormwater authorizations at this Main St address, filed 2016, 2018 and 2026, each with its own operator on file.",
+      "likelyScope": "Restroom trailers or portable toilets for the crew on an institutional build; our read from the site name, not the filing.",
+      "whoDecides": "Operators on file are routing contacts, not confirmed as the decision-maker for site services. No vendor is named in the record, which is not the same as no vendor chosen.",
+      "contactLine": "Operators: W S Bellows Construction (2026), Baylor College of Medicine, JLL",
+      "firstStep": "Call W S Bellows' main office, the newest operator on file, and ask who books site services for this job."
+    },
+    {
+      "number": "03",
+      "name": "New Middle School 8",
+      "tag": "Portable toilets",
+      "address": "14600 Woodson Park Dr, Houston, TX",
+      "area": "Houston, Harris County",
+      "dateLabel": "Authorized",
+      "filedStart": "Nov 17, 2026",
+      "valueLabel": "From your service city",
+      "value": "In Houston (our read)",
+      "recordLabel": "TCEQ TXR1526ZY",
+      "recordUrl": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN105664072&program_code=STORM",
+      "whatsFiled": "Construction stormwater authorization for a new middle school, filed November 2026; a 2008 authorization at the address also shows active.",
+      "likelyScope": "Portable toilets and a restroom trailer for crews on a school build; our read from the site name, not the filing.",
+      "whoDecides": "Operators on file are routing contacts, not confirmed as the decision-maker for site services. No vendor is named in the record, which is not the same as no vendor chosen.",
+      "contactLine": "Operators on file: Prime Contractors Inc (2026), Durotech LP (2008)",
+      "firstStep": "Call Prime Contractors' main office, the 2026 operator on file, and ask who books site services for this job."
+    },
+    {
+      "number": "04",
+      "name": "NP90 Bldg 5 Pepsi Expansion",
+      "tag": "Portable toilets",
+      "address": "13444 Crosby Fwy, Houston, TX",
+      "area": "Houston, Harris County",
+      "dateLabel": "Authorized",
+      "filedStart": "Nov 18, 2026",
+      "valueLabel": "From your service city",
+      "value": "In Houston (our read)",
+      "recordLabel": "TCEQ TXR1569ZY",
+      "recordUrl": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112565700&program_code=STORM",
+      "whatsFiled": "Construction stormwater authorization for an expansion of Building 5 at the Crosby Fwy address above, operator on file K Low Construction LLC.",
+      "likelyScope": "Portable toilets or a restroom trailer for the crew on an industrial expansion; our read from the site name, not the filing.",
+      "whoDecides": "Operator on file is K Low Construction LLC, a routing contact, not confirmed as the decision-maker for site services. No vendor is named in the record, which is not the same as no vendor chosen.",
+      "contactLine": "Operator on file: K Low Construction LLC (business name from the TCEQ record)",
+      "firstStep": "Call the operator's main office and ask who books site services for this job."
+    },
+    {
+      "number": "05",
+      "name": "QuikTrip Store 4638",
+      "tag": "Portable toilets",
+      "address": "711, 727 and 729 McCarty St, Houston, TX",
+      "area": "Houston, Harris County",
+      "dateLabel": "Authorized",
+      "filedStart": "Nov 10, 2026",
+      "valueLabel": "From your service city",
+      "value": "In Houston (our read)",
+      "recordLabel": "TCEQ TXR1549ZV",
+      "recordUrl": "https://data.texas.gov/resource/tzyg-j7q4.json?ref_num_txt=RN112559307&program_code=STORM",
+      "whatsFiled": "Construction stormwater authorization for a QuikTrip store at the McCarty St addresses above, operator on file Wurzel Builders Ltd.",
+      "likelyScope": "Portable toilets for the crew on a commercial build; our read from the site name, not the filing.",
+      "whoDecides": "Operator on file is Wurzel Builders Ltd, a routing contact, not confirmed as the decision-maker for site services. No vendor is named in the record, which is not the same as no vendor chosen.",
+      "contactLine": "Operator on file: Wurzel Builders Ltd (business name from the TCEQ record)",
+      "firstStep": "Call the operator's main office and ask who books site services for this job."
+    }
+  ],
+  "pilot": {
+    "eyebrow": "ABOUT THIS SAMPLE",
+    "headline": "How this list was built.",
+    "bullets": [
+      "Five sites pulled from TCEQ construction stormwater records, each with its own authorization number, each checked ACTIVE on December 1.",
+      "Distances and site needs are our read of the public record, not confirmation that work has started or that a vendor is unselected.",
+      "No individual names; every contact is a business name on file."
+    ],
+    "disclosure": "A stormwater authorization shows a site is permitted for construction; it does not say who supplies its restrooms.",
+    "contactEmail": "sites@asterfieldgroup.com",
+    "contactLine": "Prepared by Asterfield Group."
+  }
+}
