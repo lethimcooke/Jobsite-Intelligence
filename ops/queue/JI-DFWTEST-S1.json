@@ -1,0 +1,40 @@
+{
+  "batch": "JI-DFW4",
+  "city": "DFW",
+  "stage": "S1",
+  "source": "outreach\\DFW4_S1_Copy.md",
+  "section": null,
+  "title_prefix": "DFW4",
+  "source_sha256": "b4e1e3935c9821e7b33865300d229b819a02764e7ea9d65627f127ca1b4876cf",
+  "packet": null,
+  "created_at": "2026-12-01T22:30:28+00:00",
+  "records": [
+    {
+      "id": "JI-DFWTEST-S1-01",
+      "seq": 1,
+      "batch": "JI-DFWTEST",
+      "company": "Fusion Waste & Recycling",
+      "city": "DFW",
+      "stage": "S1",
+      "from": "dfwjobsite@asterfieldgroup.com",
+      "to": "service@fusionwaste.com",
+      "subject": "QTS DFW2 DC7",
+      "body": "Hi Fusion Waste & Recycling team,\n\nTCEQ's Central Registry lists a construction stormwater authorization (TXR15AAL3) with a record date of November 24 for QTS DFW2 DC7 at 1341 N Sunrise Rd, Lancaster in Dallas County. The operator on file is HCBeck Ltd.\n\nIt's in the Dallas area, one of the areas you serve, and an industrial job like this is the kind your roll-off containers serve; that's our read, not the filing.\n\nWe're a research service with no tie to the project. The sample costs nothing; after it, our 30-day pilot is a one-time $500 for 15–20 verified projects, with no subscription.\n\nWant five sites like this in your service area, free?\n\nDFW Jobsite Intelligence\nAsterfield Group\ndfwjobsite@asterfieldgroup.com",
+      "reply_to_message_id": null,
+      "attachments": [],
+      "hook_type": "industrial",
+      "status": "held",
+      "draft": {
+        "draft_id": "r6685979789582895607",
+        "message_id": "1a233bd8903ee934",
+        "thread_id": "1a233bd8903ee934",
+        "payload_sha256": "c17e2f01ed4fd481074bba49834bcbe2e253e818f4d46fe20fa2c1890040e49e",
+        "created_at": "2026-12-01T22:34:06+00:00"
+      },
+      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
+      "planned_for": "2026-12-02",
+      "hold_note": "DFW sender dry-run test only (manifest 2026-12-02 0444739578d5..., dry_run_only true, draft r-971197194416881118). Never send or re-plan this row. After the Sender Log shows WOULD SEND or SKIP for JI-DFWTEST-S1-01, delete test draft r6685979789582895607 and its manifest draft."
+    }
+  ],
+  "note": "DFW sender dry-run test (user, Dec 1): one manifest marked dry_run_only; never sent. Real row stays held in JI-DFW4-S1."
+}

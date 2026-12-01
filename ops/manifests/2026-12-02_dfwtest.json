@@ -1,0 +1,51 @@
+{
+  "subject": "ASI-MANIFEST v1 2026-12-02 0444739578d57e18404052b28b36df438265a397c5b85a6573b2c4bc41307f57",
+  "manifest": {
+    "version": 1,
+    "send_date": "2026-12-02",
+    "created_at": "2026-12-01T22:34:06+00:00",
+    "business": "Jobsite Intelligence",
+    "dry_run_only": true,
+    "max_total": 60,
+    "max_s1": 5,
+    "share": 15,
+    "aliases": {
+      "sites@asterfieldgroup.com": "Houston Jobsite Intelligence",
+      "dfwjobsite@asterfieldgroup.com": "DFW Jobsite Intelligence"
+    },
+    "dnc_emails": [
+      "admin@quickwaste.com",
+      "contact@missouricityportapotty.com",
+      "info@dollysdumpstershouston.com",
+      "info@dumpsterconroe.com",
+      "info@texasgulfrecycling.com",
+      "quickwasteservices@gmail.com",
+      "support@dumpsterintherough.com"
+    ],
+    "dnc_domains": [
+      "dollysdumpstershouston.com",
+      "dumpsterconroe.com",
+      "dumpsterintherough.com",
+      "missouricityportapotty.com",
+      "quickwaste.com",
+      "texasgulfrecycling.com"
+    ],
+    "entries": [
+      {
+        "outreach_id": "JI-DFWTEST-S1-01",
+        "stage": "S1",
+        "company": "Fusion Waste & Recycling",
+        "to": "service@fusionwaste.com",
+        "from_alias": "dfwjobsite@asterfieldgroup.com",
+        "display_name": "DFW Jobsite Intelligence",
+        "subject": "QTS DFW2 DC7",
+        "body_len": 782,
+        "body_sha256": "26881c5b30eff76cfe82cbe7c4873825b75e6005041d224f8ebea50a6da30a50",
+        "is_reply": false,
+        "reply_to_message_id": "",
+        "draft_id": "r6685979789582895607",
+        "thread_id": "1a233bd8903ee934"
+      }
+    ]
+  }
+}
