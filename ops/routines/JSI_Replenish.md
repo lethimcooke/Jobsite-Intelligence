@@ -48,6 +48,7 @@ Call `get_usage` first (README, Logging).
    - FMCSA and Comptroller (`enrich_haulers.py`, `pull_haulers.py`); then Exa by service and area (PowerShell only):
      `& (Join-Path (npm prefix -g) 'mcporter.ps1') call exa.web_search_exa query="roll-off dumpster rental <area> TX" numResults=10`
      and `"portable toilet rental <area> TX"`. Time each search; save raw output under scratch.
+     **Exa connector (user, Dec 1):** when the claude.ai Exa connector's tools are loaded in the run, search with its web search tool instead (same queries and result counts); it is signed in, so it should hit fewer 429s than keyless mcporter. Use its "find similar" search on the site of a shop that replied or bought to find lookalike firms in the same metro. If the connector is missing or fails, fall back to mcporter and say so in the run log.
    - Own-site evidence with Crawl4AI: `D:\Workspace\austin-signage-repo\local\tools\crawl4ai-venv\Scripts\python.exe ops/routines/tools/crawl_sites.py <scratch>\sites <home, services and contact URLs>`.
      Services and areas from the hauler's own pages; email only if published there (grade A), else the contact form URL
      (Option A forms stay with the user, CLAUDE.md). Skip national haulers, franchises and anyone in another business's list.
