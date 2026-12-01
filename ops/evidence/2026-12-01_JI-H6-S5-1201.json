@@ -1,0 +1,38 @@
+[
+  {
+    "outreach_id": "JI-H6-S5-01",
+    "kind": "gmail_sent",
+    "evidence_id": "1a23233c989dfe24",
+    "thread_id": "1a183d8b51c61519",
+    "sent_at": "2026-12-01T15:23:04+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "harveysds76@gmail.com"
+  },
+  {
+    "outreach_id": "JI-H6-S5-02",
+    "kind": "gmail_sent",
+    "evidence_id": "1a232357e2d9765a",
+    "thread_id": "1a183d8b654c9856",
+    "sent_at": "2026-12-01T15:24:56+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "uniondumpsterrentals@gmail.com"
+  },
+  {
+    "outreach_id": "JI-H6-S5-03",
+    "kind": "gmail_sent",
+    "evidence_id": "1a2323cf9de33f60",
+    "thread_id": "1a19cb5a69c4e1f9",
+    "sent_at": "2026-12-01T15:33:06+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "cleanspacedumpsters@gmail.com"
+  },
+  {
+    "outreach_id": "JI-H6-S5-04",
+    "kind": "gmail_sent",
+    "evidence_id": "1a2323eb28df335e",
+    "thread_id": "1a19cb5a94696673",
+    "sent_at": "2026-12-01T15:35:00+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "manuel-info@qlinesiteservices.com"
+  }
+]

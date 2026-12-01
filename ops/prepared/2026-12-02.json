@@ -1,0 +1,352 @@
+{
+ "subject": "JSI-PREPARED v1 2026-12-02 8de353cc0b166e8a92def930c412bce4a303aa3c2b4e046414f955846f97e373",
+ "prepared": {
+  "version": 1,
+  "send_date": "2026-12-02",
+  "created_at": "2026-12-01T19:59:25+00:00",
+  "business": "Jobsite Intelligence",
+  "dry_run_only": false,
+  "max_total": 60,
+  "max_s1": 5,
+  "share": 15,
+  "aliases": {
+   "sites@asterfieldgroup.com": "Houston Jobsite Intelligence"
+  },
+  "dnc_emails": [
+   "admin@quickwaste.com",
+   "contact@missouricityportapotty.com",
+   "info@dollysdumpstershouston.com",
+   "info@dumpsterconroe.com",
+   "info@texasgulfrecycling.com",
+   "quickwasteservices@gmail.com",
+   "support@dumpsterintherough.com"
+  ],
+  "dnc_domains": [
+   "dollysdumpstershouston.com",
+   "dumpsterconroe.com",
+   "dumpsterintherough.com",
+   "missouricityportapotty.com",
+   "quickwaste.com",
+   "texasgulfrecycling.com"
+  ],
+  "entries": [
+   {
+    "outreach_id": "JI-H11-S2-01",
+    "stage": "S2",
+    "company": "Houston Luxury Restrooms LLC",
+    "to": "houstonluxuryrestrooms@gmail.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: CLS Health Webster",
+    "body_len": 498,
+    "body_sha256": "e379164278247112adb1d2028782ae22cf320cd3ea25ebcf17c3f8e6b8d6ba1b",
+    "is_reply": true,
+    "reply_to_message_id": "1a1b135e18c43461",
+    "draft_id": "r4748966986864333792",
+    "thread_id": "1a1ad7de6954e850",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H16-S1-01",
+    "stage": "S1",
+    "company": "K&K Dumpster Rentals",
+    "to": "002kevinrodriguez@gmail.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Gen Park 1M",
+    "body_len": 783,
+    "body_sha256": "dcee6619a702d50157cfc5a630c2bc320e7daeaaf6f4f5ad96b6c2214f323281",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r3184684318158277379",
+    "thread_id": "1a2332eedea07958",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR1591ZZ",
+     "cited": "2026-11-20",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H16-S1-02",
+    "stage": "S1",
+    "company": "Trailer Ready Rentals LLC",
+    "to": "trailerreadyrentals@gmail.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Project Goldeneye",
+    "body_len": 797,
+    "body_sha256": "2e1213c1e8e4aaae3b0a52043f24592cfebc6e67c0280ce5e5d98e8e2010463b",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r7689515528078744164",
+    "thread_id": "1a2332eee1f202b9",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR1593ZV",
+     "cited": "2026-11-10",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H6-S5-05",
+    "stage": "S5",
+    "company": "A&W Dumpster Rentals",
+    "to": "support@awdumpsters.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: BJ Services Tomball",
+    "body_len": 362,
+    "body_sha256": "5d10e13f3a5581fdc4823ca3a5c430718ca383a6926266212eb6b21dcd779179",
+    "is_reply": true,
+    "reply_to_message_id": "1a1b1636faade9b9",
+    "draft_id": "r-4275054962098710495",
+    "thread_id": "1a19cb5aa1d24668",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H6-S5-06",
+    "stage": "S5",
+    "company": "Midway Environmental",
+    "to": "office@mwedumpsters.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Hoelscher Weatherstrip Manufacturing",
+    "body_len": 362,
+    "body_sha256": "eaf556cf9c642ebdeaf3e8674060fec7ba6d8209531ce5d37279766041ea8aad",
+    "is_reply": true,
+    "reply_to_message_id": "1a1b165493903d9e",
+    "draft_id": "r-6271977369740704334",
+    "thread_id": "1a19cb5ac69d667c",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H6-S5-08",
+    "stage": "S5",
+    "company": "The Outhouse Boys",
+    "to": "info@outhouseboys.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Springbrook Plaza office building, Spring",
+    "body_len": 355,
+    "body_sha256": "c0b6b4525bf1645892adeba7407a0613a262fd95543d5a177b09bdf8c79931a5",
+    "is_reply": true,
+    "reply_to_message_id": "1a1b16cbe8fb5bee",
+    "draft_id": "r8273349186298163882",
+    "thread_id": "1a19cb5aeb972938",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H6-S5-10",
+    "stage": "S5",
+    "company": "Bin Dumped",
+    "to": "book@bindumped.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Project Wildcat, 222 Holmes Rd",
+    "body_len": 352,
+    "body_sha256": "34fbbc17037a5ae682b052bab280e0f890fea878c39850af8ac7853403fac4ec",
+    "is_reply": true,
+    "reply_to_message_id": "1a1b16ee815d5c9f",
+    "draft_id": "r-986069451457613504",
+    "thread_id": "1a19dd06ae5b6113",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H6-S5-11",
+    "stage": "S5",
+    "company": "Aztec Rental Services",
+    "to": "info@aztecrentalservices.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: HLSR 288, 9950 South Fwy",
+    "body_len": 363,
+    "body_sha256": "a8cba5ee8e07d005b8782967977540e6be3ed546cc4b618ea49276065c99c46b",
+    "is_reply": true,
+    "reply_to_message_id": "1a1b175c31d9d52c",
+    "draft_id": "r-7271845456264183301",
+    "thread_id": "1a19dd06d97fff8d",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H6-S5-12",
+    "stage": "S5",
+    "company": "R&L Dumpsters",
+    "to": "info@rldumpsters.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Infrastructure Services, 711 Rankin Rd",
+    "body_len": 355,
+    "body_sha256": "6b28918f2be8f307b13a643073644703596780351c83f555312932337aca9296",
+    "is_reply": true,
+    "reply_to_message_id": "1a1b1779cc2cf22b",
+    "draft_id": "r616262965624842032",
+    "thread_id": "1a19dd06e96daa22",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H6-S5-13",
+    "stage": "S5",
+    "company": "BEST DUMPSTER SERVICE",
+    "to": "info@bdumpster.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: IDV Red Bluff, 8006 Red Bluff Rd",
+    "body_len": 363,
+    "body_sha256": "44a7f187883b7b04eb5ecb69a2b9939e9c76f3c4678c392eea1fdb15bfc5fa18",
+    "is_reply": true,
+    "reply_to_message_id": "1a1b17ed61a7e72f",
+    "draft_id": "r6629716381416140740",
+    "thread_id": "1a19dd071df2273c",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H6-S5-15",
+    "stage": "S5",
+    "company": "The Dumpster Guys",
+    "to": "thedumpsterguys@tdggc.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Riverwood Middle School addition, Humble",
+    "body_len": 355,
+    "body_sha256": "bafd8dff253135d18e466d103cb1db3a9d65dc7a520ea7f5fd687636fe81cfd1",
+    "is_reply": true,
+    "reply_to_message_id": "1a1b1809c8b2a641",
+    "draft_id": "r-6658428641054636685",
+    "thread_id": "1a1a416fa6cbb13f",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H7-H10-S2-02",
+    "stage": "S2",
+    "company": "H7: EDCA Cleaning Services LLC",
+    "to": "info@alldumpstersrental.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Hightower Business Park",
+    "body_len": 512,
+    "body_sha256": "d5ba6d6ef9d0e5eb9574785a09a96f4b62ff8bb15aea7d8ec3d6ff6b8eb216f8",
+    "is_reply": true,
+    "reply_to_message_id": "1a1a6e7e6de535ab",
+    "draft_id": "r-370740380651960075",
+    "thread_id": "1a1a416fff7af1bb",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H7-H10-S2-03",
+    "stage": "S2",
+    "company": "H7: SwellTex Services",
+    "to": "info@swelltex.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Lake Creek Apartments",
+    "body_len": 502,
+    "body_sha256": "efae9bf12b7fc8b5284c2d9adcf692716188ff037d646cdc7d892a1a64989c13",
+    "is_reply": true,
+    "reply_to_message_id": "1a1a6ea1db573140",
+    "draft_id": "r-2062782528232271553",
+    "thread_id": "1a1a417015ef5e87",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H7-H10-S2-11",
+    "stage": "S2",
+    "company": "H9: Old Glory Rolloff Dumpsters",
+    "to": "shelley@oldgloryrolloffdumpsters.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Timbers Edge Recreational Center",
+    "body_len": 523,
+    "body_sha256": "0800d29eef5511f94b2401da11827644b6aefa4a8d3cbef1874e2241e14f5b80",
+    "is_reply": true,
+    "reply_to_message_id": "1a1b12c5f18fd890",
+    "draft_id": "r4642855386909086480",
+    "thread_id": "1a1ad7ddb83584d1",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H7-H10-S2-13",
+    "stage": "S2",
+    "company": "H10: Goldmine Dumpsters LLC",
+    "to": "goldminedumps@gmail.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Ella 45 Phase II",
+    "body_len": 496,
+    "body_sha256": "c4348a47214ccfebe6a634fc87d68a3516955bc81b4355fba69ef5f5ee3688a7",
+    "is_reply": true,
+    "reply_to_message_id": "1a1b12e6db6a2432",
+    "draft_id": "r-5575341209428014820",
+    "thread_id": "1a1ad7de1e4fb081",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   }
+  ],
+  "kind": "prepared",
+  "prepared_at": "2026-12-01T19:59:25+00:00"
+ }
+}

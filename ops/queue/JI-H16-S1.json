@@ -23,9 +23,16 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "construction",
-      "status": "queued",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r3184684318158277379",
+        "message_id": "1a2332eedea07958",
+        "thread_id": "1a2332eedea07958",
+        "payload_sha256": "b048ebf8943a4efde38bcf4aa4e84a269d710c3493975b088bdda3a701334899",
+        "created_at": "2026-12-01T19:58:39+00:00"
+      },
+      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
+      "planned_for": "2026-12-02"
     },
     {
       "id": "JI-H16-S1-02",
@@ -41,9 +48,16 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "industrial",
-      "status": "queued",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r7689515528078744164",
+        "message_id": "1a2332eee1f202b9",
+        "thread_id": "1a2332eee1f202b9",
+        "payload_sha256": "8a037bce378461e060a5d574fa2543a9f0c3c64524d9e670872b13f964c3512b",
+        "created_at": "2026-12-01T19:58:39+00:00"
+      },
+      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
+      "planned_for": "2026-12-02"
     }
   ]
 }

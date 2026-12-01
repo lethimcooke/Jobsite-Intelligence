@@ -1,0 +1,38 @@
+[
+  {
+    "outreach_id": "JI-H15-S1-01",
+    "kind": "gmail_sent",
+    "evidence_id": "1a231ecfdf7d450c",
+    "thread_id": "1a22e0840ebb05e6",
+    "sent_at": "2026-12-01T14:05:46+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "selvin.turcios@ladompellc.com"
+  },
+  {
+    "outreach_id": "JI-H15-S1-02",
+    "kind": "gmail_sent",
+    "evidence_id": "1a231f3adea63411",
+    "thread_id": "1a22e0843f6913e1",
+    "sent_at": "2026-12-01T14:13:03+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "sales@frontiersiteservices.com"
+  },
+  {
+    "outreach_id": "JI-H15-S1-03",
+    "kind": "gmail_sent",
+    "evidence_id": "1a231f5d1b4ffc93",
+    "thread_id": "1a22e0845cf8c93e",
+    "sent_at": "2026-12-01T14:15:23+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "info@texaswasteservices.com"
+  },
+  {
+    "outreach_id": "JI-H15-S1-04",
+    "kind": "gmail_sent",
+    "evidence_id": "1a231fd7230a5f98",
+    "thread_id": "1a22e08469daf647",
+    "sent_at": "2026-12-01T14:23:44+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "byrd@blackwoodportablerestrooms.com"
+  }
+]
