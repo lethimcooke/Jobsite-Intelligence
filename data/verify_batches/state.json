@@ -161,7 +161,10 @@
    ],
    "rows": 5,
    "outbox": "D:\\Workspace\\austin-signage-repo\\verify\\outbox\\2026-11-27.csv",
-   "route": "web"
+   "route": "web",
+   "imported": "2026-12-01",
+   "results_file": "UPLOAD_2026-12-01_REST_FULL_REPORT_MILLIONVERIFIER.COM.csv",
+   "missing": 0
   },
   {
    "id": "2026-11-30",
@@ -173,7 +176,10 @@
    ],
    "rows": 3,
    "outbox": "D:\\Workspace\\austin-signage-repo\\verify\\outbox\\2026-11-30.csv",
-   "route": "web"
+   "route": "web",
+   "imported": "2026-12-01",
+   "results_file": "UPLOAD_2026-12-01_REST_FULL_REPORT_MILLIONVERIFIER.COM.csv",
+   "missing": 0
   }
  ],
  "unknown_count": {
@@ -192,6 +198,8 @@
   "info@portapottyrentalfriendswood.com": 1,
   "info@portapottyrentalatascocita.com": 1,
   "info@portapottyrentalconroetx.com": 1,
-  "info@huntsvilleportapottyrentals.com": 1
+  "info@huntsvilleportapottyrentals.com": 1,
+  "info@dirtandtrucks.com": 1,
+  "service@controlwasteservices.com": 1
  }
 }
