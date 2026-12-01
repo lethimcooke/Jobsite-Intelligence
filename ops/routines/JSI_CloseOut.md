@@ -36,9 +36,17 @@ prepared batch: it costs one labeled draft, proves the batch builds, and is what
 Replies, bounces and opt-outs since the last close-out on `sites@` threads only, per ops/README.md step 1:
 `to:sites@asterfieldgroup.com -from:asterfieldgroup.com newer_than:3d` (then `get_thread` on each hit) and
 `from:(mailer-daemon OR postmaster) newer_than:3d` (act only on addresses in our ledger or queues). Record each in the
-tracker and the list; a reply sets `Replied <date> (...)`; opt-outs go to `data/do_not_contact.csv`. Engaged replies are
-not drafted unattended: alert with the business name and thread link. A hot reply (asks for the sample or the pilot,
-says interested) leads the alert with "HOT: <business>". Business names only, never a person's name.
+tracker and the list; a reply sets `Replied <date> (...)`; opt-outs go to `data/do_not_contact.csv` with no reply. A hot
+reply (asks for the sample or the pilot, says interested) leads the alert with "HOT: <business>". Business names only,
+never a person's name.
+
+**Engaged follow-ups and win-backs (tracker: "Never drop an engaged lead", user Dec 1, mirror of ASI).** Every run,
+check every engaged or declined (not opted-out) `sites@`/`dfwjobsite@` thread. Draft the next touch in the thread with
+`create_draft` + `replyToMessageId` (not in any manifest; the user sets From and sends) when their last message is
+unanswered (a no that isn't an opt-out gets a win-back reply; a question or yes gets the matching E-step), or our last
+message is 7+ business days old and they are still engaged (up to 4 check-ins after E3), or Declined and 45 or 90 days
+have passed. Each touch names a fresh ACTIVE site in their area (`hook_recheck.js`, used in no other outreach), one
+question and a smaller step. List every draft id in the alert and log it in the tracker. Never send.
 
 ## C. Plan the next business day (N = next weekday not in holidays.txt; Wed Nov 25, 2026 plans Mon Nov 30)
 1. Inventory: `PY -I ops/routines/tools/daily_status.py --repo . --out <scratch>\status.md --stale-out <scratch>\stale.json --gmail-prepared <found|missing from list_drafts subject:"JSI-PREPARED v1 <N>">`
