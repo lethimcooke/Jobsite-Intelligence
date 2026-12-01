@@ -1,1 +1,4 @@
 queue_id,company,to,site,first_name,last_name,title,basis,evidence,url,found_on,status
+JI-H17-S1-01,QWK Dumps,qwkdumps@gmail.com,http://qwkdumps.com,Cody,Lawrence,Owner,owner title on own site,Cody Lawrence — Owner,,2026-12-01,ok
+JI-H17-S1-02,Sima Roll Off LLC,contact@simarolloffllc.com,http://simarolloffllc.com,Maite,Ortiz,Founder,owner title on own site,"schema.org founder: Maite Rosa Ortiz | reject Dec 1: founder not found on the live site (home, about), cannot confirm",,2026-12-01,reject
+JI-H17-S1-07,H&L Junk Removal and Hauling Solutions LLC,h.ljunkremovalsolutions@gmail.com,http://hljunkremovalandhauling.com,Hayden,Pyle,Founder,owner title on own site,"schema.org founder: Hayden Pyle | reject Dec 1: site names three co-owners (Hayden, Liam, Javan); shared business address, keep team",,2026-12-01,reject
