@@ -60,6 +60,12 @@ Call `get_usage` first (README, Logging).
    fill `hook_type`, `validate` PASS for the next send day. Not planned here. Rows without evidence go to
    `data/to_verify_<today>.csv` (append if it exists) with no copy and no queue row; add the hauler to
    `data/hauler_list_houston.csv` as `Not contacted`.
+5a. **Owner names (user, Dec 1: mirror of ASI).** After queue rows exist, run
+   `D:\Workspaceustin-signage-repo\local	ools\sellbird-venv\Scripts\python.exe ops/routines/tools/owner_names.py --repo . find --lists "data/hauler_list_*.csv"`.
+   It reads each open S1 hauler's own site for the owner (Sellbird's free people finder, no model calls) and writes
+   `data/owner_names.csv`. Mark each `candidate` `ok` only for a real person named as owner, founder or president of that
+   hauler; `reject` slogans, brands or a name other than the one the address belongs to. Then `... owner_names.py --repo . apply`
+   turns "Hi <company> team," into "Hi <First>," and `validate` each changed queue. Never guess an owner's address.
 5b. **MillionVerifier: website only, one CSV for ASI and Jobsite (user, Nov 20).** Never call the API; the tool has no API
    code and never reads `MILLIONVERIFIER_API_KEY`.
    - Import first: `PY -I ops/routines/tools/mv_bulk.py --repo . import-inbox` (every results file in
