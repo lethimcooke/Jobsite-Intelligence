@@ -123,7 +123,7 @@
       "reply_to_message_id": "1a1b1636faade9b9",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r-4275054962098710495",
         "message_id": "1a2332ef3dd61d3c",
@@ -148,7 +148,7 @@
       "reply_to_message_id": "1a1b165493903d9e",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r-6271977369740704334",
         "message_id": "1a2332ef8263e402",
@@ -173,7 +173,7 @@
       "reply_to_message_id": "1a1b16cbe8fb5bee",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r8273349186298163882",
         "message_id": "1a2332efd696aabd",
@@ -217,7 +217,7 @@
       "reply_to_message_id": "1a1b16ee815d5c9f",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r-986069451457613504",
         "message_id": "1a2332f00b36d63c",
@@ -242,7 +242,7 @@
       "reply_to_message_id": "1a1b175c31d9d52c",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r-7271845456264183301",
         "message_id": "1a2332f078609385",
@@ -267,7 +267,7 @@
       "reply_to_message_id": "1a1b1779cc2cf22b",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r616262965624842032",
         "message_id": "1a2332f0b532b6ed",
@@ -292,7 +292,7 @@
       "reply_to_message_id": "1a1b17ed61a7e72f",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r6629716381416140740",
         "message_id": "1a2332f0fd8442a9",
@@ -336,7 +336,7 @@
       "reply_to_message_id": "1a1b1809c8b2a641",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r-6658428641054636685",
         "message_id": "1a2332f13519d5d1",

@@ -23,9 +23,16 @@
       "reply_to_message_id": "1a1d5432c68b9a5c",
       "attachments": [],
       "hook_type": "",
-      "status": "queued",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r-5001114690203060462",
+        "message_id": "1a23855f6fe051be",
+        "thread_id": "1a1cc20ee6bdd966",
+        "payload_sha256": "9c984614178cf4962a6d50e456fc6a7b5381df00ee542969f63acaa698474b5d",
+        "created_at": "2026-12-02T19:59:25+00:00"
+      },
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again.",
+      "planned_for": "2026-12-03"
     },
     {
       "id": "JI-H13-S2-03",
@@ -41,9 +48,16 @@
       "reply_to_message_id": "1a22cc45def8d46e",
       "attachments": [],
       "hook_type": "",
-      "status": "queued",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r-5834390592149989906",
+        "message_id": "1a23855fb011277f",
+        "thread_id": "1a1d67de74446851",
+        "payload_sha256": "d9afc8c8618457b4274975e133ec0d42a29f23ba7ccbeb4e090db7aa09375017",
+        "created_at": "2026-12-02T19:59:25+00:00"
+      },
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again.",
+      "planned_for": "2026-12-03"
     },
     {
       "id": "JI-H13-S2-05",
@@ -59,9 +73,16 @@
       "reply_to_message_id": "1a22cc65e9b0aedb",
       "attachments": [],
       "hook_type": "",
-      "status": "queued",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r-6191309264795858671",
+        "message_id": "1a238563009b77f1",
+        "thread_id": "1a1d67deb4ba1b83",
+        "payload_sha256": "c590e3de2689dc78042378910911ad0ad109203de9f83c3ebd1a38b8fc4b77a8",
+        "created_at": "2026-12-02T19:59:25+00:00"
+      },
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again.",
+      "planned_for": "2026-12-03"
     }
   ]
 }

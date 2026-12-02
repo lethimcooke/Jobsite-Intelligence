@@ -23,7 +23,7 @@
       "reply_to_message_id": "1a1b135e18c43461",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r4748966986864333792",
         "message_id": "1a2332f2b2241db1",
@@ -86,9 +86,16 @@
       "reply_to_message_id": "1a1b137caeee3dda",
       "attachments": [],
       "hook_type": "",
-      "status": "deferred",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r4892592918779463511",
+        "message_id": "1a23855eacb9153a",
+        "thread_id": "1a1ad7ded2b9b4b0",
+        "payload_sha256": "b99660685b975de0943e47484728785a1353b9fd056b861789e4da816380a9d5",
+        "created_at": "2026-12-02T19:59:24+00:00"
+      },
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again.",
+      "planned_for": "2026-12-03"
     },
     {
       "id": "JI-H11-S2-05",

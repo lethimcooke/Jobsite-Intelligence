@@ -23,9 +23,16 @@
       "reply_to_message_id": "1a22ccd4e9b28706",
       "attachments": [],
       "hook_type": "",
-      "status": "queued",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r-2342948560127860518",
+        "message_id": "1a23856363182a68",
+        "thread_id": "1a2144877b2b2503",
+        "payload_sha256": "55608511e7c4ee901fa8bd246824701ee4e37d544572b1764c2779f5105decef",
+        "created_at": "2026-12-02T19:59:25+00:00"
+      },
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again.",
+      "planned_for": "2026-12-03"
     }
   ]
 }

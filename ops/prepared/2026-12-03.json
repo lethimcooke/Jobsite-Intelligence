@@ -1,0 +1,353 @@
+{
+ "subject": "JSI-PREPARED v1 2026-12-03 ad54dc9805700d58a005664ff4efc2e5bfe2697491042755e6137e09b95e32a4",
+ "prepared": {
+  "version": 1,
+  "send_date": "2026-12-03",
+  "created_at": "2026-12-02T19:59:36+00:00",
+  "business": "Jobsite Intelligence",
+  "dry_run_only": false,
+  "max_total": 60,
+  "max_s1": 5,
+  "share": 15,
+  "aliases": {
+   "sites@asterfieldgroup.com": "Houston Jobsite Intelligence",
+   "dfwjobsite@asterfieldgroup.com": "DFW Jobsite Intelligence"
+  },
+  "dnc_emails": [
+   "admin@quickwaste.com",
+   "contact@missouricityportapotty.com",
+   "info@dollysdumpstershouston.com",
+   "info@dumpsterconroe.com",
+   "info@texasgulfrecycling.com",
+   "quickwasteservices@gmail.com",
+   "support@dumpsterintherough.com"
+  ],
+  "dnc_domains": [
+   "dollysdumpstershouston.com",
+   "dumpsterconroe.com",
+   "dumpsterintherough.com",
+   "missouricityportapotty.com",
+   "quickwaste.com",
+   "texasgulfrecycling.com"
+  ],
+  "entries": [
+   {
+    "outreach_id": "JI-H11-S2-04",
+    "stage": "S2",
+    "company": "Smooth Move Services LLC",
+    "to": "sales@smoothmv.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Huffman II, 2032 Huffman Eastgate Rd",
+    "body_len": 485,
+    "body_sha256": "f2670f812b1d5cd10b59ad80e2880d6a6058a2484432cb76a2b59217d788af22",
+    "is_reply": true,
+    "reply_to_message_id": "1a1b137caeee3dda",
+    "draft_id": "r4892592918779463511",
+    "thread_id": "1a1ad7ded2b9b4b0",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H12-S2-02",
+    "stage": "S2",
+    "company": "K & H Portable Toilets Inc.",
+    "to": "info@khtoilets.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Waller Commerce Center",
+    "body_len": 506,
+    "body_sha256": "85cfcae66c5eeda4789198c323d8606a9cf5a2ad4572349ec06fbe9a87ac1c67",
+    "is_reply": true,
+    "reply_to_message_id": "1a1d53a0fdabff7e",
+    "draft_id": "r-5883752578446816370",
+    "thread_id": "1a1cc20e473304c3",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H12-S2-04",
+    "stage": "S2",
+    "company": "Waste Solutions USA LLC",
+    "to": "cindy@wastesolutionsusa.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Orizon Industries, Brookshire",
+    "body_len": 487,
+    "body_sha256": "6fa0454cb37d741e5f9d56e68404c027d815c9590c5cf8255c8086a0f8ce2f22",
+    "is_reply": true,
+    "reply_to_message_id": "1a1d5413465e19d7",
+    "draft_id": "r3188187079184835505",
+    "thread_id": "1a1cc20ec18ecca1",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H13-S2-02",
+    "stage": "S2",
+    "company": "ESTX Dumpsters",
+    "to": "info@estxdumpsters.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Evergreen Village",
+    "body_len": 483,
+    "body_sha256": "6679d90fe6d7c4052e50d3ac115cfb2e223fbde9e7c0a3f857e17f475fb039d7",
+    "is_reply": true,
+    "reply_to_message_id": "1a1d5432c68b9a5c",
+    "draft_id": "r-5001114690203060462",
+    "thread_id": "1a1cc20ee6bdd966",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H13-S2-03",
+    "stage": "S2",
+    "company": "Katy Mini Dumpsters",
+    "to": "katyminidumpsters@gmail.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: The Home Depot - Elyson",
+    "body_len": 492,
+    "body_sha256": "c951d0e24b11ad9944d4c5bbdb41969f088980a54c9a576ef1d5c9cf326fea68",
+    "is_reply": true,
+    "reply_to_message_id": "1a22cc45def8d46e",
+    "draft_id": "r-5834390592149989906",
+    "thread_id": "1a1d67de74446851",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H13-S2-05",
+    "stage": "S2",
+    "company": "Go Waste",
+    "to": "service@gowaste.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Tesla - Austin Point",
+    "body_len": 478,
+    "body_sha256": "ae04b3af5cf46f4eb8a9d75a0248ab52b841f96b894bdce9a33e5c0699626f61",
+    "is_reply": true,
+    "reply_to_message_id": "1a22cc65e9b0aedb",
+    "draft_id": "r-6191309264795858671",
+    "thread_id": "1a1d67deb4ba1b83",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H13R-S2-01",
+    "stage": "S2",
+    "company": "Mid-Tex Environmental Services LLC",
+    "to": "midtexenvironmental@gmail.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Cypress Fields Business Park",
+    "body_len": 522,
+    "body_sha256": "69101304bd7eb6713c64f29740712309aae99178978bc38667fa90ffe354c6da",
+    "is_reply": true,
+    "reply_to_message_id": "1a22ccd4e9b28706",
+    "draft_id": "r-2342948560127860518",
+    "thread_id": "1a2144877b2b2503",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H14-S2-02",
+    "stage": "S2",
+    "company": "Hero Portables",
+    "to": "teamhero@heroportables.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Holmes Industrial Park",
+    "body_len": 487,
+    "body_sha256": "7e79a0f537ae4933ebe2e10cfdf78157acc5a43bb16c1d76edbc5683d414dfed",
+    "is_reply": true,
+    "reply_to_message_id": "1a22cd682238424d",
+    "draft_id": "r868574832042926330",
+    "thread_id": "1a214487c7c170ab",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H14-S2-03",
+    "stage": "S2",
+    "company": "Texas Lux Restroom Trailers",
+    "to": "contact@texasluxrestroomtrailers.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: City Center Retail, Friendswood",
+    "body_len": 510,
+    "body_sha256": "2e9b6c56aac1f4c1590b70d9d06fb7a5a0f995686247d1a77dbf3e554df59fa4",
+    "is_reply": true,
+    "reply_to_message_id": "1a231eb23dbb4d4b",
+    "draft_id": "r9160683723594814488",
+    "thread_id": "1a22e083ff1ab634",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H15-S2-01",
+    "stage": "S2",
+    "company": "La Dompe LLC",
+    "to": "selvin.turcios@ladompellc.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Rankin 59, 17255 Eastex Fwy",
+    "body_len": 473,
+    "body_sha256": "2b351bf6d22294cf31871efc58952313cef1326b75ca93edd956d4c5ce0edde8",
+    "is_reply": true,
+    "reply_to_message_id": "1a231ecfdf7d450c",
+    "draft_id": "r-6671062384897439153",
+    "thread_id": "1a22e0840ebb05e6",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H17-S1-01",
+    "stage": "S1",
+    "company": "QWK Dumps",
+    "to": "qwkdumps@gmail.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Cross Creek",
+    "body_len": 764,
+    "body_sha256": "595e5bd3b1e79a4f356bef38061a9e3e42ebd0aaea6fe14622c66c6f04dfbb36",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r-9170224956097337845",
+    "thread_id": "1a23855912fbbca5",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR15AAO7",
+     "cited": "2026-11-24",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H17-S1-02",
+    "stage": "S1",
+    "company": "Sima Roll Off LLC",
+    "to": "contact@simarolloffllc.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Revera, Benton Rd and A Myers Rd",
+    "body_len": 759,
+    "body_sha256": "cdb81d7fdbe4a022ad1307187f2b8953ce981f95b24a92caefb401b00f00c2ed",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r-4342019988697552378",
+    "thread_id": "1a2385593a0e2d50",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR15AAS1",
+     "cited": "2026-11-25",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H17-S1-03",
+    "stage": "S1",
+    "company": "Dirty and Stinky Junk Removal",
+    "to": "info@dirtyandstinkyjunkremoval.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Dunham Pointe",
+    "body_len": 791,
+    "body_sha256": "fb3af5427c0b9bb5678d8d0d67ed65a58bdd19dc2fa98aaa2ff37be3714fdfc9",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r5484009443345353711",
+    "thread_id": "1a2385594cb473c6",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR1536ZV",
+     "cited": "2026-11-09",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H17-S1-04",
+    "stage": "S1",
+    "company": "RMI Emergency Services",
+    "to": "info@rmiemergencyservices.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Premium Business Park",
+    "body_len": 803,
+    "body_sha256": "96522fa82e3c77e5363edd346876632c0f9f9b994526dcbe4ee52c0def6b5c50",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r-6838210357511826180",
+    "thread_id": "1a2385596a9e4b1e",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR15AAC5",
+     "cited": "2026-11-20",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H17-S1-05",
+    "stage": "S1",
+    "company": "Texas Metropolitan Waste",
+    "to": "info@texasmetrowaste.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Rose Hill Village",
+    "body_len": 805,
+    "body_sha256": "36dac5f5ada6769bbd342dce06731b7c3606439f999b42b423e9cd41737852a0",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r-4621362091639654933",
+    "thread_id": "1a2385598924c63c",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR1528ZW",
+     "cited": "2026-11-11",
+     "checked_at": ""
+    }
+   }
+  ],
+  "kind": "prepared",
+  "prepared_at": "2026-12-02T19:59:36+00:00"
+ }
+}
