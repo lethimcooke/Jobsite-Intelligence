@@ -1,0 +1,31 @@
+{
+  "batch": "JI-H18",
+  "city": "Houston",
+  "stage": "S1",
+  "source": "outreach\\H18_S1_Copy.md",
+  "section": null,
+  "title_prefix": "H18",
+  "source_sha256": "c02c4c7cd89e5810567109a06a5ffb733c78395a1d14ad44ebed52983b722391",
+  "packet": null,
+  "created_at": "2026-12-02T23:18:27+00:00",
+  "records": [
+    {
+      "id": "JI-H18-S1-01",
+      "seq": 1,
+      "batch": "JI-H18",
+      "company": "Texas Pride Disposal Solutions, L.L.C.",
+      "city": "Houston",
+      "stage": "S1",
+      "from": "sites@asterfieldgroup.com",
+      "to": "service@texaspridedisposal.com",
+      "subject": "Sigma, 7501 John Martin Rd",
+      "body": "Hi Texas Pride Disposal Solutions team,\n\nTCEQ's Central Registry lists a construction stormwater authorization (TXR1588ZW) with a record date of November 12 for Sigma at 7501 John Martin Rd in Harris County. The operator on file is Blazer Building Southwest LLC.\n\nIt's in the Houston area, one of the areas you serve, and a construction job like this is the kind your roll-off dumpsters and portable toilets serve; that's our read, not the filing.\n\nWe're a research service with no tie to the project. The sample costs nothing; after it, our 30-day pilot is a one-time $500 for 15–20 verified projects, with no subscription.\n\nWant five sites like this in your service area, free?\n\nHouston Jobsite Intelligence\nAsterfield Group\nsites@asterfieldgroup.com",
+      "reply_to_message_id": null,
+      "attachments": [],
+      "hook_type": "construction",
+      "status": "queued",
+      "draft": null,
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
+    }
+  ]
+}

@@ -225,27 +225,31 @@
    ],
    "rows": 37,
    "outbox": "D:\\Workspace\\austin-signage-repo\\verify\\outbox\\2026-12-02.csv",
-   "route": "web"
+   "route": "web",
+   "imported": "2026-12-02",
+   "results_file": "UPLOAD_2026-12-02_ALL_FULL_REPORT_MILLIONVERIFIER.COM.csv",
+   "missing": 0
   }
  ],
  "unknown_count": {
-  "info@baytownportapotty.com": 1,
-  "contact@cypressportapottyrental.com": 1,
-  "contact@portapottyrentalkingwood.com": 1,
-  "contact@portapottyrentalrosenberg.com": 1,
-  "contact@sugarlandportapotty.com": 1,
+  "info@baytownportapotty.com": 2,
+  "contact@cypressportapottyrental.com": 2,
+  "contact@portapottyrentalkingwood.com": 2,
+  "contact@portapottyrentalrosenberg.com": 2,
+  "contact@sugarlandportapotty.com": 2,
   "service@texaspridedisposal.com": 1,
   "contact@portapottyrentalmissouricity.com": 1,
-  "contact@portapottyguys.com": 1,
-  "contact@portapottyrentalkaty.com": 1,
-  "isaac@huntsrolloff.com": 1,
-  "info@portapottyrentalchannelview.com": 1,
-  "contact@quickpotty.com": 1,
-  "info@portapottyrentalfriendswood.com": 1,
-  "info@portapottyrentalatascocita.com": 1,
+  "contact@portapottyguys.com": 2,
+  "contact@portapottyrentalkaty.com": 2,
+  "isaac@huntsrolloff.com": 2,
+  "info@portapottyrentalchannelview.com": 2,
+  "contact@quickpotty.com": 2,
+  "info@portapottyrentalfriendswood.com": 2,
+  "info@portapottyrentalatascocita.com": 2,
   "info@portapottyrentalconroetx.com": 1,
-  "info@huntsvilleportapottyrentals.com": 1,
-  "info@dirtandtrucks.com": 1,
-  "service@controlwasteservices.com": 1
+  "info@huntsvilleportapottyrentals.com": 2,
+  "info@dirtandtrucks.com": 2,
+  "service@controlwasteservices.com": 2,
+  "team.contact@krumsterdumpsters.com": 1
  }
 }
