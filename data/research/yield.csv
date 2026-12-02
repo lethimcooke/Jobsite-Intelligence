@@ -167,3 +167,9 @@ date,metro,service,area,searches,own_site_emails,send_ready_added
 2026-11-30,Houston,portable toilet,Outer ring web search (Conroe/Willis/Rosenberg/Pearland/Manvel/Baytown/Pasadena/Katy/Cypress/Woodlands/Brazoria/Montgomery/Waller/Rosharon),10,0,0
 2026-11-30,Houston,roll-off,Name lookups + worklist no_email recheck + list fit recheck (Crawl4AI; Sugar Land operator list),18,3,1
 2026-11-30,Houston,portable toilet,Name lookups + worklist no_email recheck (Crawl4AI; BBB Houston category),12,0,1
+2026-12-02,DFW,roll-off,Core (Fort Worth/Arlington/Mansfield/Grand Prairie/Collin/Denton/Little Elm/Keller/Southlake/Garland/Mesquite/Prosper/Celina/Haltom City; Exa connector),8,7,0
+2026-12-02,DFW,roll-off,Outer ring (Ellis/Rockwall/Kaufman/Parker/Hood/Johnson/Wise/Grayson; Exa connector + raw page reads),6,7,0
+2026-12-02,DFW,portable toilet,Dallas/Fort Worth/Arlington/Collin/Denton/south DFW/Irving (Exa connector; mostly lead-gen templates),6,0,0
+2026-12-02,DFW,roll-off,Comptroller pull name lookups (pull_haulers --metro DFW; 30 names checked; Exa connector),30,5,0
+2026-12-02,Houston,roll-off,Brazoria (Lake Jackson/Clute/Freeport/Angleton/West Columbia) + SBK and Phillips name lookups,3,0,0
+2026-12-02,Houston,portable toilet,Brazoria (Pearland/Alvin/Angleton),1,0,0
