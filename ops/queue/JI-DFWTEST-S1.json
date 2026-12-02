@@ -23,7 +23,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "industrial",
-      "status": "held",
+      "status": "skipped",
       "draft": {
         "draft_id": "r6685979789582895607",
         "message_id": "1a233bd8903ee934",
@@ -33,7 +33,7 @@
       },
       "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
       "planned_for": "2026-12-02",
-      "hold_note": "DFW sender dry-run test only (manifest 2026-12-02 0444739578d5..., dry_run_only true, draft r-971197194416881118). Never send or re-plan this row. After the Sender Log shows WOULD SEND or SKIP for JI-DFWTEST-S1-01, delete test draft r6685979789582895607 and its manifest draft."
+      "hold_note": "Test done Dec 2: Sender Log 8:04 CT WOULD SEND (not sent). Test draft and manifest draft deleted Dec 2 (user OK: 'clean it up later'). Never send."
     }
   ],
   "note": "DFW sender dry-run test (user, Dec 1): one manifest marked dry_run_only; never sent. Real row stays held in JI-DFW4-S1."

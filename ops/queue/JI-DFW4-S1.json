@@ -5,9 +5,9 @@
   "source": "outreach\\DFW4_S1_Copy.md",
   "section": null,
   "title_prefix": "DFW4",
-  "source_sha256": "b4e1e3935c9821e7b33865300d229b819a02764e7ea9d65627f127ca1b4876cf",
+  "source_sha256": "4ec1b89c330721748c844734c31e7fcb390aee2c25ea79b2a9acc5e6e34efe13",
   "packet": null,
-  "created_at": "2026-12-01T22:30:28+00:00",
+  "created_at": "2026-12-02T22:36:42+00:00",
   "records": [
     {
       "id": "JI-DFW4-S1-01",
@@ -23,10 +23,9 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "industrial",
-      "status": "held",
+      "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
-      "hold_note": "2026-12-01: first DFW sends wait for one dry-run test manifest with a DFW entry showing 'would send' in the Sender Log (tracker DFW sender rule). Set back to queued after it passes."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-DFW4-S1-02",
@@ -42,10 +41,9 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "commercial",
-      "status": "held",
+      "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
-      "hold_note": "2026-12-01: first DFW sends wait for one dry-run test manifest with a DFW entry showing 'would send' in the Sender Log (tracker DFW sender rule). Set back to queued after it passes."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-DFW4-S1-03",
@@ -61,10 +59,9 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "commercial",
-      "status": "held",
+      "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
-      "hold_note": "2026-12-01: first DFW sends wait for one dry-run test manifest with a DFW entry showing 'would send' in the Sender Log (tracker DFW sender rule). Set back to queued after it passes."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-DFW4-S1-04",
@@ -80,10 +77,9 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "industrial",
-      "status": "held",
+      "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
-      "hold_note": "2026-12-01: first DFW sends wait for one dry-run test manifest with a DFW entry showing 'would send' in the Sender Log (tracker DFW sender rule). Set back to queued after it passes."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-DFW4-S1-05",
@@ -99,10 +95,9 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "commercial",
-      "status": "held",
+      "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
-      "hold_note": "2026-12-01: first DFW sends wait for one dry-run test manifest with a DFW entry showing 'would send' in the Sender Log (tracker DFW sender rule). Set back to queued after it passes."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-DFW4-S1-06",
@@ -118,10 +113,9 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "industrial",
-      "status": "held",
+      "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
-      "hold_note": "2026-12-01: first DFW sends wait for one dry-run test manifest with a DFW entry showing 'would send' in the Sender Log (tracker DFW sender rule). Set back to queued after it passes."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-DFW4-S1-07",
@@ -137,10 +131,9 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "industrial",
-      "status": "held",
+      "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
-      "hold_note": "2026-12-01: first DFW sends wait for one dry-run test manifest with a DFW entry showing 'would send' in the Sender Log (tracker DFW sender rule). Set back to queued after it passes."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-DFW4-S1-08",
@@ -156,10 +149,9 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "industrial",
-      "status": "held",
+      "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
-      "hold_note": "2026-12-01: first DFW sends wait for one dry-run test manifest with a DFW entry showing 'would send' in the Sender Log (tracker DFW sender rule). Set back to queued after it passes."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-DFW4-S1-09",
@@ -175,10 +167,9 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "commercial",
-      "status": "held",
+      "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
-      "hold_note": "2026-12-01: first DFW sends wait for one dry-run test manifest with a DFW entry showing 'would send' in the Sender Log (tracker DFW sender rule). Set back to queued after it passes."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-DFW4-S1-10",
@@ -194,10 +185,9 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "construction",
-      "status": "held",
+      "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
-      "hold_note": "2026-12-01: first DFW sends wait for one dry-run test manifest with a DFW entry showing 'would send' in the Sender Log (tracker DFW sender rule). Set back to queued after it passes."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-DFW4-S1-11",
@@ -213,10 +203,9 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "construction",
-      "status": "held",
+      "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
-      "hold_note": "2026-12-01: first DFW sends wait for one dry-run test manifest with a DFW entry showing 'would send' in the Sender Log (tracker DFW sender rule). Set back to queued after it passes."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-DFW4-S1-12",
@@ -232,10 +221,9 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "commercial",
-      "status": "held",
+      "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
-      "hold_note": "2026-12-01: first DFW sends wait for one dry-run test manifest with a DFW entry showing 'would send' in the Sender Log (tracker DFW sender rule). Set back to queued after it passes."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-DFW4-S1-13",
@@ -251,10 +239,9 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "industrial",
-      "status": "held",
+      "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
-      "hold_note": "2026-12-01: first DFW sends wait for one dry-run test manifest with a DFW entry showing 'would send' in the Sender Log (tracker DFW sender rule). Set back to queued after it passes."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-DFW4-S1-14",
@@ -270,10 +257,9 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "construction",
-      "status": "held",
+      "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
-      "hold_note": "2026-12-01: first DFW sends wait for one dry-run test manifest with a DFW entry showing 'would send' in the Sender Log (tracker DFW sender rule). Set back to queued after it passes."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-DFW4-S1-15",
@@ -289,10 +275,9 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "commercial",
-      "status": "held",
+      "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
-      "hold_note": "2026-12-01: first DFW sends wait for one dry-run test manifest with a DFW entry showing 'would send' in the Sender Log (tracker DFW sender rule). Set back to queued after it passes."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-DFW4-S1-16",
@@ -308,10 +293,9 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "commercial",
-      "status": "held",
+      "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
-      "hold_note": "2026-12-01: first DFW sends wait for one dry-run test manifest with a DFW entry showing 'would send' in the Sender Log (tracker DFW sender rule). Set back to queued after it passes."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-DFW4-S1-17",
@@ -327,10 +311,9 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "school",
-      "status": "held",
+      "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
-      "hold_note": "2026-12-01: first DFW sends wait for one dry-run test manifest with a DFW entry showing 'would send' in the Sender Log (tracker DFW sender rule). Set back to queued after it passes."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-DFW4-S1-18",
@@ -346,10 +329,9 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "industrial",
-      "status": "held",
+      "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
-      "hold_note": "2026-12-01: first DFW sends wait for one dry-run test manifest with a DFW entry showing 'would send' in the Sender Log (tracker DFW sender rule). Set back to queued after it passes."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
     {
       "id": "JI-DFW4-S1-19",
@@ -365,10 +347,9 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "construction",
-      "status": "held",
+      "status": "queued",
       "draft": null,
-      "footer": "If this isn't useful, reply \"no thanks\" and I won't email again.",
-      "hold_note": "2026-12-01: first DFW sends wait for one dry-run test manifest with a DFW entry showing 'would send' in the Sender Log (tracker DFW sender rule). Set back to queued after it passes."
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     }
   ]
 }

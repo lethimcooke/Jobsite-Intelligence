@@ -1,5 +1,5 @@
 # DFW4 to DFW4: S1 copy (DFW)
-Generated 2026-12-01 from the hook packet. Tier B (no public record names a hauler at a job site). Sender: DFW Jobsite Intelligence <dfwjobsite@asterfieldgroup.com>. Every fact is from the TCEQ Central Registry record cited in the row; distance and fit are labeled as our read.
+Generated 2026-12-02 from the hook packet. Tier B (no public record names a hauler at a job site). Sender: DFW Jobsite Intelligence <dfwjobsite@asterfieldgroup.com>. Every fact is from the TCEQ Central Registry record cited in the row; distance and fit are labeled as our read.
 Before drafting: re-open each site's source URL, confirm the hauler's site still lists the services named, and run the validator.
 
 ## 1. DFW4: Fusion Waste & Recycling
@@ -24,7 +24,7 @@ DFW Jobsite Intelligence
 Asterfield Group
 dfwjobsite@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 ```
 
 ## 2. DFW4: DFW Container Service
@@ -49,7 +49,7 @@ DFW Jobsite Intelligence
 Asterfield Group
 dfwjobsite@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 ```
 
 ## 3. DFW4: Waste Advantage
@@ -74,7 +74,7 @@ DFW Jobsite Intelligence
 Asterfield Group
 dfwjobsite@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 ```
 
 ## 4. DFW4: Greenmark Waste Solutions
@@ -99,7 +99,7 @@ DFW Jobsite Intelligence
 Asterfield Group
 dfwjobsite@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 ```
 
 ## 5. DFW4: Blue Giant Dumpsters
@@ -124,7 +124,7 @@ DFW Jobsite Intelligence
 Asterfield Group
 dfwjobsite@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 ```
 
 ## 6. DFW4: Parker Waste Services
@@ -149,7 +149,7 @@ DFW Jobsite Intelligence
 Asterfield Group
 dfwjobsite@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 ```
 
 ## 7. DFW4: Texas Elite Disposal
@@ -174,7 +174,7 @@ DFW Jobsite Intelligence
 Asterfield Group
 dfwjobsite@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 ```
 
 ## 8. DFW4: One Stop Porta Shop
@@ -199,7 +199,7 @@ DFW Jobsite Intelligence
 Asterfield Group
 dfwjobsite@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 ```
 
 ## 9. DFW4: Wasteland Equipment Co
@@ -224,7 +224,7 @@ DFW Jobsite Intelligence
 Asterfield Group
 dfwjobsite@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 ```
 
 ## 10. DFW4: Benita's Roll Off Dumpsters
@@ -249,7 +249,7 @@ DFW Jobsite Intelligence
 Asterfield Group
 dfwjobsite@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 ```
 
 ## 11. DFW4: Double T Dumpsters
@@ -274,7 +274,7 @@ DFW Jobsite Intelligence
 Asterfield Group
 dfwjobsite@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 ```
 
 ## 12. DFW4: Delta Solid Waste Management LLC
@@ -299,7 +299,7 @@ DFW Jobsite Intelligence
 Asterfield Group
 dfwjobsite@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 ```
 
 ## 13. DFW4: Aspen Site Rentals
@@ -324,7 +324,7 @@ DFW Jobsite Intelligence
 Asterfield Group
 dfwjobsite@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 ```
 
 ## 14. DFW4: Dumpster Hire
@@ -349,7 +349,7 @@ DFW Jobsite Intelligence
 Asterfield Group
 dfwjobsite@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 ```
 
 ## 15. DFW4: Red River Roll Offs
@@ -374,7 +374,7 @@ DFW Jobsite Intelligence
 Asterfield Group
 dfwjobsite@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 ```
 
 ## 16. DFW4: Freedom Dumpsters
@@ -399,7 +399,7 @@ DFW Jobsite Intelligence
 Asterfield Group
 dfwjobsite@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 ```
 
 ## 17. DFW4: D&A Waste Services
@@ -424,7 +424,7 @@ DFW Jobsite Intelligence
 Asterfield Group
 dfwjobsite@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 ```
 
 ## 18. DFW4: DFW Toilets
@@ -449,7 +449,7 @@ DFW Jobsite Intelligence
 Asterfield Group
 dfwjobsite@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 ```
 
 ## 19. DFW4: Unique Waste Disposal
@@ -474,5 +474,5 @@ DFW Jobsite Intelligence
 Asterfield Group
 dfwjobsite@asterfieldgroup.com
 
-If this isn't useful, reply "no thanks" and I won't email again.
+If this isn't useful, reply "STOP" and I won't email again.
 ```
