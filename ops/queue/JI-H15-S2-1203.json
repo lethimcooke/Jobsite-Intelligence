@@ -23,7 +23,7 @@
       "reply_to_message_id": "1a231ecfdf7d450c",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r-6671062384897439153",
         "message_id": "1a23856402349b8e",
@@ -48,9 +48,16 @@
       "reply_to_message_id": "1a231f3adea63411",
       "attachments": [],
       "hook_type": "",
-      "status": "deferred",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r4452463971945345783",
+        "message_id": "1a23d7d44b4432b0",
+        "thread_id": "1a22e0843f6913e1",
+        "payload_sha256": "65c7f63d8ef1ac166480fd7fd56c5f17ec88919a0edbbfb5cad0ae64f885ea33",
+        "created_at": "2026-12-03T20:00:20+00:00"
+      },
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again.",
+      "planned_for": "2026-12-04"
     },
     {
       "id": "JI-H15-S2-03",
@@ -66,9 +73,16 @@
       "reply_to_message_id": "1a231f5d1b4ffc93",
       "attachments": [],
       "hook_type": "",
-      "status": "deferred",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r-3053634241629884518",
+        "message_id": "1a23d7d48821afab",
+        "thread_id": "1a22e0845cf8c93e",
+        "payload_sha256": "e2a9a9f6df71f882ae87f27b74f91788789ad96f2a380226d0fb6bd751111693",
+        "created_at": "2026-12-03T20:00:20+00:00"
+      },
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again.",
+      "planned_for": "2026-12-04"
     },
     {
       "id": "JI-H15-S2-04",
@@ -84,9 +98,16 @@
       "reply_to_message_id": "1a231fd7230a5f98",
       "attachments": [],
       "hook_type": "",
-      "status": "deferred",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r7547235104173854960",
+        "message_id": "1a23d7d4adb9c753",
+        "thread_id": "1a22e08469daf647",
+        "payload_sha256": "bf9e2ed9b5fbc4a26a054ce5583a4a56bd045759400cb6f0faa8286185a78b1a",
+        "created_at": "2026-12-03T20:00:20+00:00"
+      },
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again.",
+      "planned_for": "2026-12-04"
     }
   ]
 }

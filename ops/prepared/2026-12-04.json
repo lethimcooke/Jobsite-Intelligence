@@ -1,0 +1,248 @@
+{
+ "subject": "JSI-PREPARED v1 2026-12-04 1b93e4405c55e126940be00ad8a32bf0908fabab275564f477a4f2c6484b908d",
+ "prepared": {
+  "version": 1,
+  "send_date": "2026-12-04",
+  "created_at": "2026-12-03T20:00:51+00:00",
+  "business": "Jobsite Intelligence",
+  "dry_run_only": false,
+  "max_total": 60,
+  "max_s1": 5,
+  "share": 15,
+  "aliases": {
+   "sites@asterfieldgroup.com": "Houston Jobsite Intelligence",
+   "dfwjobsite@asterfieldgroup.com": "DFW Jobsite Intelligence"
+  },
+  "dnc_emails": [
+   "admin@quickwaste.com",
+   "contact@missouricityportapotty.com",
+   "info@dollysdumpstershouston.com",
+   "info@dumpsterconroe.com",
+   "info@texasgulfrecycling.com",
+   "quickwasteservices@gmail.com",
+   "support@dumpsterintherough.com"
+  ],
+  "dnc_domains": [
+   "dollysdumpstershouston.com",
+   "dumpsterconroe.com",
+   "dumpsterintherough.com",
+   "missouricityportapotty.com",
+   "quickwaste.com",
+   "texasgulfrecycling.com"
+  ],
+  "entries": [
+   {
+    "outreach_id": "JI-DFW4-S1-01",
+    "stage": "S1",
+    "company": "Fusion Waste & Recycling",
+    "to": "service@fusionwaste.com",
+    "from_alias": "dfwjobsite@asterfieldgroup.com",
+    "display_name": "DFW Jobsite Intelligence",
+    "subject": "QTS DFW2 DC7",
+    "body_len": 777,
+    "body_sha256": "866176a410b0db26d443413233a3708dee29406a40b56326f53243b37422b7ce",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r668888159663229979",
+    "thread_id": "1a23d7d400c6cf77",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR15AAL3",
+     "cited": "2026-11-24",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H15-S2-02",
+    "stage": "S2",
+    "company": "Frontier Site Services",
+    "to": "sales@frontiersiteservices.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Jackson Shaw South Houston Crossing",
+    "body_len": 514,
+    "body_sha256": "19cc5ffef33dfc27ac804578ca5ba1b3459cf703d85ae47e002ed1ef477b869f",
+    "is_reply": true,
+    "reply_to_message_id": "1a231f3adea63411",
+    "draft_id": "r4452463971945345783",
+    "thread_id": "1a22e0843f6913e1",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H15-S2-03",
+    "stage": "S2",
+    "company": "Texas Waste Services",
+    "to": "info@texaswasteservices.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Kiddie Academy of Jordan Ranch",
+    "body_len": 504,
+    "body_sha256": "b68c7214ea1c4f42813996fd960689cd6bc5a7a975e935508a11aac5b8318eaa",
+    "is_reply": true,
+    "reply_to_message_id": "1a231f5d1b4ffc93",
+    "draft_id": "r-3053634241629884518",
+    "thread_id": "1a22e0845cf8c93e",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H15-S2-04",
+    "stage": "S2",
+    "company": "Blackwood Portable Restrooms",
+    "to": "byrd@blackwoodportablerestrooms.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Valvoline, Sugar Land",
+    "body_len": 497,
+    "body_sha256": "b1a4f8a05ad28c8fefd31ddfe77158586e6c47bf11a67ea06d5cf06070fc11b4",
+    "is_reply": true,
+    "reply_to_message_id": "1a231fd7230a5f98",
+    "draft_id": "r7547235104173854960",
+    "thread_id": "1a22e08469daf647",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H16-S2-01",
+    "stage": "S2",
+    "company": "K&K Dumpster Rentals",
+    "to": "002kevinrodriguez@gmail.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Gen Park 1M",
+    "body_len": 488,
+    "body_sha256": "407ba41b24d5c1340a858a5b24df54a8959e899e354c25aca17d823b1c147890",
+    "is_reply": true,
+    "reply_to_message_id": "1a23711318d4b171",
+    "draft_id": "r8507518895563177951",
+    "thread_id": "1a2332eedea07958",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H16-S2-02",
+    "stage": "S2",
+    "company": "Trailer Ready Rentals LLC",
+    "to": "trailerreadyrentals@gmail.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Project Goldeneye",
+    "body_len": 507,
+    "body_sha256": "48b20bbf4b8de19252253af6667614bdd9108f60c40733006a9ebe9bbc25fc25",
+    "is_reply": true,
+    "reply_to_message_id": "1a23712ec1f54ae7",
+    "draft_id": "r-7650060201811155600",
+    "thread_id": "1a2332eee1f202b9",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H17-S1-06",
+    "stage": "S1",
+    "company": "Texas Portable Toilet Rentals",
+    "to": "office@texastoilet.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "2102 Linda Lane",
+    "body_len": 800,
+    "body_sha256": "10139912ca432bca66c62a30fc4aa7bea7eb4a0c309f46280092942c62705e71",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r6891745696978553656",
+    "thread_id": "1a23d7d395ef3405",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR1534ZX",
+     "cited": "2026-11-13",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H17-S1-07",
+    "stage": "S1",
+    "company": "H&L Junk Removal and Hauling Solutions LLC",
+    "to": "h.ljunkremovalsolutions@gmail.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Valencia, Hwy 6 and Pollard Blvd",
+    "body_len": 787,
+    "body_sha256": "dc8fe30ab03ac1e51e19e378d449c4d2284deab6cd340a95bec0d1345783ce1c",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r8099674539949632315",
+    "thread_id": "1a23d7d3b423643a",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR1506ZW",
+     "cited": "2026-11-10",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H17-S1-08",
+    "stage": "S1",
+    "company": "J4J Rolloffs",
+    "to": "dumpsters@j4jrolloffs.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Majestic Hills Mobile Home Park",
+    "body_len": 793,
+    "body_sha256": "d3d4df78e8e366d12136ea4ee0e7d91ffb6570af6ffef589bb5a1d72471b9b48",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r-5881328607634176585",
+    "thread_id": "1a23d7d3c4fb41d3",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR1554ZV",
+     "cited": "2026-11-10",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H17-S1-09",
+    "stage": "S1",
+    "company": "Take A Load Off Dumpster Rentals",
+    "to": "takealoadoffdumpsters@gmail.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Chapel Lakes",
+    "body_len": 805,
+    "body_sha256": "398398e603a90a03239785bba21fde9da2e16c49041f6433db6df403410abf52",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r7616092901920491818",
+    "thread_id": "1a23d7d3e58da3fc",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR1599ZX",
+     "cited": "2026-11-17",
+     "checked_at": ""
+    }
+   }
+  ],
+  "kind": "prepared",
+  "prepared_at": "2026-12-03T20:00:51+00:00"
+ }
+}

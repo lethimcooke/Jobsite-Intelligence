@@ -23,7 +23,7 @@
       "reply_to_message_id": "1a22ccd4e9b28706",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r-2342948560127860518",
         "message_id": "1a23856363182a68",

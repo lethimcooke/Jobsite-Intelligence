@@ -23,9 +23,16 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "industrial",
-      "status": "queued",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r668888159663229979",
+        "message_id": "1a23d7d400c6cf77",
+        "thread_id": "1a23d7d400c6cf77",
+        "payload_sha256": "05ad606c54f922a5eaa50865994666df376f9cf7a35adf14ee00c546999bd36f",
+        "created_at": "2026-12-03T20:00:20+00:00"
+      },
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again.",
+      "planned_for": "2026-12-04"
     },
     {
       "id": "JI-DFW4-S1-02",
@@ -41,7 +48,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "commercial",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
@@ -59,7 +66,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "commercial",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
@@ -77,7 +84,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "industrial",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
@@ -95,7 +102,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "commercial",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
@@ -113,7 +120,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "industrial",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
@@ -131,7 +138,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "industrial",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
@@ -149,7 +156,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "industrial",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
@@ -167,7 +174,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "commercial",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
@@ -185,7 +192,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "construction",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
@@ -203,7 +210,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "construction",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
@@ -221,7 +228,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "commercial",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
@@ -239,7 +246,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "industrial",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
@@ -257,7 +264,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "construction",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
@@ -275,7 +282,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "commercial",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
@@ -293,7 +300,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "commercial",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
@@ -311,7 +318,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "school",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
@@ -329,7 +336,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "industrial",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     },
@@ -347,7 +354,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "construction",
-      "status": "queued",
+      "status": "deferred",
       "draft": null,
       "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
     }

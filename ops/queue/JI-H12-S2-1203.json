@@ -23,7 +23,7 @@
       "reply_to_message_id": "1a1d53a0fdabff7e",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r-5883752578446816370",
         "message_id": "1a23855ef053876c",
@@ -48,7 +48,7 @@
       "reply_to_message_id": "1a1d5413465e19d7",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r3188187079184835505",
         "message_id": "1a23855f2fcdc178",

@@ -1,0 +1,47 @@
+[
+  {
+    "outreach_id": "JI-H17-S1-01",
+    "kind": "gmail_sent",
+    "evidence_id": "1a23c374075548f3",
+    "thread_id": "1a23855912fbbca5",
+    "sent_at": "2026-12-03T14:03:04+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "qwkdumps@gmail.com"
+  },
+  {
+    "outreach_id": "JI-H17-S1-02",
+    "kind": "gmail_sent",
+    "evidence_id": "1a23c3911a93ade7",
+    "thread_id": "1a2385593a0e2d50",
+    "sent_at": "2026-12-03T14:05:03+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "contact@simarolloffllc.com"
+  },
+  {
+    "outreach_id": "JI-H17-S1-03",
+    "kind": "gmail_sent",
+    "evidence_id": "1a23c40e6f3ced0c",
+    "thread_id": "1a2385594cb473c6",
+    "sent_at": "2026-12-03T14:13:36+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "info@dirtyandstinkyjunkremoval.com"
+  },
+  {
+    "outreach_id": "JI-H17-S1-04",
+    "kind": "gmail_sent",
+    "evidence_id": "1a23c42634207632",
+    "thread_id": "1a2385596a9e4b1e",
+    "sent_at": "2026-12-03T14:15:14+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "info@rmiemergencyservices.com"
+  },
+  {
+    "outreach_id": "JI-H17-S1-05",
+    "kind": "gmail_sent",
+    "evidence_id": "1a23c49776ae694c",
+    "thread_id": "1a2385598924c63c",
+    "sent_at": "2026-12-03T14:22:57+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "info@texasmetrowaste.com"
+  }
+]

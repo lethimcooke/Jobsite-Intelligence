@@ -1,0 +1,20 @@
+[
+  {
+    "outreach_id": "JI-H14-S2-02",
+    "kind": "gmail_sent",
+    "evidence_id": "1a23c9e226e34c75",
+    "thread_id": "1a214487c7c170ab",
+    "sent_at": "2026-12-03T15:55:26+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "teamhero@heroportables.com"
+  },
+  {
+    "outreach_id": "JI-H14-S2-03",
+    "kind": "gmail_sent",
+    "evidence_id": "1a23ca50ae45450c",
+    "thread_id": "1a22e083ff1ab634",
+    "sent_at": "2026-12-03T16:02:59+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "contact@texasluxrestroomtrailers.com"
+  }
+]

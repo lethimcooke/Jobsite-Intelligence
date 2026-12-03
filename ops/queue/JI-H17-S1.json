@@ -23,7 +23,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "construction",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r-9170224956097337845",
         "message_id": "1a23855912fbbca5",
@@ -48,7 +48,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "construction",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r-4342019988697552378",
         "message_id": "1a2385593a0e2d50",
@@ -73,7 +73,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "construction",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r5484009443345353711",
         "message_id": "1a2385594cb473c6",
@@ -98,7 +98,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "commercial",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r-6838210357511826180",
         "message_id": "1a2385596a9e4b1e",
@@ -123,7 +123,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "construction",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r-4621362091639654933",
         "message_id": "1a2385598924c63c",
@@ -148,9 +148,16 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "construction",
-      "status": "deferred",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r6891745696978553656",
+        "message_id": "1a23d7d395ef3405",
+        "thread_id": "1a23d7d395ef3405",
+        "payload_sha256": "17515741ff18779fec47aa70272dec524841f62f6c54b18ddc3926122b96a003",
+        "created_at": "2026-12-03T20:00:19+00:00"
+      },
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again.",
+      "planned_for": "2026-12-04"
     },
     {
       "id": "JI-H17-S1-07",
@@ -166,9 +173,16 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "construction",
-      "status": "deferred",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r8099674539949632315",
+        "message_id": "1a23d7d3b423643a",
+        "thread_id": "1a23d7d3b423643a",
+        "payload_sha256": "99bd0909af4ab25dd54040ee6b308ae7ae10b2259f37505c67ae54a1130e9f93",
+        "created_at": "2026-12-03T20:00:19+00:00"
+      },
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again.",
+      "planned_for": "2026-12-04"
     },
     {
       "id": "JI-H17-S1-08",
@@ -184,9 +198,16 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "construction",
-      "status": "deferred",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r-5881328607634176585",
+        "message_id": "1a23d7d3c4fb41d3",
+        "thread_id": "1a23d7d3c4fb41d3",
+        "payload_sha256": "b2dbe0632defbaa9abcdac770d46e5824d32143a24dbc65bc05aff13ee555d62",
+        "created_at": "2026-12-03T20:00:19+00:00"
+      },
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again.",
+      "planned_for": "2026-12-04"
     },
     {
       "id": "JI-H17-S1-09",
@@ -202,9 +223,16 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "construction",
-      "status": "deferred",
-      "draft": null,
-      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
+      "status": "drafted",
+      "draft": {
+        "draft_id": "r7616092901920491818",
+        "message_id": "1a23d7d3e58da3fc",
+        "thread_id": "1a23d7d3e58da3fc",
+        "payload_sha256": "7f322267f8fa2c267685b8b0d2a560c28c69e8702c62b1f2468d36fc480f7e60",
+        "created_at": "2026-12-03T20:00:19+00:00"
+      },
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again.",
+      "planned_for": "2026-12-04"
     }
   ]
 }

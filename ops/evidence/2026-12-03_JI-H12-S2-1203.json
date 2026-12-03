@@ -1,0 +1,20 @@
+[
+  {
+    "outreach_id": "JI-H12-S2-02",
+    "kind": "gmail_sent",
+    "evidence_id": "1a23c82cb63d4fb1",
+    "thread_id": "1a1cc20e473304c3",
+    "sent_at": "2026-12-03T15:25:34+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "info@khtoilets.com"
+  },
+  {
+    "outreach_id": "JI-H12-S2-04",
+    "kind": "gmail_sent",
+    "evidence_id": "1a23c898b1b255f7",
+    "thread_id": "1a1cc20ec18ecca1",
+    "sent_at": "2026-12-03T15:32:56+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "cindy@wastesolutionsusa.com"
+  }
+]

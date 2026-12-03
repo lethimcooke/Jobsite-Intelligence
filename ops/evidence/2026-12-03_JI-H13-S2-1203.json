@@ -1,0 +1,29 @@
+[
+  {
+    "outreach_id": "JI-H13-S2-02",
+    "kind": "gmail_sent",
+    "evidence_id": "1a23c8b699ee5020",
+    "thread_id": "1a1cc20ee6bdd966",
+    "sent_at": "2026-12-03T15:34:59+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "info@estxdumpsters.com"
+  },
+  {
+    "outreach_id": "JI-H13-S2-03",
+    "kind": "gmail_sent",
+    "evidence_id": "1a23c92b19daa466",
+    "thread_id": "1a1d67de74446851",
+    "sent_at": "2026-12-03T15:42:56+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "katyminidumpsters@gmail.com"
+  },
+  {
+    "outreach_id": "JI-H13-S2-05",
+    "kind": "gmail_sent",
+    "evidence_id": "1a23c9496d47db9a",
+    "thread_id": "1a1d67deb4ba1b83",
+    "sent_at": "2026-12-03T15:45:00+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "service@gowaste.com"
+  }
+]
