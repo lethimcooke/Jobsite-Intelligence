@@ -122,7 +122,7 @@ class SharedMailbox(Base):
         r["draft"] = {"draft_id": "r-1", "message_id": "m", "thread_id": "t", "payload_sha256": ops.payload_hash(r)}
         m = ops.build_manifest([("q", {"records": [r]})], RULES, self.d, "2026-10-15")
         e = m["entries"][0]
-        self.assertEqual((m["business"], m["max_total"], m["share"]), ("Jobsite Intelligence", 60, 15))
+        self.assertEqual((m["business"], m["max_total"], m["share"]), ("Jobsite Intelligence", 80, 15))
         self.assertEqual(m["aliases"], {"sites@asterfieldgroup.com": "Houston Jobsite Intelligence",
                                         "dfwjobsite@asterfieldgroup.com": "DFW Jobsite Intelligence"})
         self.assertEqual((e["from_alias"], e["display_name"]), ("sites@asterfieldgroup.com", "Houston Jobsite Intelligence"))

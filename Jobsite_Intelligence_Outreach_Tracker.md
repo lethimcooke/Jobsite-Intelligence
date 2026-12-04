@@ -19,6 +19,8 @@ Started October 14, 2026. The source of truth for standing rules, sends and enga
   follow-ups fill the rest, oldest first; the rest wait a day. Oct 16 is unchanged (15 first emails already on
   the manifest); the cap starts Mon Oct 19, which is follow-ups only. From Tue Oct 20: 5 first emails, then
   follow-ups.
+- **Mailbox total 80 (user, Dec 4; was 60):** operations@ now carries ASI 45, Jobsite 15 and Texas Flooring
+  Intelligence (flooring@) 15. Jobsite's share stays 15.
 - **Fill the share (user, Dec 4; replaces the flat 5 above):** every send day goes out at the full 15. First
   emails fill what the due follow-ups leave open: the close-out sets N's first-email cap to
   max(5, 15 - follow-ups due on N) in `ops/rules.json` `s1_cap_by_date`, so follow-ups keep their slots and

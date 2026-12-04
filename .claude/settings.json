@@ -21,7 +21,14 @@
       "mcp__Gmail__reply",
       "mcp__Gmail__forward",
       "mcp__Gmail__trash_thread",
-      "mcp__Gmail__trash_message"
+      "mcp__Gmail__trash_message",
+      "mcp__5e771765-c604-4b42-bc4e-7ce765fb213b__send_message",
+      "mcp__5e771765-c604-4b42-bc4e-7ce765fb213b__reply",
+      "mcp__5e771765-c604-4b42-bc4e-7ce765fb213b__forward",
+      "mcp__5e771765-c604-4b42-bc4e-7ce765fb213b__trash_thread",
+      "mcp__5e771765-c604-4b42-bc4e-7ce765fb213b__trash_message",
+      "mcp__plugin_small-business_gmail__trash_thread",
+      "mcp__plugin_small-business_gmail__trash_message"
     ]
   }
 }

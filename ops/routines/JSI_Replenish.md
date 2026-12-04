@@ -7,8 +7,14 @@ a week** (about 8 a run); **reserve line 50** ready (10 business days).
 **User, Dec 4: fill the share.** Every send day now goes out at the full 15, and first emails fill what the due
 follow-ups leave (5 to 15 a day, about 10 on average). The reserve drains about twice as fast, so the real targets are
 **50 newly ready first touches a week** (about 17 a run) and a **reserve line of 100**. Always run in full mode until the
-reserve is over 100, and treat a run that adds fewer than 17 as SHORT. Open new metros (San Antonio, Austin) when Houston and
-DFW stop yielding, and say so in the log.
+reserve is over 100, and treat a run that adds fewer than 17 as SHORT.
+
+**New-metro reminder (user, Dec 4: "remind me when we need to open other JSI metros").** Do not open a metro yourself
+(each needs its own sender alias the user creates, as DFW did). Put `ALERT: OPEN A NEW METRO` at the top of the run log
+line and the run's report when any of these holds: two SHORT runs in a row; the ready reserve covers under 3 send days
+(about 30) after this run; or Houston and DFW searches return mostly known domains, nationals or lead-gen templates (fewer
+than 1 new own-site email per 5 searches). Name the next metro to open (San Antonio first, then Austin), its estimated
+hauler pool from `pull_haulers.py --metro <X>` if it supports it, and the alias step (e.g. satxjobsite@, never an ASI alias).
 
 **Run targets.** Two numbers, both logged:
 - **8 send-ready first touches added**, all from usable addresses (MillionVerifier ok, or published on the hauler's own

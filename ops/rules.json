@@ -117,9 +117,9 @@
   "max_s1_per_day": 15,
   "s1_flex_note": "User, Dec 4: fill the daily share every day. First emails fill whatever the due follow-ups leave open: the close-out sets s1_cap_by_date[N] = max(5, daily_share - follow-ups due on N) before it plans N, so follow-ups are never crowded out and first emails never drop below 5. Replaces the Oct 15 flat cap of 5.",
   "s1_cap_by_date": {},
-  "max_total_per_day": 60,
+  "max_total_per_day": 80,
   "daily_share": 15,
-  "share_note": "User, Oct 14: the operations@ mailbox sends at most 60 a day across both businesses; ASI plans to 45 and Jobsite to 15. The ASI Sender enforces the 60 and each share; first emails go first.",
+  "share_note": "User, Dec 4: the operations@ mailbox sends at most 80 a day across all businesses (was 60), so flooring@ (Texas Flooring Intelligence, 15) fits beside ASI 45 and Jobsite 15. User, Oct 14: the operations@ mailbox sends at most 60 a day across both businesses; ASI plans to 45 and Jobsite to 15. The ASI Sender enforces the 60 and each share; first emails go first.",
   "pace_note": "User, Oct 15: each first email brings two follow-ups (S1, S2, S5), so a business adds about a third of its daily share in new first emails. Jobsite: at most 5 new first emails a day (share 15); ASI: 15 of 45. First emails still go first; follow-ups fill the rest, oldest first; the rest wait a day. Replaces the Oct 14 'no separate first-email cap'. The 60-a-day total is shared with ASI's mailbox.",
   "status_rules": {
     "S1": [

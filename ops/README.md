@@ -16,7 +16,7 @@ sessions. They share one Gmail mailbox (operations@asterfieldgroup.com) and one 
 - **Our lane:** only `sites@asterfieldgroup.com` threads, only drafts recorded in our queues, only our
   manifest draft, only `JI/...` labels. Never open, edit, label or delete ASI's drafts, manifests,
   threads (fieldwork@, houston@, dfw@, sanantonio@) or `ASI/...` labels.
-- **Daily total:** the mailbox sends at most 60 a day. Jobsite plans to **15** (`daily_share`), ASI to 45.
+- **Daily total:** the mailbox sends at most 80 a day (user Dec 4; was 60). Jobsite plans to **15** (`daily_share`), ASI to 45, flooring@ (TFI) to 15.
   The ASI Sender enforces the 60 and each share; first emails go before follow-ups.
 - **One company, one business:** the sender refuses a first email if anyone at that domain (not
   personal mail) has ever written to us or been emailed from any alias, and every manifest's

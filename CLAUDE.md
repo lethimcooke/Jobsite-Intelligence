@@ -38,7 +38,7 @@ runs the same engine. This file is a map; the files below win over anything summ
 - Contact forms (Option A): `scripts/fill_form.cjs` fills and screenshots; submit only after the user
   approves that form's filled screenshot in chat. CAPTCHA and no-solicitation forms stay manual. Log a
   form only with a confirmation screenshot. Only for haulers with no email.
-- The mailbox total (60 sends a day) is shared with ASI; Jobsite's share is 15, sent in full every day (user, Dec 4: first emails fill what due follow-ups leave, never under 5; tracker "Fill the share"). Formerly at most 5 new first
+- The mailbox total (80 sends a day since Dec 4, was 60) is shared with ASI (45) and Texas Flooring Intelligence (15); Jobsite's share is 15, sent in full every day (user, Dec 4: first emails fill what due follow-ups leave, never under 5; tracker "Fill the share"). Formerly at most 5 new first
   emails a day (user, Oct 15). First emails go first; follow-ups fill the rest, oldest first. The total
   ramps weekly only when the bounce gate holds and the user confirms (tracker, "Ramp").
 
