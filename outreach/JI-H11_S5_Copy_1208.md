@@ -13,7 +13,7 @@ Last note from me on this. If new job sites in your service area are ever useful
 
 Should I check back in a few months?
 
-Houston Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
 sites@asterfieldgroup.com
 

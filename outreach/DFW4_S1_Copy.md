@@ -1,5 +1,5 @@
 # DFW4 to DFW4: S1 copy (DFW)
-Generated 2026-12-02 from the hook packet. Tier B (no public record names a hauler at a job site). Sender: DFW Jobsite Intelligence <dfwjobsite@asterfieldgroup.com>. Every fact is from the TCEQ Central Registry record cited in the row; distance and fit are labeled as our read.
+Generated 2026-12-02 from the hook packet. Tier B (no public record names a hauler at a job site). Sender: Texas Jobsite Intelligence <sites@asterfieldgroup.com>. Every fact is from the TCEQ Central Registry record cited in the row; distance and fit are labeled as our read.
 Before drafting: re-open each site's source URL, confirm the hauler's site still lists the services named, and run the validator.
 
 ## 1. DFW4: Fusion Waste & Recycling
@@ -20,9 +20,9 @@ We're a research service with no tie to the project. The sample costs nothing; a
 
 Want five sites like this in your service area, free?
 
-DFW Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
-dfwjobsite@asterfieldgroup.com
+sites@asterfieldgroup.com
 
 If this isn't useful, reply "STOP" and I won't email again.
 ```
@@ -45,9 +45,9 @@ We're a research service with no tie to the project. The sample costs nothing; a
 
 Want five sites like this in your service area, free?
 
-DFW Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
-dfwjobsite@asterfieldgroup.com
+sites@asterfieldgroup.com
 
 If this isn't useful, reply "STOP" and I won't email again.
 ```
@@ -70,9 +70,9 @@ We're a research service with no tie to the project. The sample costs nothing; a
 
 Want five sites like this in your service area, free?
 
-DFW Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
-dfwjobsite@asterfieldgroup.com
+sites@asterfieldgroup.com
 
 If this isn't useful, reply "STOP" and I won't email again.
 ```
@@ -95,9 +95,9 @@ We're a research service with no tie to the project. The sample costs nothing; a
 
 Want five sites like this in your service area, free?
 
-DFW Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
-dfwjobsite@asterfieldgroup.com
+sites@asterfieldgroup.com
 
 If this isn't useful, reply "STOP" and I won't email again.
 ```
@@ -120,9 +120,9 @@ We're a research service with no tie to the project. The sample costs nothing; a
 
 Want five sites like this in your service area, free?
 
-DFW Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
-dfwjobsite@asterfieldgroup.com
+sites@asterfieldgroup.com
 
 If this isn't useful, reply "STOP" and I won't email again.
 ```
@@ -145,9 +145,9 @@ We're a research service with no tie to the project. The sample costs nothing; a
 
 Want five sites like this in your service area, free?
 
-DFW Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
-dfwjobsite@asterfieldgroup.com
+sites@asterfieldgroup.com
 
 If this isn't useful, reply "STOP" and I won't email again.
 ```
@@ -170,9 +170,9 @@ We're a research service with no tie to the project. The sample costs nothing; a
 
 Want five sites like this in your service area, free?
 
-DFW Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
-dfwjobsite@asterfieldgroup.com
+sites@asterfieldgroup.com
 
 If this isn't useful, reply "STOP" and I won't email again.
 ```
@@ -195,9 +195,9 @@ We're a research service with no tie to the project. The sample costs nothing; a
 
 Want five sites like this in your service area, free?
 
-DFW Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
-dfwjobsite@asterfieldgroup.com
+sites@asterfieldgroup.com
 
 If this isn't useful, reply "STOP" and I won't email again.
 ```
@@ -220,9 +220,9 @@ We're a research service with no tie to the project. The sample costs nothing; a
 
 Want five sites like this in your service area, free?
 
-DFW Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
-dfwjobsite@asterfieldgroup.com
+sites@asterfieldgroup.com
 
 If this isn't useful, reply "STOP" and I won't email again.
 ```
@@ -245,9 +245,9 @@ We're a research service with no tie to the project. The sample costs nothing; a
 
 Want five sites like this in your service area, free?
 
-DFW Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
-dfwjobsite@asterfieldgroup.com
+sites@asterfieldgroup.com
 
 If this isn't useful, reply "STOP" and I won't email again.
 ```
@@ -270,9 +270,9 @@ We're a research service with no tie to the project. The sample costs nothing; a
 
 Want five sites like this in your service area, free?
 
-DFW Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
-dfwjobsite@asterfieldgroup.com
+sites@asterfieldgroup.com
 
 If this isn't useful, reply "STOP" and I won't email again.
 ```
@@ -295,9 +295,9 @@ We're a research service with no tie to the project. The sample costs nothing; a
 
 Want five sites like this in your service area, free?
 
-DFW Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
-dfwjobsite@asterfieldgroup.com
+sites@asterfieldgroup.com
 
 If this isn't useful, reply "STOP" and I won't email again.
 ```
@@ -320,9 +320,9 @@ We're a research service with no tie to the project. The sample costs nothing; a
 
 Want five sites like this in your service area, free?
 
-DFW Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
-dfwjobsite@asterfieldgroup.com
+sites@asterfieldgroup.com
 
 If this isn't useful, reply "STOP" and I won't email again.
 ```
@@ -345,9 +345,9 @@ We're a research service with no tie to the project. The sample costs nothing; a
 
 Want five sites like this in your service area, free?
 
-DFW Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
-dfwjobsite@asterfieldgroup.com
+sites@asterfieldgroup.com
 
 If this isn't useful, reply "STOP" and I won't email again.
 ```
@@ -370,9 +370,9 @@ We're a research service with no tie to the project. The sample costs nothing; a
 
 Want five sites like this in your service area, free?
 
-DFW Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
-dfwjobsite@asterfieldgroup.com
+sites@asterfieldgroup.com
 
 If this isn't useful, reply "STOP" and I won't email again.
 ```
@@ -395,9 +395,9 @@ We're a research service with no tie to the project. The sample costs nothing; a
 
 Want five sites like this in your service area, free?
 
-DFW Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
-dfwjobsite@asterfieldgroup.com
+sites@asterfieldgroup.com
 
 If this isn't useful, reply "STOP" and I won't email again.
 ```
@@ -420,9 +420,9 @@ We're a research service with no tie to the project. The sample costs nothing; a
 
 Want five sites like this in your service area, free?
 
-DFW Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
-dfwjobsite@asterfieldgroup.com
+sites@asterfieldgroup.com
 
 If this isn't useful, reply "STOP" and I won't email again.
 ```
@@ -445,9 +445,9 @@ We're a research service with no tie to the project. The sample costs nothing; a
 
 Want five sites like this in your service area, free?
 
-DFW Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
-dfwjobsite@asterfieldgroup.com
+sites@asterfieldgroup.com
 
 If this isn't useful, reply "STOP" and I won't email again.
 ```
@@ -470,9 +470,9 @@ We're a research service with no tie to the project. The sample costs nothing; a
 
 Want five sites like this in your service area, free?
 
-DFW Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
-dfwjobsite@asterfieldgroup.com
+sites@asterfieldgroup.com
 
 If this isn't useful, reply "STOP" and I won't email again.
 ```

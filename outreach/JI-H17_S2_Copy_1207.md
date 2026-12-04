@@ -14,7 +14,7 @@ One more on Cross Creek: the operator on file is Partners in Building LP, so its
 
 Want the five sites in your service area?
 
-Houston Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
 sites@asterfieldgroup.com
 
@@ -33,7 +33,7 @@ One more on Revera: the operator on file is PHTB Revera LLC, so its main office 
 
 Want the five sites in your service area?
 
-Houston Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
 sites@asterfieldgroup.com
 
@@ -52,7 +52,7 @@ One more on Dunham Pointe: the operator on file is DC Contracting Services LLC, 
 
 Want the five sites in your service area?
 
-Houston Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
 sites@asterfieldgroup.com
 
@@ -71,7 +71,7 @@ One more on Premium Business Park: the operator on file is L-C Construction Corp
 
 Want the five sites in your service area?
 
-Houston Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
 sites@asterfieldgroup.com
 
@@ -90,7 +90,7 @@ One more on Rose Hill Village: the operator on file is Beyer Construction LLC, s
 
 Want the five sites in your service area?
 
-Houston Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
 sites@asterfieldgroup.com
 

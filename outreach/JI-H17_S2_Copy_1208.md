@@ -14,7 +14,7 @@ One more on 2102 Linda Lane: the operator on file is Partners in Building LP, so
 
 Want the five sites in your service area?
 
-Houston Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
 sites@asterfieldgroup.com
 
@@ -33,7 +33,7 @@ One more on Valencia: the operator on file is BSR Properties LLC, so its main of
 
 Want the five sites in your service area?
 
-Houston Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
 sites@asterfieldgroup.com
 
@@ -52,7 +52,7 @@ One more on Majestic Hills Mobile Home Park: the operator on file is DNT Constru
 
 Want the five sites in your service area?
 
-Houston Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
 sites@asterfieldgroup.com
 
@@ -71,7 +71,7 @@ One more on Chapel Lakes: the operator on file is 68V Chapel Lakes TX 2026 LLC, 
 
 Want the five sites in your service area?
 
-Houston Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
 sites@asterfieldgroup.com
 

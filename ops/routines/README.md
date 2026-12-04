@@ -1,4 +1,4 @@
-# Jobsite Intelligence weekday routines (local Claude Desktop scheduled tasks)
+# Texas Jobsite Intelligence (TJI) weekday routines (local Claude Desktop scheduled tasks)
 
 Permanent weekday workflow, no end date, ported from ASI's proven setup on Nov 24, 2026
 (`TRANSFER_2026-11-24.md`). Times are Eastern (the PC's clock; the ASI Sender and the publisher run on Central, one hour

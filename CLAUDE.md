@@ -1,4 +1,4 @@
-# CLAUDE.md: Jobsite Intelligence
+# CLAUDE.md: Texas Jobsite Intelligence (TJI)
 
 Asterfield Group's second cold-outreach business: new construction sites from TCEQ stormwater
 records (TXR15 authorizations), sold as research to independent roll-off and portable toilet
@@ -22,7 +22,7 @@ runs the same engine. This file is a map; the files below win over anything summ
 
 - No email is sent except by the user or by the ASI Sender (a Google Apps Script in the user's Gmail,
   owned by the Austin-Signage repo), which sends only the S1, S2 and S5 drafts listed in that day's
-  validated manifest (`scripts/ji_ops.py manifest`), from sites@ as "Houston Jobsite Intelligence".
+  validated manifest (`scripts/ji_ops.py manifest`), from sites@ as "Texas Jobsite Intelligence" for every metro (user, Dec 4; dfwjobsite@ and sajobsite@ no longer send).
   Claude never sends email. Engaged replies (E1-E3) stay with the user. The mailbox is shared with
   ASI: touch only sites@ threads, our own drafts and manifest, and JI/ labels. Daily share: 15 of 60.
   Daily operations: `ops/README.md`.

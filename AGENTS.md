@@ -1,6 +1,6 @@
 # AGENTS.md: instructions for Codex (and any non-Claude agent)
 
-Jobsite Intelligence sells new construction sites, found in TCEQ stormwater records (TXR15
+Texas Jobsite Intelligence (TJI) sells new construction sites, found in TCEQ stormwater records (TXR15
 authorizations), to independent roll-off and portable toilet haulers. Claude runs operations
 (Gmail drafts, manifests, logging, the tracker). **Codex's job here is prospecting only.**
 `CLAUDE.md` is the full map; the rules below are what you need.

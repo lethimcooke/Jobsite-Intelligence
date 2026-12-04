@@ -1,7 +1,7 @@
 {
   "business": "Jobsite Intelligence",
   "reviewed": true,
-  "note": "Rules for Jobsite Intelligence, same schema as ASI's ops/rules.json, read by scripts/ji_ops.py. Sender (user, Oct 14): every metro sends from sites@asterfieldgroup.com with its own display name, \"[City] Jobsite Intelligence\"; Houston only for now because a manifest maps one display name per address. The tracker wins over this file.",
+  "note": "Rules for Jobsite Intelligence, same schema as ASI's ops/rules.json, read by scripts/ji_ops.py. Sender (user, Dec 4): every metro sends from sites@asterfieldgroup.com as \"Texas Jobsite Intelligence\" (TJI); dfwjobsite@ and sajobsite@ no longer send. The tracker wins over this file.",
   "lists": {
     "files": [
       "hauler_list_houston.csv",
@@ -18,15 +18,15 @@
   "senders": {
     "Houston": {
       "from": "sites@asterfieldgroup.com",
-      "display": "Houston Jobsite Intelligence"
+      "display": "Texas Jobsite Intelligence"
     },
     "DFW": {
-      "from": "dfwjobsite@asterfieldgroup.com",
-      "display": "DFW Jobsite Intelligence"
+      "from": "sites@asterfieldgroup.com",
+      "display": "Texas Jobsite Intelligence"
     },
     "San Antonio": {
-      "from": "sajobsite@asterfieldgroup.com",
-      "display": "San Antonio Jobsite Intelligence"
+      "from": "sites@asterfieldgroup.com",
+      "display": "Texas Jobsite Intelligence"
     }
   },
   "signature_template": "{display}\nAsterfield Group\n{from}",
@@ -121,7 +121,9 @@
   },
   "max_s1_per_day": 15,
   "s1_flex_note": "User, Dec 4: fill the daily share every day. First emails fill whatever the due follow-ups leave open: the close-out sets s1_cap_by_date[N] = max(5, daily_share - follow-ups due on N) before it plans N, so follow-ups are never crowded out and first emails never drop below 5. Replaces the Oct 15 flat cap of 5.",
-  "s1_cap_by_date": {"2026-12-07": 10},
+  "s1_cap_by_date": {
+    "2026-12-07": 10
+  },
   "max_total_per_day": 80,
   "daily_share": 15,
   "share_note": "User, Dec 4: the operations@ mailbox sends at most 80 a day across all businesses (was 60), so flooring@ (Texas Flooring Intelligence, 15) fits beside ASI 45 and Jobsite 15. User, Oct 14: the operations@ mailbox sends at most 60 a day across both businesses; ASI plans to 45 and Jobsite to 15. The ASI Sender enforces the 60 and each share; first emails go first.",

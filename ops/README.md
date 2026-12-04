@@ -1,4 +1,4 @@
-# Jobsite Intelligence: daily operations
+# Texas Jobsite Intelligence (TJI): daily operations
 
 `scripts/ji_ops.py` (a copy of ASI's `scripts/asi_ops.py`) does the queueing, validating, drafting
 records, manifest, evidence and logging. Rules: `ops/rules.json` (**the tracker wins**; change both in
@@ -23,7 +23,7 @@ sessions. They share one Gmail mailbox (operations@asterfieldgroup.com) and one 
   do-not-contact applies to every email. A sender SKIP for that reason means the company belongs to
   ASI: mark it in our list notes and drop it.
 - **The ASI Sender** (Google Apps Script in the user's Gmail) sends approved S1, S2 and S5 drafts listed
-  in a validated manifest, from `sites@` as "Houston Jobsite Intelligence". Its code is owned by the
+  in a validated manifest, from `sites@` as "Texas Jobsite Intelligence". Its code is owned by the
   ASI repo; `ops/sender/Code.gs` here is a reference copy only. Its log is the "ASI Sender Log" sheet
   (our rows start `JI-`).
 

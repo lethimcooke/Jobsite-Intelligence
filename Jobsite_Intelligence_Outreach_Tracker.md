@@ -1,4 +1,4 @@
-# Jobsite Intelligence: Outreach Tracker
+# Texas Jobsite Intelligence (TJI): Outreach Tracker
 
 Started October 14, 2026. The source of truth for standing rules, sends and engaged prospects.
 `ops/rules.json` follows this file (change both in the same commit). Daily loop: `ops/README.md`.
@@ -7,7 +7,8 @@ Started October 14, 2026. The source of truth for standing rules, sends and enga
 
 - **Offer:** free five-site sample, then a one-time $500 30-day pilot for 15-20 verified projects,
   no subscription, no auto-renew, no refund. The price goes in every S1 with the standard line.
-- **Sender (Oct 14):** `sites@asterfieldgroup.com`, display "[City] Jobsite Intelligence". Houston only
+- **Texas Jobsite Intelligence, one sender (user, Dec 4):** the business is now **Texas Jobsite Intelligence (TJI)**, since it covers every metro. Every metro sends from `sites@asterfieldgroup.com` as "Texas Jobsite Intelligence" (signature `Texas Jobsite Intelligence` / `Asterfield Group` / `sites@asterfieldgroup.com`). This replaces the per-metro display names and the dfwjobsite@ and sajobsite@ senders below. All unsent records, Monday Dec 7's 15 drafts and its prepared batch were rewritten the same day; sent records keep what was sent. Internal tags keep their old names (JI- batch IDs, JI/ labels, JSI-PREPARED and JSI-PUBLISH subjects, `business` "Jobsite Intelligence" in rules and manifests) because ASI's Sender and the installed publisher read them. **Retire the aliases:** sajobsite@ never sent and can go now; dfwjobsite@ sent DFW4 #1 (Fusion Waste & Recycling) and the test on Dec 4, so keep it receiving replies until Mon Jan 4, 2027 (30 days), then the user removes it in Workspace. The user also renames sites@ in Gmail Send mail as to "Texas Jobsite Intelligence" for manual E1-E3 replies.
+- **Sender (Oct 14, replaced Dec 4 above):** `sites@asterfieldgroup.com`, display "[City] Jobsite Intelligence". Houston only
   for now. Full three-line signature on every email:
   `Houston Jobsite Intelligence` / `Asterfield Group` / `sites@asterfieldgroup.com`.
 - **Sending (Oct 14):** the ASI Sender (Apps Script in the user's Gmail, owned by the Austin-Signage repo)

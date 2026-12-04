@@ -1,4 +1,4 @@
-# Jobsite Intelligence: outreach copy v2
+# Texas Jobsite Intelligence: outreach copy v2
 
 Draft, October 14, 2026. Replaces `docs/Outreach_Copy_v1.md` for new drafts. Fixed terms don't
 change: free five-site sample, then a one-time $500 30-day pilot for 15–20 verified projects,
@@ -131,7 +131,7 @@ replies.
 
 **Signature (Houston; other metros swap the display name):**
 ```
-Houston Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
 sites@asterfieldgroup.com
 ```
@@ -159,7 +159,7 @@ We're a research service with no tie to the project. The sample costs nothing; a
 
 Want five sites like this near your yard, free?
 
-Houston Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
 sites@asterfieldgroup.com
 
@@ -195,7 +195,7 @@ One more on [site name]: the operator on file, [operator business], is the busin
 
 Want the five sites near your yard?
 
-Houston Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
 sites@asterfieldgroup.com
 
@@ -215,7 +215,7 @@ Last note from me on this. If new job sites near your [yard city] yard are ever 
 
 Should I check back in a few months?
 
-Houston Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
 sites@asterfieldgroup.com
 
@@ -236,7 +236,7 @@ These five are a snapshot. In our 30-day pilot, a fresh list arrives each week, 
 
 Is #1 the kind of job your team goes after?
 
-Houston Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
 sites@asterfieldgroup.com
 ```
@@ -250,7 +250,7 @@ Checking that the five sites came through. If they're the wrong kind of job for 
 
 Was any of the five worth a look?
 
-Houston Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
 sites@asterfieldgroup.com
 ```
@@ -269,7 +269,7 @@ It's a one-time $500: no subscription, no renewal, and it ends on its own. You k
 
 Should I send the payment link?
 
-Houston Jobsite Intelligence
+Texas Jobsite Intelligence
 Asterfield Group
 sites@asterfieldgroup.com
 ```
