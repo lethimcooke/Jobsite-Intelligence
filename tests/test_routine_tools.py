@@ -410,3 +410,17 @@ class NoEmDashes(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class StaleManifestDrafts(unittest.TestCase):
+    """User, Dec 4: the close-out deletes Jobsite manifest drafts dated before yesterday; never another business's."""
+    def test_only_old_jobsite_drafts(self):
+        import stale_manifest_drafts as smd
+        def draft(i, subj, biz):
+            body = base64.b64encode(gzip.compress(json.dumps({"business": biz}).encode())).decode()
+            return {"id": i, "subject": subj, "plaintextBody": body}
+        rows = smd.stale([draft("a", "ASI-MANIFEST v1 2026-12-02 x", "Jobsite Intelligence"),
+                          draft("b", "ASI-MANIFEST v1 2026-12-03 x", "Jobsite Intelligence"),
+                          draft("c", "JSI-PREPARED v1 2026-12-07 x", "Jobsite Intelligence"),
+                          draft("d", "ASI-MANIFEST v1 2026-11-01 x", "Austin Signage Intelligence")], "2026-12-04")
+        self.assertEqual({r[1]: r[0] for r in rows}, {"a": "DELETE", "b": "KEEP", "c": "KEEP"})

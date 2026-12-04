@@ -97,7 +97,12 @@ question and a smaller step. List every draft id in the alert and log it in the 
    builds the manifest from the same drafts, so stage it anyway.
 6. Views: `PY -I ops/routines/tools/calendar_view.py --repo . --stale <scratch>\stale.json --start <N> --out ops/routines/CALENDAR.md`.
    Update the tracker's send table and engaged rows.
+6b. **Old manifest drafts** (user, Dec 4): `list_drafts` `subject:(JSI-PREPARED OR ASI-MANIFEST)` (DRAFT_VIEW_FULL,
+   pageSize 50, page until done) saved to `<scratch>\manifest_drafts.json`, then
+   `PY -I ops/routines/tools/stale_manifest_drafts.py <scratch>\manifest_drafts.json --today <today>` and `delete_draft`
+   each DELETE line. It lists only Jobsite drafts dated before yesterday; never delete a KEEP line or ASI's or
+   Flooring's manifests. Log the count.
 7. `lf_fix.py "ops/queue/*.json" "ops/manifests/*.json" "ops/prepared/*.json"`, write `ops/routines/done/closeout_<today>.txt`,
    commit and push to main (only files this run changed), then append to `run_log.md`:
-   `<today> <HH:MM> ET close-out: logged <s>/<m> (skipped k, dropped d, pending p, uncertain u); replies r; planned <N>: S1 a/<cap>, follow-ups b, total c/15; buffer <N+1> x written; gate pass/fail; prepared <draft id> (<sha8>); ready reserve <x> (<y> business days); usage ...`.
+   `<today> <HH:MM> ET close-out: logged <s>/<m> (skipped k, dropped d, pending p, uncertain u); replies r; old manifest drafts deleted o; planned <N>: S1 a/<cap>, follow-ups b, total c/15; buffer <N+1> x written; gate pass/fail; prepared <draft id> (<sha8>); ready reserve <x> (<y> business days); usage ...`.
    Alert per README.
