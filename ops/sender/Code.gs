@@ -18,7 +18,7 @@
  *   TEST               send up to TEST_LIMIT copies to TEST_TO (an @asterfieldgroup.com
  *                      address) instead of the prospect; drafts are left untouched
  *   LIVE               send to prospects, a few per run, only on weekdays 8am-5pm Central
- *   PAUSED             do nothing (set automatically on too many bounces)
+ *   PAUSED             do nothing (set automatically on a send error; bounces no longer pause, user Dec 4)
  */
 
 var CFG = {
@@ -30,7 +30,6 @@ var CFG = {
   GAP_MS: [40000, 70000],
   TZ: 'America/Chicago',
   HOURS: [8, 17],        // LIVE sends only from 8:00 to 16:59 Central, Monday to Friday
-  BOUNCE_PAUSE: 3,       // bounces in the last 24 hours that pause all sending
   MANIFEST_MAX_AGE_H: 36,
   TEST_LIMIT: 4,
   EMAIL_RE: /[A-Za-z0-9._%+'-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g,
@@ -356,8 +355,7 @@ function runSender() {
     if (['DRY_RUN', 'TEST', 'LIVE'].indexOf(mode) < 0) return;
     var now = new Date();
     if (mode === 'LIVE' && !inWindow_(now, CFG.TZ, Utilities.formatDate)) return;
-    var bounces = GmailApp.search('from:(mailer-daemon OR postmaster) newer_than:1d').length;
-    if (bounces >= CFG.BOUNCE_PAUSE) { pause_(bounces + ' bounces in the last 24 hours'); return; }
+    // User, Dec 4: bounces no longer pause sending. A bounced address is still never emailed again (checkEntry_).
 
     var today = Utilities.formatDate(now, CFG.TZ, 'yyyy-MM-dd');
     var manifests = loadManifests_(today, now.getTime());
