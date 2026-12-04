@@ -229,6 +229,27 @@
    "imported": "2026-12-02",
    "results_file": "UPLOAD_2026-12-02_ALL_FULL_REPORT_MILLIONVERIFIER.COM.csv",
    "missing": 0
+  },
+  {
+   "id": "2026-12-04",
+   "collected_at": "2026-12-04",
+   "emails": [
+    "team.contact@krumsterdumpsters.com",
+    "sales@alamodisposal.com",
+    "service@missionrolloffdumpster.com",
+    "frank@covarecycles.com",
+    "info@gatordumpsters.com",
+    "info@apachedisposal.com",
+    "operations@rjesiteservices.com",
+    "clay@tophandrolloff.com",
+    "texasezbin@gmail.com",
+    "1communitydumpster@gmail.com",
+    "office@rrservicesandmore.com",
+    "cortezportables@cortezservices.com"
+   ],
+   "rows": 12,
+   "outbox": "D:\\Workspace\\austin-signage-repo\\verify\\outbox\\2026-12-04.csv",
+   "route": "web"
   }
  ],
  "unknown_count": {

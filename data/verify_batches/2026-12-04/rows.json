@@ -1,0 +1,98 @@
+[
+ {
+  "email": "team.contact@krumsterdumpsters.com",
+  "company": "Krumsters Dumpsters",
+  "metro": "DFW",
+  "site": "RN112544754",
+  "source": "to_verify_2026-12-02.csv",
+  "since": "2026-12-02"
+ },
+ {
+  "email": "sales@alamodisposal.com",
+  "company": "Alamo Disposal",
+  "metro": "San Antonio",
+  "site": "RN112570742",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "service@missionrolloffdumpster.com",
+  "company": "Mission Roll Off",
+  "metro": "San Antonio",
+  "site": "RN112565635",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "frank@covarecycles.com",
+  "company": "Cova Waste & Recycling",
+  "metro": "San Antonio",
+  "site": "RN112570841",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@gatordumpsters.com",
+  "company": "Gator Dumpsters",
+  "metro": "San Antonio",
+  "site": "RN112560099",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@apachedisposal.com",
+  "company": "Apache Disposal",
+  "metro": "San Antonio",
+  "site": "RN112565999",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "operations@rjesiteservices.com",
+  "company": "RJE Site Services",
+  "metro": "San Antonio",
+  "site": "RN112562806",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "clay@tophandrolloff.com",
+  "company": "Top Hand Roll-Off Service",
+  "metro": "San Antonio",
+  "site": "RN112568688",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "texasezbin@gmail.com",
+  "company": "EZ-Bin Dumpster Rental",
+  "metro": "San Antonio",
+  "site": "RN112566153",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "1communitydumpster@gmail.com",
+  "company": "1 Community Dumpster",
+  "metro": "San Antonio",
+  "site": "RN112568647",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "office@rrservicesandmore.com",
+  "company": "R&R Services and More",
+  "metro": "San Antonio",
+  "site": "RN112568688",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "cortezportables@cortezservices.com",
+  "company": "Cortez Liquid Waste Services",
+  "metro": "San Antonio",
+  "site": "RN112565635",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ }
+]
