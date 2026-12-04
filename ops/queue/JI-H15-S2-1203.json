@@ -48,7 +48,7 @@
       "reply_to_message_id": "1a231f3adea63411",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r4452463971945345783",
         "message_id": "1a23d7d44b4432b0",
@@ -73,7 +73,7 @@
       "reply_to_message_id": "1a231f5d1b4ffc93",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r-3053634241629884518",
         "message_id": "1a23d7d48821afab",
@@ -98,7 +98,7 @@
       "reply_to_message_id": "1a231fd7230a5f98",
       "attachments": [],
       "hook_type": "",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r7547235104173854960",
         "message_id": "1a23d7d4adb9c753",

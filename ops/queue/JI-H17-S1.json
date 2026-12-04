@@ -148,7 +148,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "construction",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r6891745696978553656",
         "message_id": "1a23d7d395ef3405",
@@ -173,7 +173,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "construction",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r8099674539949632315",
         "message_id": "1a23d7d3b423643a",
@@ -198,7 +198,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "construction",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r-5881328607634176585",
         "message_id": "1a23d7d3c4fb41d3",
@@ -223,7 +223,7 @@
       "reply_to_message_id": null,
       "attachments": [],
       "hook_type": "construction",
-      "status": "drafted",
+      "status": "sent_confirmed",
       "draft": {
         "draft_id": "r7616092901920491818",
         "message_id": "1a23d7d3e58da3fc",

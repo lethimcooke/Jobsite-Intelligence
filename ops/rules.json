@@ -121,7 +121,7 @@
   },
   "max_s1_per_day": 15,
   "s1_flex_note": "User, Dec 4: fill the daily share every day. First emails fill whatever the due follow-ups leave open: the close-out sets s1_cap_by_date[N] = max(5, daily_share - follow-ups due on N) before it plans N, so follow-ups are never crowded out and first emails never drop below 5. Replaces the Oct 15 flat cap of 5.",
-  "s1_cap_by_date": {},
+  "s1_cap_by_date": {"2026-12-07": 10},
   "max_total_per_day": 80,
   "daily_share": 15,
   "share_note": "User, Dec 4: the operations@ mailbox sends at most 80 a day across all businesses (was 60), so flooring@ (Texas Flooring Intelligence, 15) fits beside ASI 45 and Jobsite 15. User, Oct 14: the operations@ mailbox sends at most 60 a day across both businesses; ASI plans to 45 and Jobsite to 15. The ASI Sender enforces the 60 and each share; first emails go first.",

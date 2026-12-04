@@ -1,0 +1,354 @@
+{
+ "subject": "JSI-PREPARED v1 2026-12-07 bae1e371a77a9fb47cc83a93c13d77556ef0b8ee7646dd89ef94538995a304d1",
+ "prepared": {
+  "version": 1,
+  "send_date": "2026-12-07",
+  "created_at": "2026-12-04T20:57:02+00:00",
+  "business": "Jobsite Intelligence",
+  "dry_run_only": false,
+  "max_total": 80,
+  "max_s1": 10,
+  "share": 15,
+  "aliases": {
+   "sites@asterfieldgroup.com": "Houston Jobsite Intelligence",
+   "dfwjobsite@asterfieldgroup.com": "DFW Jobsite Intelligence",
+   "sajobsite@asterfieldgroup.com": "San Antonio Jobsite Intelligence"
+  },
+  "dnc_emails": [
+   "admin@quickwaste.com",
+   "contact@missouricityportapotty.com",
+   "info@dollysdumpstershouston.com",
+   "info@dumpsterconroe.com",
+   "info@texasgulfrecycling.com",
+   "quickwasteservices@gmail.com",
+   "support@dumpsterintherough.com"
+  ],
+  "dnc_domains": [
+   "dollysdumpstershouston.com",
+   "dumpsterconroe.com",
+   "dumpsterintherough.com",
+   "missouricityportapotty.com",
+   "quickwaste.com",
+   "texasgulfrecycling.com"
+  ],
+  "entries": [
+   {
+    "outreach_id": "JI-DFW4-S1-02",
+    "stage": "S1",
+    "company": "DFW Container Service",
+    "to": "sales@dfwcontainerservice.com",
+    "from_alias": "dfwjobsite@asterfieldgroup.com",
+    "display_name": "DFW Jobsite Intelligence",
+    "subject": "Crow Market Hall Fill Plans East",
+    "body_len": 794,
+    "body_sha256": "00ab3e41a2e06d8d51d43f385e8330ef594bbb4271802e67b24b3a2e40cebce2",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r5023033056026149983",
+    "thread_id": "1a242d73eaf6a0b9",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR15AAJ6",
+     "cited": "2026-11-23",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H17-S2-01",
+    "stage": "S2",
+    "company": "QWK Dumps",
+    "to": "qwkdumps@gmail.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Cross Creek",
+    "body_len": 473,
+    "body_sha256": "42216918f61e00309caf4cdd9d667fafd5b266fd107b7b50c8f7e5a49c48aede",
+    "is_reply": true,
+    "reply_to_message_id": "1a23c374075548f3",
+    "draft_id": "r-7468316513804100991",
+    "thread_id": "1a23855912fbbca5",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-DFW4-S1-03",
+    "stage": "S1",
+    "company": "Waste Advantage",
+    "to": "dispatch@wasteadvantagetx.com",
+    "from_alias": "dfwjobsite@asterfieldgroup.com",
+    "display_name": "DFW Jobsite Intelligence",
+    "subject": "Epic Center Square",
+    "body_len": 797,
+    "body_sha256": "d487b32a41fb43091b93df10a87c3ba4acf9d25677c2c175c9a3012837dc2f7d",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r2576018435758827291",
+    "thread_id": "1a242d7436199ad8",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR1596ZU",
+     "cited": "2026-11-09",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H17-S2-02",
+    "stage": "S2",
+    "company": "Sima Roll Off LLC",
+    "to": "contact@simarolloffllc.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Revera, Benton Rd and A Myers Rd",
+    "body_len": 464,
+    "body_sha256": "a16c35404afce7578a06d66d48321f5e53aef5f209e9bdf9937bd204f7982b5d",
+    "is_reply": true,
+    "reply_to_message_id": "1a23c3911a93ade7",
+    "draft_id": "r-1169717995905462284",
+    "thread_id": "1a2385593a0e2d50",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-DFW4-S1-04",
+    "stage": "S1",
+    "company": "Greenmark Waste Solutions",
+    "to": "customerservice@greenmarkwaste.com",
+    "from_alias": "dfwjobsite@asterfieldgroup.com",
+    "display_name": "DFW Jobsite Intelligence",
+    "subject": "Westport 23",
+    "body_len": 813,
+    "body_sha256": "75cec429ca0c2d211b033ed13ca009a5ba76376c71bcf65bf4c63c1cd6366e5f",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r-3241149565071847734",
+    "thread_id": "1a242d744e3a2c35",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR15AAM2",
+     "cited": "2026-11-24",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H17-S2-03",
+    "stage": "S2",
+    "company": "Dirty and Stinky Junk Removal",
+    "to": "info@dirtyandstinkyjunkremoval.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Dunham Pointe",
+    "body_len": 499,
+    "body_sha256": "92f6302b063a0dafd68628a1adcf9ab6c6e47cb1f367185c0efed78c63c95058",
+    "is_reply": true,
+    "reply_to_message_id": "1a23c40e6f3ced0c",
+    "draft_id": "r-6340428761762540690",
+    "thread_id": "1a2385594cb473c6",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-DFW4-S1-05",
+    "stage": "S1",
+    "company": "Blue Giant Dumpsters",
+    "to": "info@bluegiantdumpsters.com",
+    "from_alias": "dfwjobsite@asterfieldgroup.com",
+    "display_name": "DFW Jobsite Intelligence",
+    "subject": "Hurst 500, Arthur Dr and State Highway 10",
+    "body_len": 800,
+    "body_sha256": "076ad2e22f2f44a280fe7730eab69895dc291b926b970d04135e2e0a55d35849",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r-1086079760240239600",
+    "thread_id": "1a242d7477257455",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR15AAA1",
+     "cited": "2026-11-20",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H17-S2-04",
+    "stage": "S2",
+    "company": "RMI Emergency Services",
+    "to": "info@rmiemergencyservices.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Premium Business Park",
+    "body_len": 494,
+    "body_sha256": "3478985dced245c9f5ee5aa13bad4f9bf17c65d047c60f428132a7ee08390bdd",
+    "is_reply": true,
+    "reply_to_message_id": "1a23c42634207632",
+    "draft_id": "r6844218332231278505",
+    "thread_id": "1a2385596a9e4b1e",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-DFW4-S1-06",
+    "stage": "S1",
+    "company": "Parker Waste Services",
+    "to": "info@parkerwaste.com",
+    "from_alias": "dfwjobsite@asterfieldgroup.com",
+    "display_name": "DFW Jobsite Intelligence",
+    "subject": "Project Audi",
+    "body_len": 806,
+    "body_sha256": "82d063a8080f0aca4856735339fbc9843e82df1f2cc378fbd94c1473093fba0c",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r7049695098271276080",
+    "thread_id": "1a242d748ccd1725",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR1555ZW",
+     "cited": "2026-11-11",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-H17-S2-05",
+    "stage": "S2",
+    "company": "Texas Metropolitan Waste",
+    "to": "info@texasmetrowaste.com",
+    "from_alias": "sites@asterfieldgroup.com",
+    "display_name": "Houston Jobsite Intelligence",
+    "subject": "Re: Rose Hill Village",
+    "body_len": 493,
+    "body_sha256": "15619359e201e071c8c1295b29f209256186f74947c732d6cb0427ecb7f856f6",
+    "is_reply": true,
+    "reply_to_message_id": "1a23c49776ae694c",
+    "draft_id": "r914372699066615792",
+    "thread_id": "1a2385598924c63c",
+    "hook": {
+     "kind": "NONE",
+     "id": "",
+     "cited": "",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-DFW4-S1-07",
+    "stage": "S1",
+    "company": "Texas Elite Disposal",
+    "to": "tabatha@texaselitedisposal.com",
+    "from_alias": "dfwjobsite@asterfieldgroup.com",
+    "display_name": "DFW Jobsite Intelligence",
+    "subject": "Old Decatur Industrial",
+    "body_len": 807,
+    "body_sha256": "35279712feff9fde84085ce8a78bd16ea28ac83ee420bcfe0269b6f70ececb3c",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r-6914469084947359153",
+    "thread_id": "1a242d74ae3ccbd0",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR15AAA8",
+     "cited": "2026-11-20",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-DFW4-S1-08",
+    "stage": "S1",
+    "company": "One Stop Porta Shop",
+    "to": "nathan@onestopportashop.com",
+    "from_alias": "dfwjobsite@asterfieldgroup.com",
+    "display_name": "DFW Jobsite Intelligence",
+    "subject": "Project Alliance",
+    "body_len": 778,
+    "body_sha256": "06dab76cc933186fcd1c7da22eeaa0da689db74d4dc4ec93e2649613a95abdc6",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r5186143940300637916",
+    "thread_id": "1a242d74d257eba3",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR15AAH7",
+     "cited": "2026-11-23",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-DFW4-S1-09",
+    "stage": "S1",
+    "company": "Wasteland Equipment Co",
+    "to": "info@wastelandequipment.com",
+    "from_alias": "dfwjobsite@asterfieldgroup.com",
+    "display_name": "DFW Jobsite Intelligence",
+    "subject": "JDA Collins St Storage",
+    "body_len": 774,
+    "body_sha256": "0fbcf0ad91ea4a710463ef200f41cb0317f8d712b6f33f1cff9bae1a7fb91c2e",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r-2196672253385824713",
+    "thread_id": "1a242d74fcff6b3a",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR1534ZV",
+     "cited": "2026-11-09",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-DFW4-S1-10",
+    "stage": "S1",
+    "company": "Benita's Roll Off Dumpsters",
+    "to": "info@benitasrolloffdumpsters.com",
+    "from_alias": "dfwjobsite@asterfieldgroup.com",
+    "display_name": "DFW Jobsite Intelligence",
+    "subject": "Viridian C2A Townhomes",
+    "body_len": 832,
+    "body_sha256": "e1ea978c32bb3d05d18c94360fa5557f1110072775eb23cd1601ce1d17fb7096",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r-1985274532657630257",
+    "thread_id": "1a242d750cddce63",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR1518ZX",
+     "cited": "2026-11-13",
+     "checked_at": ""
+    }
+   },
+   {
+    "outreach_id": "JI-DFW4-S1-11",
+    "stage": "S1",
+    "company": "Double T Dumpsters",
+    "to": "doubletdumpsters@gmail.com",
+    "from_alias": "dfwjobsite@asterfieldgroup.com",
+    "display_name": "DFW Jobsite Intelligence",
+    "subject": "Lakeside Village",
+    "body_len": 800,
+    "body_sha256": "228787b221e78402a4e6daca866997a3a28333f7b3ec3d83617891bf0fe58eb8",
+    "is_reply": false,
+    "reply_to_message_id": "",
+    "draft_id": "r-8080995477473161506",
+    "thread_id": "1a242d752e842501",
+    "hook": {
+     "kind": "NOI",
+     "id": "TXR1511ZC",
+     "cited": "2026-11-20",
+     "checked_at": ""
+    }
+   }
+  ],
+  "kind": "prepared",
+  "prepared_at": "2026-12-04T20:57:02+00:00"
+ }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "outreach_id": "JI-H16-S2-01",
+    "kind": "gmail_sent",
+    "evidence_id": "1a241961ef95efa4",
+    "thread_id": "1a2332eedea07958",
+    "sent_at": "2026-12-04T15:04:47+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "002kevinrodriguez@gmail.com"
+  },
+  {
+    "outreach_id": "JI-H16-S2-02",
+    "kind": "gmail_sent",
+    "evidence_id": "1a2419dae4f2085d",
+    "thread_id": "1a2332eee1f202b9",
+    "sent_at": "2026-12-04T15:13:02+00:00",
+    "from": "sites@asterfieldgroup.com",
+    "to": "trailerreadyrentals@gmail.com"
+  }
+]
