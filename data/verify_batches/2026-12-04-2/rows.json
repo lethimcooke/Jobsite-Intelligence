@@ -1,0 +1,586 @@
+[
+ {
+  "email": "rickystrashhauloff@gmail.com",
+  "company": "Ricky's Trash Haul Off",
+  "metro": "San Antonio",
+  "site": "RN112568688",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "taylor2solutions@gmail.com",
+  "company": "Taylor & Taylor Solutions",
+  "metro": "San Antonio",
+  "site": "RN112562806",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "oneforallrentalss@gmail.com",
+  "company": "All For One Rentals",
+  "metro": "San Antonio",
+  "site": "RN112570841",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "contactfivestardumpsters@gmail.com",
+  "company": "Five Star Dumpsters",
+  "metro": "San Antonio",
+  "site": "RN112565999",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@onsiteprocan.com",
+  "company": "Onsite Pro Can",
+  "metro": "San Antonio",
+  "site": "RN112560099",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "dispatch@txrolloffs.com",
+  "company": "TX Roll Offs",
+  "metro": "San Antonio",
+  "site": "RN112566153",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@jpdump.com",
+  "company": "JP Dump",
+  "metro": "San Antonio",
+  "site": "RN112562806",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@arportableservices.com",
+  "company": "AR Portable Services",
+  "metro": "San Antonio",
+  "site": "RN112565635",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "sales@thelonestarloo.com",
+  "company": "The Lone Star Loo",
+  "metro": "San Antonio",
+  "site": "RN112568647",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "m8gonzalez@hotmail.com",
+  "company": "M&M Dumpsters Rental",
+  "metro": "San Antonio",
+  "site": "RN112565999",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@squattypotties.com",
+  "company": "Squatty Potties",
+  "metro": "San Antonio",
+  "site": "RN112570742",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "bananabinstexas@gmail.com",
+  "company": "Banana Bins Texas",
+  "metro": "San Antonio",
+  "site": "RN112566153",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@fiestadisposal.com",
+  "company": "Fiesta Disposal",
+  "metro": "San Antonio",
+  "site": "RN112568688",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "earthcaredumpsters@yahoo.com",
+  "company": "Earth Care Dumpster",
+  "metro": "San Antonio",
+  "site": "RN112570841",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "accuratewastecontrol@yahoo.com",
+  "company": "Accurate Waste Control",
+  "metro": "DFW",
+  "site": "RN112558598",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@blackjackhauloff.com",
+  "company": "Blackjack Haul Off",
+  "metro": "DFW",
+  "site": "RN112544754",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "willwaydrjr@gmail.com",
+  "company": "Willway Dumpster Rental",
+  "metro": "DFW",
+  "site": "RN112569868",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "andrew@zebrajunkremoval.net",
+  "company": "Zebra Junk Removal",
+  "metro": "DFW",
+  "site": "RN112571104",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@aztecwastetx.com",
+  "company": "Aztec Waste",
+  "metro": "San Antonio",
+  "site": "RN112560099",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@apexwasteservices.com",
+  "company": "Apex Waste Services",
+  "metro": "San Antonio",
+  "site": "RN112565635",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@ineeddumpster.com",
+  "company": "I Need Dumpster",
+  "metro": "San Antonio",
+  "site": "RN112568647",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@independentwaste.net",
+  "company": "Independent Waste",
+  "metro": "San Antonio",
+  "site": "RN112570742",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "orders@arcsitellc.com",
+  "company": "ARC Site Solutions",
+  "metro": "San Antonio",
+  "site": "RN112570841",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@havadumpster.com",
+  "company": "HAVA Dumpster",
+  "metro": "San Antonio",
+  "site": "RN112560099",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@amronpumpingservices.com",
+  "company": "Amron Pumping Services",
+  "metro": "San Antonio",
+  "site": "RN112565635",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@twstrash.com",
+  "company": "Texas Waste Solutions",
+  "metro": "San Antonio",
+  "site": "RN112562806",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@ddwaste.com",
+  "company": "D&D Waste",
+  "metro": "San Antonio",
+  "site": "RN112568647",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@allcleartexas.com",
+  "company": "All Clear Texas",
+  "metro": "San Antonio",
+  "site": "RN112570742",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@veteransedgewastesolutions.com",
+  "company": "Veterans Edge Waste Solutions",
+  "metro": "San Antonio",
+  "site": "RN112568688",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@crossarentals.com",
+  "company": "Crossa Rentals",
+  "metro": "San Antonio",
+  "site": "RN112570841",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "sales@txbmservice.com",
+  "company": "TX BM Rentals",
+  "metro": "San Antonio",
+  "site": "RN112565999",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@westhauling.biz",
+  "company": "West Hauling",
+  "metro": "DFW",
+  "site": "RN112558598",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@haulyalljunk.com",
+  "company": "Haul Y'all Junk and Dumpster Rental",
+  "metro": "DFW",
+  "site": "RN112558598",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "customerservice@brimleysiteservices.com",
+  "company": "Brimley Site Services",
+  "metro": "DFW",
+  "site": "RN112559497",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "s.reyes@reyesgroupinc.org",
+  "company": "Decatur Dumpsters (Reyes Group)",
+  "metro": "DFW",
+  "site": "RN112568001",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "decaturdumpsterstx@gmail.com",
+  "company": "Decatur Dumpsters TX",
+  "metro": "DFW",
+  "site": "RN112565247",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@grasslandrolloffandtrailer.com",
+  "company": "Grassland Roll Off and Trailer",
+  "metro": "DFW",
+  "site": "RN112569611",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "jrosa@dumppinkcontainers.com",
+  "company": "Dump Pink",
+  "metro": "DFW",
+  "site": "RN112569868",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "countrycousinservices@gmail.com",
+  "company": "Country Cousins Waste",
+  "metro": "DFW",
+  "site": "RN112569868",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "ironmanrolloffs7@gmail.com",
+  "company": "Iron Man Roll Offs",
+  "metro": "DFW",
+  "site": "RN112569801",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@primitivedumpster.com",
+  "company": "Primitive Dumpsters",
+  "metro": "DFW",
+  "site": "RN112558598",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "junkqueentexas@gmail.com",
+  "company": "Junk Queen TX",
+  "metro": "DFW",
+  "site": "RN112569868",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "dmd2dumpster.rentals@gmail.com",
+  "company": "DMD2 Dumpster Rental",
+  "metro": "DFW",
+  "site": "RN112569868",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "rodeorolloffs@gmail.com",
+  "company": "Rodeo Roll Offs",
+  "metro": "DFW",
+  "site": "RN112544754",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "abbottshauloff@yahoo.com",
+  "company": "Abbott's Haul Off",
+  "metro": "DFW",
+  "site": "RN112559497",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@jphoperating.com",
+  "company": "JPH Operating",
+  "metro": "DFW",
+  "site": "RN112568001",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "roswaste@gmail.com",
+  "company": "Roll Off Solutions",
+  "metro": "DFW",
+  "site": "RN112565247",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "instadump@gmail.com",
+  "company": "Insta-Dump",
+  "metro": "DFW",
+  "site": "RN112544754",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "chrishanksservice@gmail.com",
+  "company": "C.H. Trash Service",
+  "metro": "DFW",
+  "site": "RN112568001",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "colin@fillngo.net",
+  "company": "Fill-N-Go Waste",
+  "metro": "DFW",
+  "site": "RN112571104",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@thedumpmasters.com",
+  "company": "Dump Masters",
+  "metro": "DFW",
+  "site": "RN112569611",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "dunkyourjunkdallas@gmail.com",
+  "company": "Dumpster4Me",
+  "metro": "DFW",
+  "site": "RN112569801",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "magroupen@gmail.com",
+  "company": "MA Group Site Services",
+  "metro": "DFW",
+  "site": "RN112571104",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "dumpsterrentdallas@gmail.com",
+  "company": "Living Stream Waste Wizards",
+  "metro": "DFW",
+  "site": "RN112559497",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@blessthismessjunkservice.com",
+  "company": "Bless This Mess Junk Service",
+  "metro": "DFW",
+  "site": "RN112565247",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@kdsjunkhaul.com",
+  "company": "KDs Junk Haul & Dumpster Rental",
+  "metro": "DFW",
+  "site": "RN112569611",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "jeremy@nortexservices.com",
+  "company": "Nortex Services",
+  "metro": "DFW",
+  "site": "RN112569801",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "madtrashtx@gmail.com",
+  "company": "Mad Trash",
+  "metro": "DFW",
+  "site": "RN112571104",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@rapiddumpster.net",
+  "company": "Rapid Dumpster Rental and Demolition",
+  "metro": "DFW",
+  "site": "RN112559497",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "lcrentalservicellc@gmail.com",
+  "company": "LC Rental",
+  "metro": "DFW",
+  "site": "RN112565247",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "support@atextrash.com",
+  "company": "Atex Trash Service",
+  "metro": "DFW",
+  "site": "RN112569611",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "fivestarportapotty@outlook.com",
+  "company": "5-Star Portable Toilets",
+  "metro": "DFW",
+  "site": "RN112569868",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@longhornhaulinganddisposaltx.com",
+  "company": "Longhorn Hauling and Disposal",
+  "metro": "San Antonio",
+  "site": "RN112560099",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@wallabyhauling.com",
+  "company": "Wallaby Hauling",
+  "metro": "San Antonio",
+  "site": "RN112565635",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "nbtxdumpsterrentals@gmail.com",
+  "company": "New Braunfels Dumpster Rentals",
+  "metro": "San Antonio",
+  "site": "RN112566153",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "kylefraser@junkinthetrunktx.com",
+  "company": "Junk in the Trunk Texas",
+  "metro": "San Antonio",
+  "site": "RN112570841",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@probindumpsterrental.com",
+  "company": "Pro Bin Dumpster Rental",
+  "metro": "Houston",
+  "site": "RN105034052",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "contactus@freehauloff.com",
+  "company": "Free Haul Off",
+  "metro": "Houston",
+  "site": "RN112568639",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@thegreendump.com",
+  "company": "The Green Dump",
+  "metro": "Houston",
+  "site": "RN105664072",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "selectdumpsters@gmail.com",
+  "company": "Select Dumpsters",
+  "metro": "DFW",
+  "site": "RN112558598",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "info@dallas-dumpster.com",
+  "company": "Dallas Dumpster Rentals",
+  "metro": "DFW",
+  "site": "RN112571104",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "v2013r@yahoo.com",
+  "company": "Eco Waste Pros",
+  "metro": "DFW",
+  "site": "RN112544754",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ },
+ {
+  "email": "justinm@tossitdumpstersllc.com",
+  "company": "Toss It Dumpsters",
+  "metro": "San Antonio",
+  "site": "RN112568688",
+  "source": "to_verify_2026-12-04.csv",
+  "since": "2026-12-04"
+ }
+]

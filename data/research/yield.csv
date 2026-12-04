@@ -173,3 +173,7 @@ date,metro,service,area,searches,own_site_emails,send_ready_added
 2026-12-02,DFW,roll-off,Comptroller pull name lookups (pull_haulers --metro DFW; 30 names checked; Exa connector),30,5,0
 2026-12-02,Houston,roll-off,Brazoria (Lake Jackson/Clute/Freeport/Angleton/West Columbia) + SBK and Phillips name lookups,3,0,0
 2026-12-02,Houston,portable toilet,Brazoria (Pearland/Alvin/Angleton),1,0,0
+2026-12-04,DFW,roll-off + portable toilet,new-small-LLC and septic variants web search,11,3,0
+2026-12-04,Houston,roll-off + portable toilet,new-small-LLC and septic variants web search,11,3,0
+2026-12-04,San Antonio,roll-off + portable toilet,new-small-LLC and septic variants web search,4,1,0
+2026-12-04,San Antonio,roll-off + portable toilet,Comptroller name lookups (SA + DFW worklist),131,1,0
