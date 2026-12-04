@@ -13,7 +13,7 @@ reserve is over 100, and treat a run that adds fewer than 17 as SHORT.
 (each needs its own sender alias the user creates, as DFW did). Put `ALERT: OPEN A NEW METRO` at the top of the run log
 line and the run's report when any of these holds: two SHORT runs in a row; the ready reserve covers under 3 send days
 (about 30) after this run; or Houston and DFW searches return mostly known domains, nationals or lead-gen templates (fewer
-than 1 new own-site email per 5 searches). Name the next metro to open (San Antonio first, then Austin), its estimated
+than 1 new own-site email per 5 searches). Name the next metro to open (Austin; San Antonio opened Dec 4), its estimated
 hauler pool from `pull_haulers.py --metro <X>` if it supports it, and the alias step (e.g. satxjobsite@, never an ASI alias).
 
 **Run targets.** Two numbers, both logged:
@@ -49,7 +49,7 @@ Call `get_usage` first (README, Logging).
 2. **Sites:** `PY scripts/pull_noi_sites.py --metro Houston --days 45 --out <scratch>\sites_houston_<today>.csv`. Keep priority
    1-2, a business operator, not person-named, record date at most 30 days old today (so it survives to a send day inside
    45), and not used in any `data/packet_*.csv`. Check each kept site live with `node ops/routines/tools/hook_recheck.js <TXR15 IDs>`
-   (ACTIVE only; PENDING sites are rechecked next run). DFW sites and haulers wait until a DFW sender alias exists.
+   (ACTIVE only; PENDING sites are rechecked next run). Run every metro with a sender in `ops/rules.json`: Houston, DFW, and San Antonio (sajobsite@ since Dec 4; `--metro "San Antonio"`, Bexar, Comal, Guadalupe; list `data/hauler_list_san_antonio.csv`).
 3. **Haulers for the kept sites:**
    - **Named haulers first (user, Nov 24):** work `data/research/hauler_names_to_work.csv` (Comptroller/FMCSA names we
      don't have; `pull_haulers.py` gives names only, never a website or email). Take rows with `status` todo, fitting names

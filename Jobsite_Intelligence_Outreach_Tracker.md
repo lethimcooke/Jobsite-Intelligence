@@ -19,6 +19,11 @@ Started October 14, 2026. The source of truth for standing rules, sends and enga
   follow-ups fill the rest, oldest first; the rest wait a day. Oct 16 is unchanged (15 first emails already on
   the manifest); the cap starts Mon Oct 19, which is follow-ups only. From Tue Oct 20: 5 first emails, then
   follow-ups.
+- **San Antonio sender (user, Dec 4):** sajobsite@asterfieldgroup.com as "San Antonio Jobsite Intelligence" (Workspace
+  alias, shows in From; never ASI's sanantonio@). In `ops/rules.json` senders and lists (`data/hauler_list_san_antonio.csv`).
+  Dec 4 opening pass: 9 ACTIVE sites (Bexar, Comal, Guadalupe), 11 haulers with own-site emails added Not contacted and
+  sent to MillionVerifier (`data/to_verify_2026-12-04.csv`). After the import, write S1s for the ok rows; before the first
+  live SA send, run one `--dry-run-only` manifest with an SA entry (as DFW, Dec 2). Next metro to open: Austin.
 - **Mailbox total 80 (user, Dec 4; was 60):** operations@ now carries ASI 45, Jobsite 15 and Texas Flooring
   Intelligence (flooring@) 15. Jobsite's share stays 15.
 - **Fill the share (user, Dec 4; replaces the flat 5 above):** every send day goes out at the full 15. First
