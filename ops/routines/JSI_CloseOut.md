@@ -62,6 +62,14 @@ question and a smaller step. List every draft id in the alert and log it in the 
    follow-ups due on N+1 (the next weekday after N not in holidays.txt), up to 10, oldest S1 first, excluding anything
    planned for N; same files and checks as step 2, ending at `validate`. Do not plan or draft them. The next close-out
    reuses them in its step 2. `daily_status.py` alerts FOLLOW-UP COPY BUFFER LOW when the buffer is short.
+2b2. **Cross-business check** (user, Dec 4: no prospect gets email from two businesses):
+   `PY -I ops/routines/tools/crosscheck_businesses.py --out <scratch>\crosscheck_<N>.csv` (reads ASI's and Flooring's
+   folders, read-only). Exit 0: log "crosscheck clean". Exit 2: for each `JSI-HOLD` line, hold every queued, deferred or
+   drafted JSI record to that address or domain (`hold_stale.py` style: status `held`, note "crosscheck: <business>
+   <status> <date>"), set the hauler list row to "Other business (ASI|TFI), crosscheck <today>", and ALERT with the list;
+   never touch ASI's or Flooring's files. `JSI-NAME` lines are same-name, different-address: check each by its website
+   and hold only if it is the same company. Log the ASI-TFI count line as is (theirs to settle). A WARNING that a folder
+   is missing (cloud run) goes in the log; the Sender's one-company check still covers sends.
 2c. **Hook gate** (every close-out, before plan): `PY -I ops/routines/tools/hook_gate.py --repo . --send-date <N> --out <scratch>\gate_<N>.json`,
    then `hold_stale.py --repo . --stale <scratch>\gate_<N>.stale.json --apply` and, if `<scratch>\gate_<N>.release.txt`
    lists IDs, `hold_stale.py --repo . --release <those IDs> --apply` (Central Registry back up and their hooks pass). Log the counts.

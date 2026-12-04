@@ -357,6 +357,40 @@ class Views(Repo):
         self.assertIn("| 2 | Mon Nov 30 |", c)                            # Thanksgiving skipped
 
 
+class CrossCheck(unittest.TestCase):
+    """User, Dec 4: daily three-business cross-check; exit 2 and JSI-HOLD when a JSI prospect is another business's."""
+    def run_check(self, asi_email, tfi_result="sent"):
+        d = tempfile.mkdtemp(); self.addCleanup(shutil.rmtree, d)
+        jsi, asi, tfi = (os.path.join(d, x) for x in ("jsi", "asi", "tfi"))
+        for p in (jsi + "/data", jsi + "/ops/queue", asi + "/data", tfi + "/tracker"): os.makedirs(p)
+        write_csv(jsi + "/data/hauler_list_dfw.csv", ["company", "email", "site_emails", "domain", "outreach_status"],
+                  [{"company": "Gator Dumpsters", "email": "info@gatordumpsters.com", "site_emails": "", "domain": "gatordumpsters.com",
+                    "outreach_status": "Not contacted"}])
+        write_csv(asi + "/data/master_prospect_list.csv", ["company", "email_primary", "email_alternates", "website", "outreach_status"],
+                  [{"company": "Some Sign Co", "email_primary": asi_email, "email_alternates": "", "website": "", "outreach_status": "S1 sent"}])
+        write_csv(tfi + "/tracker/outreach_log.csv", ["recipient_business", "recipient_address_or_url", "result"],
+                  [{"recipient_business": "D Finishes", "recipient_address_or_url": "project@dfinishes.com", "result": tfi_result}])
+        write_csv(asi + "/data/send_ledger.csv", ["company", "to", "form_url"],
+                  [{"company": "D Finishes", "to": "project@dfinishes.com", "form_url": ""}])
+        out = os.path.join(d, "cc.csv")
+        return subprocess.run([sys.executable, "-I", os.path.join(TOOLS, "crosscheck_businesses.py"), "--out", out,
+                               "--jsi", jsi, "--asi", asi, "--tfi", tfi], capture_output=True, text=True, encoding="utf-8")
+
+    def test_clean(self):
+        r = self.run_check("x@signco.com")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertNotIn("JSI-HOLD", r.stdout)
+
+    def test_same_domain_other_business_holds(self):
+        r = self.run_check("sales@gatordumpsters.com")
+        self.assertEqual(r.returncode, 2, r.stdout + r.stderr)
+        self.assertIn("JSI-HOLD domain gatordumpsters.com", r.stdout)
+
+    def test_skipped_send_is_not_contact(self):
+        self.assertIn("0 domains with sends logged by both", self.run_check("x@signco.com", tfi_result="skipped").stdout)
+        self.assertIn("1 domains with sends logged by both", self.run_check("x@signco.com", tfi_result="sent").stdout)
+
+
 @unittest.skipUnless(NODE, "node not installed")
 class Publisher(unittest.TestCase):
     def test_publisher_unit_tests(self):
