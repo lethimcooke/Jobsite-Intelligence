@@ -5,7 +5,8 @@
   "lists": {
     "files": [
       "hauler_list_houston.csv",
-      "hauler_list_dfw.csv"
+      "hauler_list_dfw.csv",
+      "hauler_list_san_antonio.csv"
     ],
     "glob": "",
     "primary": "email",
@@ -22,6 +23,10 @@
     "DFW": {
       "from": "dfwjobsite@asterfieldgroup.com",
       "display": "DFW Jobsite Intelligence"
+    },
+    "San Antonio": {
+      "from": "sajobsite@asterfieldgroup.com",
+      "display": "San Antonio Jobsite Intelligence"
     }
   },
   "signature_template": "{display}\nAsterfield Group\n{from}",

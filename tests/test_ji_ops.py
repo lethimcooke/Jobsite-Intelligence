@@ -75,6 +75,12 @@ class Rules(Base):
         frm = RULES["senders"]["DFW"]["from"]
         self.assertNotIn("sites@", frm)
         self.assertNotIn("dfw@", frm)
+    def test_san_antonio_signature_and_alias(self):
+        """User, Dec 4: sajobsite@ is a Send-mail-as alias; never ASI's sanantonio@, and no alias may contain another."""
+        self.assertEqual(ops.signature(RULES, "San Antonio"), "San Antonio Jobsite Intelligence\nAsterfield Group\nsajobsite@asterfieldgroup.com")
+        froms = [s["from"] for s in RULES["senders"].values()]
+        self.assertTrue(all(a == b or a not in b for a in froms for b in froms), froms)
+        self.assertNotIn("sanantonio@", RULES["senders"]["San Antonio"]["from"])
     def test_houston_alias_refused_for_dfw(self):
         self.has(self.errs(city="DFW", **{"from": "sites@asterfieldgroup.com"}), "wrong sender")
     def test_never_claimcascade(self):
@@ -124,7 +130,8 @@ class SharedMailbox(Base):
         e = m["entries"][0]
         self.assertEqual((m["business"], m["max_total"], m["share"]), ("Jobsite Intelligence", 80, 15))
         self.assertEqual(m["aliases"], {"sites@asterfieldgroup.com": "Houston Jobsite Intelligence",
-                                        "dfwjobsite@asterfieldgroup.com": "DFW Jobsite Intelligence"})
+                                        "dfwjobsite@asterfieldgroup.com": "DFW Jobsite Intelligence",
+                                        "sajobsite@asterfieldgroup.com": "San Antonio Jobsite Intelligence"})
         self.assertEqual((e["from_alias"], e["display_name"]), ("sites@asterfieldgroup.com", "Houston Jobsite Intelligence"))
         self.assertIn("blocked.com", m["dnc_domains"])
         subject, _ = ops.manifest_draft(m)
