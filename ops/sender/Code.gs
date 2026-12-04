@@ -346,6 +346,14 @@ function removeTriggers() {
   });
 }
 
+/** Sets MODE back to LIVE (user, Dec 4). Use it when the script has more than 50 properties and the
+ *  Project Settings page shows them read-only. */
+function setLive() {
+  var p = PropertiesService.getScriptProperties();
+  p.setProperty('MODE', 'LIVE');
+  Logger.log('MODE = ' + p.getProperty('MODE'));
+}
+
 function runSender() {
   var lock = LockService.getScriptLock();
   if (!lock.tryLock(5000)) return;
