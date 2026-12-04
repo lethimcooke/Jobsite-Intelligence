@@ -65,8 +65,12 @@ question and a smaller step. List every draft id in the alert and log it in the 
 2c. **Hook gate** (every close-out, before plan): `PY -I ops/routines/tools/hook_gate.py --repo . --send-date <N> --out <scratch>\gate_<N>.json`,
    then `hold_stale.py --repo . --stale <scratch>\gate_<N>.stale.json --apply` and, if `<scratch>\gate_<N>.release.txt`
    lists IDs, `hold_stale.py --repo . --release <those IDs> --apply` (Central Registry back up and their hooks pass). Log the counts.
+2d. **Fill the share** (user, Dec 4: every send day goes out at the full 15). F = follow-ups due on N that survived
+   step 2 (plus any engaged E rows planned for N). Set `ops/rules.json` `s1_cap_by_date["<N>"] = max(5, daily_share - F)`
+   (write without a BOM; drop dates before today). The plan then takes that many first touches and the follow-ups still fit.
+   If the S1 reserve is too small to fill the gap, plan what exists and ALERT "UNDERFILLED <N>: <total>/15, reserve <x>".
 3. Plan: `PY scripts/ji_ops.py plan <S1 queues, oldest batch first> <today's and buffered follow-up queues> --send-date <N> --apply`.
-   It takes up to 5 first touches, then follow-ups oldest S1 first, within 15, and carries drafts whose day passed.
+   It takes first touches up to N's cap from step 2d, then follow-ups oldest S1 first, within 15, and carries drafts whose day passed.
 4. For each record planned for N: re-check the hooks of every S1 now planned for N, carried drafts included
    (`hook_gate.py --repo . --send-date <N> --include-drafted --out <scratch>\gate2_<N>.json`, then `hold_stale.py --stale
    <scratch>\gate2_<N>.stale.json --apply`); search Gmail for the address and domain (a hit on an ASI alias means the company
@@ -87,5 +91,5 @@ question and a smaller step. List every draft id in the alert and log it in the 
    Update the tracker's send table and engaged rows.
 7. `lf_fix.py "ops/queue/*.json" "ops/manifests/*.json" "ops/prepared/*.json"`, write `ops/routines/done/closeout_<today>.txt`,
    commit and push to main (only files this run changed), then append to `run_log.md`:
-   `<today> <HH:MM> ET close-out: logged <s>/<m> (skipped k, dropped d, pending p, uncertain u); replies r; planned <N>: S1 a/5, follow-ups b, total c/15; buffer <N+1> x written; gate pass/fail; prepared <draft id> (<sha8>); ready reserve <x> (<y> business days); usage ...`.
+   `<today> <HH:MM> ET close-out: logged <s>/<m> (skipped k, dropped d, pending p, uncertain u); replies r; planned <N>: S1 a/<cap>, follow-ups b, total c/15; buffer <N+1> x written; gate pass/fail; prepared <draft id> (<sha8>); ready reserve <x> (<y> business days); usage ...`.
    Alert per README.

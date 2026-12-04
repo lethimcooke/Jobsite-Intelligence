@@ -4,6 +4,12 @@ Separate from sending: adds send-ready first touches to the reserve without touc
 or the next business day. Scaled from ASI (5 first touches a day instead of 15): **target 25 newly ready first touches
 a week** (about 8 a run); **reserve line 50** ready (10 business days).
 
+**User, Dec 4: fill the share.** Every send day now goes out at the full 15, and first emails fill what the due
+follow-ups leave (5 to 15 a day, about 10 on average). The reserve drains about twice as fast, so the real targets are
+**50 newly ready first touches a week** (about 17 a run) and a **reserve line of 100**. Always run in full mode until the
+reserve is over 100, and treat a run that adds fewer than 17 as SHORT. Open new metros (San Antonio, Austin) when Houston and
+DFW stop yielding, and say so in the log.
+
 **Run targets.** Two numbers, both logged:
 - **8 send-ready first touches added**, all from usable addresses (MillionVerifier ok, or published on the hauler's own
   site under the tracker's rules). Step 1 comes first and is the main source.

@@ -114,7 +114,9 @@
     "domains": [],
     "companies": []
   },
-  "max_s1_per_day": 5,
+  "max_s1_per_day": 15,
+  "s1_flex_note": "User, Dec 4: fill the daily share every day. First emails fill whatever the due follow-ups leave open: the close-out sets s1_cap_by_date[N] = max(5, daily_share - follow-ups due on N) before it plans N, so follow-ups are never crowded out and first emails never drop below 5. Replaces the Oct 15 flat cap of 5.",
+  "s1_cap_by_date": {},
   "max_total_per_day": 60,
   "daily_share": 15,
   "share_note": "User, Oct 14: the operations@ mailbox sends at most 60 a day across both businesses; ASI plans to 45 and Jobsite to 15. The ASI Sender enforces the 60 and each share; first emails go first.",

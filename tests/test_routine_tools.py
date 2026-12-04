@@ -232,7 +232,7 @@ class Prepare(Repo):
         raw = gzip.decompress(base64.b64decode("".join(body.split())))
         self.assertEqual(hashlib.sha256(raw).hexdigest(), subject.split()[-1])
         p = json.loads(raw)
-        self.assertEqual((p["kind"], p["business"], p["share"], p["max_s1"]), ("prepared", "Jobsite Intelligence", 15, 5))
+        self.assertEqual((p["kind"], p["business"], p["share"], p["max_s1"]), ("prepared", "Jobsite Intelligence", 15, 15))   # user, Dec 4: fill the share
         hooks = {e["outreach_id"]: e["hook"] for e in p["entries"]}
         self.assertEqual(sorted(hooks), ["JI-T0-S2-01", "JI-T1-S1-01"])    # the Nov 30 draft stays out
         self.assertEqual((hooks["JI-T1-S1-01"]["kind"], hooks["JI-T1-S1-01"]["id"], hooks["JI-T1-S1-01"]["cited"]), ("NOI", "TXR1594ZB", "2026-11-05"))
@@ -353,7 +353,7 @@ class Views(Repo):
         cal = self.p("ops/routines/CALENDAR.md")
         self.tool("calendar_view.py", "--start", "2026-11-25", "--out", cal)
         with open(cal, encoding="utf-8") as fh: c = fh.read()
-        self.assertIn("| 1 | Wed Nov 25 | 0 | 2 | 2 | 3 |", c)
+        self.assertIn("| 1 | Wed Nov 25 | 0 | 2 | 2 | 13 |", c)
         self.assertIn("| 2 | Mon Nov 30 |", c)                            # Thanksgiving skipped
 
 

@@ -19,6 +19,10 @@ Started October 14, 2026. The source of truth for standing rules, sends and enga
   follow-ups fill the rest, oldest first; the rest wait a day. Oct 16 is unchanged (15 first emails already on
   the manifest); the cap starts Mon Oct 19, which is follow-ups only. From Tue Oct 20: 5 first emails, then
   follow-ups.
+- **Fill the share (user, Dec 4; replaces the flat 5 above):** every send day goes out at the full 15. First
+  emails fill what the due follow-ups leave open: the close-out sets N's first-email cap to
+  max(5, 15 - follow-ups due on N) in `ops/rules.json` `s1_cap_by_date`, so follow-ups keep their slots and
+  first emails never drop below 5. A day short of 15 is an ALERT (UNDERFILLED), and the fix is more ready first touches.
 - **Ramp (user, Oct 15, option 1):** the shared total rises about 10 a week, only if the previous 5 sending
   days had hard bounces under 2% of sends, no spam complaint or block notice, and no sender auto-pause:
 
