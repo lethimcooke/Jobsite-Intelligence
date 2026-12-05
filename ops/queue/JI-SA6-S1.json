@@ -1,0 +1,31 @@
+{
+  "batch": "JI-SA6",
+  "city": "San Antonio",
+  "stage": "S1",
+  "source": "outreach\\SA6_S1_Copy.md",
+  "section": null,
+  "title_prefix": "SA6",
+  "source_sha256": "74822c85608aa8dd01deb5897329ecce16abc411a02ed35fc369efc4fb2f4cfe",
+  "packet": null,
+  "created_at": "2026-12-05T15:48:28+00:00",
+  "records": [
+    {
+      "id": "JI-SA6-S1-01",
+      "seq": 1,
+      "batch": "JI-SA6",
+      "company": "M&M Dumpsters Rental",
+      "city": "San Antonio",
+      "stage": "S1",
+      "from": "sites@asterfieldgroup.com",
+      "to": "m8gonzalez@hotmail.com",
+      "subject": "McQueeney Oaks",
+      "body": "Hi M&M Dumpsters Rental team,\n\nTCEQ's Central Registry lists a construction stormwater authorization (TXR1532ZX) with a record date of November 13 for McQueeney Oaks at FM 725 and Long Creek Blvd in Guadalupe County. The operator on file is Groundworks ESS LLC.\n\nIt's in the Seguin area, one of the areas you serve, and a construction job like this is the kind your roll-off dumpsters serve; that's our read, not the filing.\n\nWe're a research service with no tie to the project. The sample costs nothing; after it, our 30-day pilot is a one-time $500 for 15–20 verified projects, with no subscription.\n\nWant five sites like this in your service area, free?\n\nTexas Jobsite Intelligence\nAsterfield Group\nsites@asterfieldgroup.com",
+      "reply_to_message_id": null,
+      "attachments": [],
+      "hook_type": "construction",
+      "status": "queued",
+      "draft": null,
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again."
+    }
+  ]
+}

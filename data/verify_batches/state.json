@@ -249,7 +249,10 @@
    ],
    "rows": 12,
    "outbox": "D:\\Workspace\\austin-signage-repo\\verify\\outbox\\2026-12-04.csv",
-   "route": "web"
+   "route": "web",
+   "imported": "2026-12-05",
+   "results_file": "verification-32744675-report.csv",
+   "missing": 0
   },
   {
    "id": "2026-12-04-2",
@@ -331,7 +334,10 @@
    ],
    "rows": 73,
    "outbox": "D:\\Workspace\\austin-signage-repo\\verify\\outbox\\2026-12-04.csv",
-   "route": "web"
+   "route": "web",
+   "imported": "2026-12-05",
+   "results_file": "verification-32744675-report.csv",
+   "missing": 0
   }
  ],
  "unknown_count": {
@@ -353,6 +359,16 @@
   "info@huntsvilleportapottyrentals.com": 2,
   "info@dirtandtrucks.com": 2,
   "service@controlwasteservices.com": 2,
-  "team.contact@krumsterdumpsters.com": 1
+  "team.contact@krumsterdumpsters.com": 2,
+  "operations@rjesiteservices.com": 1,
+  "cortezportables@cortezservices.com": 1,
+  "earthcaredumpsters@yahoo.com": 1,
+  "accuratewastecontrol@yahoo.com": 1,
+  "info@aztecwastetx.com": 1,
+  "info@amronpumpingservices.com": 1,
+  "abbottshauloff@yahoo.com": 1,
+  "info@probindumpsterrental.com": 1,
+  "contactus@freehauloff.com": 1,
+  "info@thegreendump.com": 1
  }
 }
