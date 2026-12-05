@@ -1,0 +1,50 @@
+{
+  "subject": "ASI-MANIFEST v1 2026-12-07 ca99a5c9ab5703638b01038229e5921884b38a9e339ef18497e2594266b1816b",
+  "manifest": {
+    "version": 1,
+    "send_date": "2026-12-07",
+    "created_at": "2026-12-05T16:24:31+00:00",
+    "business": "Jobsite Intelligence",
+    "dry_run_only": true,
+    "max_total": 80,
+    "max_s1": 10,
+    "share": 15,
+    "aliases": {
+      "sites@asterfieldgroup.com": "Texas Jobsite Intelligence"
+    },
+    "dnc_emails": [
+      "admin@quickwaste.com",
+      "contact@missouricityportapotty.com",
+      "info@dollysdumpstershouston.com",
+      "info@dumpsterconroe.com",
+      "info@texasgulfrecycling.com",
+      "quickwasteservices@gmail.com",
+      "support@dumpsterintherough.com"
+    ],
+    "dnc_domains": [
+      "dollysdumpstershouston.com",
+      "dumpsterconroe.com",
+      "dumpsterintherough.com",
+      "missouricityportapotty.com",
+      "quickwaste.com",
+      "texasgulfrecycling.com"
+    ],
+    "entries": [
+      {
+        "outreach_id": "JI-SATEST-S1-01",
+        "stage": "S1",
+        "company": "All For One Rentals",
+        "to": "oneforallrentalss@gmail.com",
+        "from_alias": "sites@asterfieldgroup.com",
+        "display_name": "Texas Jobsite Intelligence",
+        "subject": "Kyndwood, IH-35 and Kirkwood Trail",
+        "body_len": 788,
+        "body_sha256": "ffc3812ff92f6b3ec70189c56a9162b4a4315a86fe925731813225eb3f1c684d",
+        "is_reply": false,
+        "reply_to_message_id": "",
+        "draft_id": "r-8077681947058191344",
+        "thread_id": "1a247048b9cf706e"
+      }
+    ]
+  }
+}

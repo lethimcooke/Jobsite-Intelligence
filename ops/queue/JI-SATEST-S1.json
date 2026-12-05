@@ -1,0 +1,40 @@
+{
+  "batch": "JI-SATEST",
+  "city": "San Antonio",
+  "stage": "S1",
+  "source": "outreach\\SA1_S1_Copy.md",
+  "section": null,
+  "title_prefix": "SA1",
+  "source_sha256": "01d0b45eb0bc3490e1caeaac27d5c436dcae2d29253a02223185eaf21420742c",
+  "packet": null,
+  "created_at": "2026-12-05T15:48:27+00:00",
+  "records": [
+    {
+      "id": "JI-SATEST-S1-01",
+      "seq": 1,
+      "batch": "JI-SATEST",
+      "company": "All For One Rentals",
+      "city": "San Antonio",
+      "stage": "S1",
+      "from": "sites@asterfieldgroup.com",
+      "to": "oneforallrentalss@gmail.com",
+      "subject": "Kyndwood, IH-35 and Kirkwood Trail",
+      "body": "Hi All For One Rentals team,\n\nTCEQ's Central Registry lists a construction stormwater authorization (TXR15AAB9) with a record date of November 20 for Kyndwood at IH-35 and Kirkwood Trail in Comal County. The operator on file is Groundworks ESS LLC.\n\nIt's in New Braunfels, one of the areas you serve, and a construction job like this is the kind your roll-off dumpsters and portable toilets serve; that's our read, not the filing.\n\nWe're a research service with no tie to the project. The sample costs nothing; after it, our 30-day pilot is a one-time $500 for 15–20 verified projects, with no subscription.\n\nWant five sites like this in your service area, free?\n\nTexas Jobsite Intelligence\nAsterfield Group\nsites@asterfieldgroup.com",
+      "reply_to_message_id": null,
+      "attachments": [],
+      "hook_type": "construction",
+      "status": "held",
+      "draft": {
+        "draft_id": "r-8077681947058191344",
+        "message_id": "1a247048b9cf706e",
+        "thread_id": "1a247048b9cf706e",
+        "payload_sha256": "e0a65fb4f28a86b7a8be7981dca9a0d6ba8a1949743e4d673bb79e05a97f630b",
+        "created_at": "2026-12-05T16:24:31+00:00"
+      },
+      "footer": "If this isn't useful, reply \"STOP\" and I won't email again.",
+      "planned_for": "2026-12-07",
+      "hold_note": "SA dry-run test (user, Dec 5): manifest ops/manifests/2026-12-07_satest.json, Gmail draft r5916046784104782716; test draft r-8077681947058191344. Sender reads it Mon Dec 7 from 8 AM CT. Never send; delete both drafts once the Sender Log shows WOULD SEND."
+    }
+  ],
+  "note": "San Antonio sender dry-run test (user asked Dec 5): one row copied from JI-SA1-S1 #1; dry_run_only manifest for Mon Dec 7. Never send."
+}
